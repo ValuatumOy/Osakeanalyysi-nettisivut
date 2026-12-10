@@ -5,5 +5,9 @@
   "test-22072026": "headline.recommendation is \"—\", expected BUY/HOLD/SELL",
   "tesla-26102026": "headline.recommendation is \"—\", expected BUY/HOLD/SELL",
   "upm-27102026": "headline.recommendation is \"—\", expected BUY/HOLD/SELL",
-  "assaabloyabpubl-12112026": "headline.recommendation is \"—\", expected BUY/HOLD/SELL"
+  "assaabloyabpubl-12112026": "headline.recommendation is \"—\", expected BUY/HOLD/SELL",
+  "coorservicemanagementholdingab-25112026": "headline.recommendation is \"—\", expected BUY/HOLD/SELL",
+  "coorservicemanagementholdingab-25112026-2": "headline.recommendation is \"—\", expected BUY/HOLD/SELL",
+  "coorservicemanagementholdingab-25112026-3": "headline.recommendation is \"—\", expected BUY/HOLD/SELL",
+  "nokia-10122026": "headline.recommendation is \"—\", expected BUY/HOLD/SELL"
 }

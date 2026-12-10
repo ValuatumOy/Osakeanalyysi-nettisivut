@@ -1,0 +1,770 @@
+{
+  "id": "storaenso-21112026",
+  "slug": "stora-enso-equity-report",
+  "reportKind": "market-first",
+  "companyName": "Stora Enso Oyj",
+  "ticker": "STERV.HE",
+  "exchange": "NASDAQ Helsinki",
+  "country": "Finland",
+  "sector": "Packaging & Containers",
+  "currency": "EUR",
+  "reportDate": "2026-11-21",
+  "profile": "Makes packaging boards and converted packaging for food, drink and consumer-goods companies. It also makes pulp, wood-based materials, sawn wood and building products, and sells wood and forest products to industrial buyers.",
+  "headline": {
+    "currentPrice": "8.94 EUR",
+    "marketCap": "7bn EUR",
+    "enterpriseValue": "10.6bn EUR"
+  },
+  "otherClaims": {
+    "label": "Debt and other claims, less cash",
+    "value": "-4.47 EUR per share"
+  },
+  "consensusTarget": {
+    "value": "11.41 EUR",
+    "analysts": "13",
+    "range": "9.00-13.50 EUR",
+    "source": "Investing.com"
+  },
+  "multiples": [
+    {
+      "label": "EV/EBIT 2026",
+      "value": "27x"
+    },
+    {
+      "label": "EV/EBIT 2028",
+      "value": "10x"
+    },
+    {
+      "label": "P/E 2026",
+      "value": "46x"
+    }
+  ],
+  "priceStats": {
+    "week52High": "12.26 EUR",
+    "week52Low": "8.73 EUR",
+    "oneYearChange": "-7.4%",
+    "threeYearChange": "-25%"
+  },
+  "summary": [
+    "Stora Enso Oyj (STERV.HE, NASDAQ Helsinki) makes packaging boards, converted packaging, pulp, wood-based materials, sawn wood and building products for industrial customers. The share price was 8.94 EUR on 21 November 2026, against a market capitalisation of 7bn EUR and enterprise value of 10.6bn EUR, in this Valuatum market report dated 21 November 2026. Analysts forecast net sales of EUR 9,904m and operating profit of EUR 1,032m in 2028, after EUR 9,326m of sales and EUR 942m of operating profit in 2025. The group is also preparing to separate its Swedish forests, subject to shareholder approval.",
+    "Forests account for 7.38 EUR per share, or 69% of the EUR 8.4bn reported forest value, and are the largest part of the businesses before debt. Packaging materials contributes 3.03 EUR at 6.6x 2028 operating profit, Biomaterials 1.59 EUR at 7.2x, Wood products 0.81 EUR at 7.2x and Packaging solutions 0.60 EUR at 6.7x. Together the businesses add up to 13.41 EUR per share. Debt and other claims, less cash, remove 4.47 EUR per share, producing the 8.94 EUR share price. The four operating businesses are counted at about 7x 2028 operating profit, compared with about 8x for peers and industry.",
+    "The peer gap reflects execution still required in several businesses rather than a single group-wide measure. Packaging materials must lift its margin from 2.9% in 2025 to 8% in 2028 while the Oulu line completes its ramp-up; Wood products must recover from a EUR 2m adjusted operating loss; and Packaging solutions must improve from a 1.4% margin as deliveries were down 9.4% in Q3 2026. Watch the Swedish forest separation planned for 31 March 2027, the Oulu ramp-up during 2027, pulp prices, sawmill closures and quarterly margins."
+  ],
+  "thesis": [
+    {
+      "num": "01",
+      "title": "Forests dominate",
+      "metric": "7.38 EUR",
+      "text": "Forests make up 7.38 EUR per share, or 55% of the 13.41 EUR per share assigned to the businesses before debt. The count is 69% of the company’s reported EUR 8.4bn forest value, making land and standing trees the main explanation of the share price."
+    },
+    {
+      "num": "02",
+      "title": "Execution discount",
+      "metric": "7x",
+      "text": "The four operating businesses together are counted at about 7x 2028 operating profit, against about 8x for peers and industry. Oulu is still ramping up, Packaging solutions deliveries fell 9.4% in Q3 2026, Wood products closed Veitsiluoto and Biomaterials faced weak pulp prices."
+    },
+    {
+      "num": "03",
+      "title": "Separation catalyst",
+      "metric": "31 Mar 2027",
+      "text": "The Swedish forest separation is planned for 31 March 2027 if shareholders approve it at the expected 15 December 2026 meeting. A separate trading price would provide a benchmark for the Swedish forests, while Oulu’s ramp-up is expected to finish during 2027."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Forests",
+      "share": "7.38 EUR per share",
+      "economics": "reference value · EUR 5.8bn counted value · 69% of reported EUR 8.4bn",
+      "text": "Forests are the largest part of the price, counted at EUR 5.8bn, or 69% of the EUR 8.4bn value Stora Enso reports. That gives 7.38 EUR per share, equal to 55% of the 13.41 EUR per share assigned to all businesses before debt and other claims. The segment supplied 64% of its fourth-quarter 2025 sales internally and 36% to other forest companies, so earnings depend heavily on the group’s mills and internal wood prices. Outside sales were EUR 1.3bn in 2025 and adjusted operating profit was EUR 317m, a 25.3% margin. The count sits between published readings of 67% and 75%, below the 100% achieved in Stora Enso’s Swedish forest sale. The planned separation would provide a market benchmark for Swedish forests, but not directly for Finnish and other holdings."
+    },
+    {
+      "name": "Packaging materials",
+      "share": "3.03 EUR per share",
+      "economics": "6.6x 2028 operating profit · EUR 362m 2028 operating profit · peers 6.6x-8.4x, median 6.6x",
+      "text": "Packaging materials sells cartonboard, containerboard and other fibre-based materials to converters and consumer-goods companies. Its 3.03 EUR per share reflects 6.6x the EUR 362m of 2028 operating profit allocated to the business. Outside sales are forecast at EUR 4.5bn in 2028, with an 8% margin, compared with EUR 4.3bn of 2025 sales and EUR 124m of adjusted operating profit at a 2.9% margin. The multiple is level with the 6.6x peer median and Mayr-Melnhof’s multiple, but below Metsä Board’s 8.4x. The principal test is whether Oulu’s 750,000-tonne line reaches full operation during 2027. Its fixed costs currently weigh on profitability, while weak demand, excess capacity and board prices make the move from 2.9% to 8% a substantial execution requirement."
+    },
+    {
+      "name": "Biomaterials",
+      "share": "1.59 EUR per share",
+      "economics": "7.2x 2028 operating profit · EUR 174m 2028 operating profit · industry median 9.5x",
+      "text": "Biomaterials sells pulp and other wood-based materials, with annual capacity of 2.5 million tonnes. The price assigns 1.59 EUR per share, or 7.2x the EUR 174m of 2028 operating profit allocated to the business. The forecast implies a 14% margin on EUR 1.2bn of outside sales, compared with EUR 110m of adjusted operating profit and a 9.6% margin on EUR 1,151m of outside sales in 2025. The multiple is below the 9.5x industry median and above the 6.3x lower quartile. Weak demand in Europe and China and lower pulp prices hurt the business in late 2025, while tight Nordic wood markets could raise costs or restrict supply. A margin near 9.6% would imply about EUR 117m of 2028 profit, whereas full use of capacity at the forecast margin gives about EUR 190m."
+    },
+    {
+      "name": "Wood products",
+      "share": "0.81 EUR per share",
+      "economics": "7.2x 2028 operating profit · EUR 88m 2028 operating profit · industry median 9.5x",
+      "text": "Wood products sells sawn timber and other wood products to builders and industrial customers. Its 0.81 EUR per share is 7.2x the EUR 88m of 2028 operating profit allocated to the business. The forecast assumes EUR 1.7bn of sales and a 5% margin, a sharp recovery from the EUR 2m adjusted operating loss and -0.1% margin recorded on EUR 1.6bn of outside sales in 2025. The multiple is below the 9.5x industry median and close to the 6.3x lower quartile. Veitsiluoto has closed, Central European operations are being streamlined and the Brand small-log line is due to close by the end of Q1 2027. The 2025 Junnikkala acquisition added about 700,000 cubic metres of annual capacity, but the value of that capacity depends on deliveries, timber demand and whether closures reduce costs without losing sales."
+    },
+    {
+      "name": "Packaging solutions",
+      "share": "0.60 EUR per share",
+      "economics": "6.7x 2028 operating profit · EUR 71m 2028 operating profit · industry median 8.4x",
+      "text": "Packaging solutions sells corrugated boxes and other fibre-based packaging to companies that package and ship goods. The price assigns 0.60 EUR per share, or 6.7x the EUR 71m of 2028 operating profit allocated to the business. The forecast is EUR 1.1bn of sales and a 7% margin, compared with about EUR 1bn of 2025 outside sales and EUR 14m of adjusted operating profit at a 1.4% margin. The multiple lies below the 8.4x industry median, between the 6x lower quartile and 11.5x upper quartile. European corrugated overcapacity remains a constraint, deliveries fell 9.4% in Q3 2026 and German packaging units were divested. Centralising Finnish corrugated production at Lahti and closing Kristiinankaupunki could remove spare capacity, but the German disposal’s sales and price were not disclosed."
+    }
+  ],
+  "coreAnalysis": [
+    {
+      "heading": "What the price pays for",
+      "text": "The share price is dominated by forests rather than by forecast operating profit. The businesses add up to 13.41 EUR per share before debt and other claims, with forests contributing 7.38 EUR. That is 69% of the EUR 8.4bn forest value Stora Enso reports and 55% of the businesses’ combined per-share amount. Packaging materials is the next largest operating business at 3.03 EUR per share, followed by Biomaterials at 1.59 EUR, Wood products at 0.81 EUR and Packaging solutions at 0.60 EUR. The four operating businesses together are counted at about 7x their 2028 operating profit, versus about 8x for peers and industry. Their allocated 2028 operating profit totals EUR 695m, while the company-wide forecast is EUR 1,032m; forests account for the remaining EUR 337m in the split. Debt and other claims, less cash, remove 4.47 EUR per share, or EUR 3.5bn, from the businesses’ total. This structure means the share price is chiefly a combination of a forest-asset reading, recovery assumptions in packaging and wood, and the group’s forecast debt burden. The Swedish separation matters because it may create a quoted reference for part of the largest pool, while the remaining businesses will be judged on whether forecast margins materialise."
+    },
+    {
+      "heading": "Why the price is below peers",
+      "text": "The operating businesses sit below or at the low end of peer measures because each requires a material improvement from its recent earnings base. Packaging materials is counted at 6.6x 2028 operating profit, at the peer median but at the low end of the 6.6x-8.4x range. Its forecast margin rises from 2.9% in 2025 to 8%, while the Oulu line is still carrying start-up costs. Biomaterials is at 7.2x against a 9.5x industry median, with the forecast margin rising from 9.6% to 14% despite weak pulp prices and tight Nordic wood markets. Wood products is also at 7.2x against a 9.5x median, but must move from a EUR 2m adjusted loss to EUR 88m of operating profit and a 5% margin. Packaging solutions is at 6.7x against an 8.4x median, requiring a rise from a 1.4% margin to 7% while deliveries fell 9.4% in Q3 2026. Comparable company evidence is mixed: Billerud’s European margin was 2% in 2025, International Paper’s relevant packaging margin was 1.4%, and Holmen’s wood products division lost SEK 182m. The low multiples therefore reflect business-specific recovery risk, not a uniform peer discount."
+    },
+    {
+      "heading": "What to watch",
+      "text": "The nearest structural event is the expected 15 December 2026 shareholder meeting on the Swedish forest separation, followed by planned completion on 31 March 2027. Approval would lead to separate trading in Bergslagets Skogar, creating a benchmark for Swedish forest land; a Swedish Tax Agency appeal could still alter timing or terms. The Oulu packaging-materials line is expected to complete its ramp-up during 2027. Its 750,000 tonnes of annual capacity must be filled for fixed costs to fall and for the business to approach the 8% 2028 margin. Quarterly Packaging materials margins are therefore more informative than group adjusted profit alone. Biomaterials requires a recovery in pulp prices and a move from a 9.6% 2025 margin towards 14%; persistent weak demand in Europe and China would instead support the lower case of about EUR 117m of 2028 profit. Wood products needs quarterly results to move away from the EUR 2m 2025 loss, with deliveries above the 3.389 million cubic metres recorded in the first nine months of 2026. Packaging solutions needs European corrugated deliveries to recover from the 9.4% Q3 decline, while Lahti centralisation and the Kristiinankaupunki closure must improve utilisation without losing customers."
+    }
+  ],
+  "risks": [
+    "Forest separation and tax appeal (Forests): a negative tax ruling or failed shareholder approval could delay or change the demerger; the early warning is the 15 December 2026 vote or a ruling before the planned 31 March 2027 completion.",
+    "Oulu ramp-up delay (Packaging materials): start-up costs would persist and reduce the time available to sell full output in 2028; the early warning is any change to the expected completion during 2027.",
+    "Pulp prices and wood supply (Biomaterials): weak pulp prices or tight Nordic wood markets could keep the margin near 9.6% rather than 14%; the early warning is quarterly pulp pricing and the adjusted operating margin.",
+    "Sawmill recovery failure (Wood products): weak timber demand, closures or streamlining costs could leave profit near zero rather than the forecast EUR 88m; the early warning is quarterly adjusted operating profit and deliveries below the 3.389 million cubic metres recorded in the first nine months of 2026.",
+    "Corrugated overcapacity (Packaging solutions): falling deliveries and excess European capacity could prevent the margin rising from 1.4% to 7%; the early warning is the quarterly delivery trend after the 9.4% Q3 2026 decline."
+  ],
+  "catalysts": [
+    "Shareholder approval (near-term, Forests): approval at the expected 15 December 2026 meeting would keep the Swedish forest separation on course and create a separate market benchmark.",
+    "Oulu completion (medium-term, Packaging materials): finishing the ramp-up during 2027 would remove start-up costs and allow the 750,000-tonne line a full 2028 year to sell output.",
+    "Swedish forest trading (medium-term, Forests): first prices for Bergslagets Skogar after the planned 31 March 2027 completion would show how investors value Swedish forest land against published readings of 67%, 75% and 100%.",
+    "Margin recovery (medium-term, Biomaterials and Wood products): Biomaterials approaching a 14% margin and Wood products moving from a EUR 2m loss into profit would support their 2028 operating-profit allocations of EUR 174m and EUR 88m.",
+    "Finnish corrugated restructuring (medium-term, Packaging solutions): Lahti centralisation and the Kristiinankaupunki closure would show whether spare capacity can be removed while retaining customers and improving the 1.4% margin."
+  ],
+  "financials": {
+    "note": "All figures in EUR millions unless noted; per-share data in EUR.",
+    "incomeStatement": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Net Sales",
+          "values": [
+            "9,396",
+            "9,049",
+            "9,326",
+            "9,321",
+            "9,565",
+            "9,904"
+          ]
+        },
+        {
+          "label": "EBITDA",
+          "values": [
+            "556",
+            "1,324",
+            "1,449",
+            "988",
+            "1,699",
+            "1,813"
+          ]
+        },
+        {
+          "label": "EBITDA margin",
+          "values": [
+            "5.9%",
+            "14.6%",
+            "15.5%",
+            "10.6%",
+            "17.8%",
+            "18.3%"
+          ]
+        },
+        {
+          "label": "Depreciation",
+          "values": [
+            "-878",
+            "-1,231",
+            "-507",
+            "-603",
+            "-761",
+            "-780"
+          ]
+        },
+        {
+          "label": "Operating Profit (EBIT)",
+          "values": [
+            "-322",
+            "93",
+            "942",
+            "385",
+            "939",
+            "1,032"
+          ]
+        },
+        {
+          "label": "EBIT margin",
+          "values": [
+            "-3.4%",
+            "1.0%",
+            "10.1%",
+            "4.1%",
+            "9.8%",
+            "10.4%"
+          ]
+        },
+        {
+          "label": "Net financial items",
+          "values": [
+            "-173",
+            "-211",
+            "-159",
+            "-208",
+            "-217",
+            "-217"
+          ]
+        },
+        {
+          "label": "Pre-tax Profit",
+          "values": [
+            "-495",
+            "-118",
+            "783",
+            "177",
+            "722",
+            "815"
+          ]
+        },
+        {
+          "label": "Net Earnings",
+          "values": [
+            "-431",
+            "-183",
+            "683",
+            "153",
+            "560",
+            "647"
+          ]
+        },
+        {
+          "label": "EPS",
+          "values": [
+            "-0.6",
+            "-0.2",
+            "0.9",
+            "0.2",
+            "0.7",
+            "0.8"
+          ]
+        },
+        {
+          "label": "DPS",
+          "values": [
+            "0.6",
+            "0.2",
+            "0.3",
+            "0.2",
+            "0.6",
+            "0.7"
+          ]
+        },
+        {
+          "label": "Payout ratio",
+          "values": [
+            "-109.8%",
+            "-86.2%",
+            "28.9%",
+            "80.0%",
+            "80.0%",
+            "80.0%"
+          ]
+        }
+      ]
+    },
+    "balanceSheet": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Tangible assets",
+          "values": [
+            "7,135",
+            "7,489",
+            "7,122",
+            "7,327",
+            "7,519",
+            "7,785"
+          ]
+        },
+        {
+          "label": "Intangibles",
+          "values": [
+            "392",
+            "350",
+            "295",
+            "295",
+            "303",
+            "313"
+          ]
+        },
+        {
+          "label": "Goodwill",
+          "values": [
+            "505",
+            "162",
+            "171",
+            "171",
+            "171",
+            "171"
+          ]
+        },
+        {
+          "label": "Other non-current assets",
+          "values": [
+            "6,533",
+            "6,876",
+            "7,270",
+            "7,270",
+            "7,270",
+            "7,270"
+          ]
+        },
+        {
+          "label": "Non-current assets",
+          "values": [
+            "14,565",
+            "14,877",
+            "14,858",
+            "15,063",
+            "15,262",
+            "15,539"
+          ]
+        },
+        {
+          "label": "Inventories",
+          "values": [
+            "1,413",
+            "1,585",
+            "1,802",
+            "1,742",
+            "1,788",
+            "1,851"
+          ]
+        },
+        {
+          "label": "Receivables",
+          "values": [
+            "2,177",
+            "1,132",
+            "965",
+            "982",
+            "1,008",
+            "1,043"
+          ]
+        },
+        {
+          "label": "Cash & equivalents",
+          "values": [
+            "2,464",
+            "1,999",
+            "1,212",
+            "1,508",
+            "1,548",
+            "1,602"
+          ]
+        },
+        {
+          "label": "Current assets",
+          "values": [
+            "6,054",
+            "4,716",
+            "3,979",
+            "4,232",
+            "4,343",
+            "4,497"
+          ]
+        },
+        {
+          "label": "Assets outside the model's subtotals",
+          "values": [
+            "135",
+            "209",
+            "222",
+            "222",
+            "222",
+            "222"
+          ]
+        },
+        {
+          "label": "Total Assets",
+          "values": [
+            "20,754",
+            "19,802",
+            "19,059",
+            "19,517",
+            "19,827",
+            "20,258"
+          ]
+        },
+        {
+          "label": "Equity",
+          "values": [
+            "10,888",
+            "9,988",
+            "10,649",
+            "10,605",
+            "11,042",
+            "11,241"
+          ]
+        },
+        {
+          "label": "Long-term debt",
+          "values": [
+            "4,183",
+            "3,889",
+            "3,093",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Short-term debt",
+          "values": [
+            "691",
+            "1,841",
+            "913",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Long-term liabilities",
+          "values": [
+            "4,238",
+            "3,621",
+            "3,356",
+            "2,598",
+            "2,503",
+            "2,574"
+          ]
+        },
+        {
+          "label": "Current liabilities",
+          "values": [
+            "3,674",
+            "4,232",
+            "3,277",
+            "4,538",
+            "4,498",
+            "4,648"
+          ]
+        },
+        {
+          "label": "Liabilities outside the model's subtotals",
+          "values": [
+            "1,954",
+            "1,961",
+            "1,777",
+            "1,775",
+            "1,784",
+            "1,795"
+          ]
+        },
+        {
+          "label": "Total liabilities & equity",
+          "values": [
+            "20,754",
+            "19,802",
+            "19,059",
+            "19,517",
+            "19,827",
+            "20,258"
+          ]
+        },
+        {
+          "label": "Other interest-bearing items in net debt",
+          "values": [
+            "520",
+            "545",
+            "463",
+            "461",
+            "470",
+            "481"
+          ]
+        },
+        {
+          "label": "Net debt",
+          "values": [
+            "2,930",
+            "4,276",
+            "3,257",
+            "3,624",
+            "3,402",
+            "3,502"
+          ]
+        },
+        {
+          "label": "Capital invested",
+          "values": [
+            "13,298",
+            "13,719",
+            "13,443",
+            "13,768",
+            "13,974",
+            "14,262"
+          ]
+        },
+        {
+          "label": "Equity ratio",
+          "values": [
+            "52.5%",
+            "50.4%",
+            "55.9%",
+            "54.3%",
+            "55.7%",
+            "55.5%"
+          ]
+        },
+        {
+          "label": "Gearing",
+          "values": [
+            "26.9%",
+            "42.8%",
+            "30.6%",
+            "34.2%",
+            "30.8%",
+            "31.1%"
+          ]
+        },
+        {
+          "label": "Net debt / EBITDA",
+          "values": [
+            "5.3x",
+            "3.2x",
+            "2.2x",
+            "3.7x",
+            "2.0x",
+            "1.9x"
+          ]
+        },
+        {
+          "label": "Current ratio",
+          "values": [
+            "1.7",
+            "1.1",
+            "1.2",
+            "0.9",
+            "1",
+            "1"
+          ]
+        }
+      ]
+    },
+    "cashFlow": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Cash from operations (Valuatum model)",
+          "values": [
+            "917",
+            "1,329",
+            "1,116",
+            "638",
+            "1,308",
+            "1,409"
+          ]
+        },
+        {
+          "label": "Operating cash flow (Valuatum calculation)",
+          "values": [
+            "999",
+            "1,397",
+            "1,136",
+            "819",
+            "1,477",
+            "1,582"
+          ]
+        },
+        {
+          "label": "Change in working capital",
+          "values": [
+            "-474",
+            "-281",
+            "77",
+            "118",
+            "16",
+            "22"
+          ]
+        },
+        {
+          "label": "Gross capex",
+          "values": [
+            "397",
+            "1,543",
+            "488",
+            "808",
+            "960",
+            "1,058"
+          ]
+        },
+        {
+          "label": "Capex (ex. M&A)",
+          "values": [
+            "-397",
+            "-1,543",
+            "-488",
+            "-808",
+            "-960",
+            "-1,058"
+          ]
+        },
+        {
+          "label": "Cash after capex (CFO - gross capex)",
+          "values": [
+            "520",
+            "-214",
+            "628",
+            "-170",
+            "348",
+            "351"
+          ]
+        },
+        {
+          "label": "Free operating cash flow (Valuatum def.)",
+          "values": [
+            "779",
+            "-469",
+            "1,179",
+            "11",
+            "517",
+            "524"
+          ]
+        },
+        {
+          "label": "Free cash flow to firm",
+          "values": [
+            "779",
+            "-469",
+            "1,179",
+            "11",
+            "517",
+            "524"
+          ]
+        },
+        {
+          "label": "CF from financing",
+          "values": [
+            "92",
+            "-159",
+            "-1,297",
+            "466",
+            "-305",
+            "-293"
+          ]
+        },
+        {
+          "label": "Dividends paid",
+          "values": [
+            "-434",
+            "-473",
+            "-158",
+            "-197",
+            "-123",
+            "-448"
+          ]
+        },
+        {
+          "label": "Net change in cash",
+          "values": [
+            "612",
+            "-373",
+            "-669",
+            "296",
+            "42",
+            "58"
+          ]
+        }
+      ]
+    },
+    "ratios": {
+      "columns": [
+        "2026E"
+      ],
+      "rows": [
+        {
+          "label": "P/E",
+          "values": [
+            "46.0x"
+          ]
+        },
+        {
+          "label": "EV/EBITDA",
+          "values": [
+            "10.7x"
+          ]
+        },
+        {
+          "label": "EV/EBIT",
+          "values": [
+            "27x"
+          ]
+        },
+        {
+          "label": "P/BV",
+          "values": [
+            "0.7x"
+          ]
+        },
+        {
+          "label": "Dividend Yield",
+          "values": [
+            "1.7%"
+          ]
+        },
+        {
+          "label": "Net Debt / EBITDA",
+          "values": [
+            "3.7x"
+          ]
+        }
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "q": "What is Stora Enso Oyj's share price made of?",
+      "a": "The 8.94 EUR share price is read as 7.38 EUR from Forests, 3.03 EUR from Packaging materials, 1.59 EUR from Biomaterials, 0.81 EUR from Wood products and 0.60 EUR from Packaging solutions, less 4.47 EUR of debt and other claims, less cash."
+    },
+    {
+      "q": "Why does Stora Enso Oyj trade below some peers?",
+      "a": "The four operating businesses are counted at about 7x 2028 operating profit versus about 8x for peers and industry. The market still has to see Packaging materials move from a 2.9% margin to 8%, Wood products recover from a EUR 2m loss and Packaging solutions improve from a 1.4% margin."
+    },
+    {
+      "q": "What do analysts forecast for Stora Enso Oyj's sales and profit?",
+      "a": "Analysts forecast 2028 net sales of EUR 9,904m, operating profit of EUR 1,032m, net earnings of EUR 647m, EPS of 0.8 EUR and DPS of 0.7 EUR. The 2028 forecast is held unchanged and is split between the businesses using segment results."
+    },
+    {
+      "q": "What should Stora Enso Oyj investors watch?",
+      "a": "The main events are the expected 15 December 2026 vote and planned 31 March 2027 Swedish forest separation, Oulu’s ramp-up through 2027, quarterly pulp prices and Biomaterials margins, Wood products deliveries and the recovery of European corrugated deliveries after the 9.4% Q3 2026 decline."
+    },
+    {
+      "q": "How does Valuatum's market report work?",
+      "a": "The analysis keeps analysts’ whole-company forecasts to 2028, splits forecast operating profit between the businesses using reported segment results, compares each business with listed peers or industry quartiles and reads today’s 8.94 EUR share price back into the businesses."
+    }
+  ],
+  "sources": [
+    "Primary data: Valuatum market report on Stora Enso Oyj dated 21 November 2026 (8.94 EUR share price, 13.41 EUR per share assigned to the businesses and -4.47 EUR per share of debt and other claims, less cash).",
+    "Competitor context: BillerudKorsnäs AB (publ), Metsä Board and Mayr-Melnhof Karton AG for Packaging materials at 6.6x-8.4x EV/EBIT 2028; industry quartiles for Biomaterials and Wood products at 6.3x/9.5x/12.5x; Packaging solutions industry quartiles at 6.0x/8.4x/11.5x. Peer and industry figures are forecast multiples, and industry quartiles are used where fewer than three listed peers are available.",
+    "Market data: STERV.HE at 8.94 EUR on 21 November 2026; analysts forecast 2028 sales of EUR 9,904m and operating profit of EUR 1,032m; the consensus price target is 11.41 EUR from 13 analysts, sourced from Investing.com. Forest readings range from 67% to 100% of reported value, and the forest separation remains subject to shareholder approval and a pending Swedish Tax Agency appeal."
+  ]
+}
