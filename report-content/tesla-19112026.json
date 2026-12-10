@@ -1,0 +1,771 @@
+{
+  "id": "tesla-19112026",
+  "slug": "tesla-equity-report",
+  "reportKind": "market-first",
+  "companyName": "Tesla, Inc.",
+  "ticker": "TSLA",
+  "exchange": "NASDAQ Global Select",
+  "country": "United States",
+  "sector": "Auto manufacturers",
+  "currency": "USD",
+  "reportDate": "2026-11-19",
+  "profile": "Sells electric cars to consumers, businesses and fleets, alongside leasing, charging, repairs, insurance and software subscriptions. It also sells solar-energy systems and battery storage, while developing Robotaxi driverless rides and Optimus humanoid robots.",
+  "headline": {
+    "currentPrice": "384 USD",
+    "marketCap": "USD 1.52tn",
+    "enterpriseValue": "USD 1.53tn"
+  },
+  "otherClaims": {
+    "label": "Debt and other claims, less cash",
+    "value": "-3 USD per share"
+  },
+  "consensusTarget": {
+    "value": "399 USD",
+    "analysts": "54",
+    "range": "25-578 USD",
+    "source": "ChartMill"
+  },
+  "multiples": [
+    {
+      "label": "EV/EBIT 2026",
+      "value": "485x"
+    },
+    {
+      "label": "EV/EBIT 2028",
+      "value": "168x"
+    },
+    {
+      "label": "P/E 2026",
+      "value": "460x"
+    }
+  ],
+  "priceStats": {
+    "week52High": "499 USD",
+    "week52Low": "297 USD",
+    "oneYearChange": "-5%",
+    "threeYearChange": "+64%"
+  },
+  "summary": [
+    "Tesla, Inc. (TSLA, NASDAQ Global Select) sells electric cars, energy-storage and solar systems, and is developing Robotaxi and Optimus. In this Valuatum market report dated 19 November 2026, the share price is 384 USD, market capitalisation is USD 1.52tn and enterprise value is USD 1.53tn. The current price reflects a company whose analysts' forecast operating profit is USD 9,117m in 2028, against the much larger profit and sales scale required by the businesses that barely sell anything yet.",
+    "Cars account for 26 USD per share at 13.1x 2028 forecast operating profit, while Energy contributes 2 USD per share at 7.5x. Debt and other claims, less cash, subtract 3 USD per share. Robotaxi accounts for 304 USD per share and requires USD 1.11tn of 2040 sales at a 30% operating margin; Optimus accounts for 54 USD per share and requires USD 660bn of 2040 sales at a 12% margin.",
+    "Cars carries a higher 2028 EV/EBIT multiple than the industry median of 7.1x, although it matches Lucid at 13.1x; Energy is at the 7.5x median of Sungrow, CATL and BYD. The reading is therefore dominated by execution in new businesses rather than today's operations. Watch first Robotaxi sales, cost per paid mile, Cybercab capacity, Optimus deliveries, robot output and the durability of Cars and Energy margins.",
+    "The price also requires USD 2.07tn of 2040 sales and USD 430bn of operating profit at a 21% margin, compared with analysts' USD 146bn of sales and USD 9.1bn of operating profit in 2028. Robotaxi alone requires USD 48bn of 2030 sales and Optimus requires 1.15 million robots a year by 2030, making early disclosed figures more informative than distant forecasts."
+  ],
+  "thesis": [
+    {
+      "num": "01",
+      "title": "Profit required",
+      "metric": "USD 430bn",
+      "text": "A 384 USD share requires approximately USD 430bn of operating profit in 2040, at a 21% margin. Analysts forecast USD 9.1bn in 2028, so the price depends on a substantial expansion beyond Cars and Energy and on new businesses becoming material."
+    },
+    {
+      "num": "02",
+      "title": "Robotaxi scale",
+      "metric": "USD 1.11tn",
+      "text": "Robotaxi carries 304 USD per share and needs USD 1.11tn of 2040 sales at a 30% operating margin, equivalent to 53% of USD 2.1tn of global private-car spending in 2026. The first separate sales disclosure will test the steepness of that path."
+    },
+    {
+      "num": "03",
+      "title": "Early milestones",
+      "metric": "26.4m robots",
+      "text": "Optimus carries 54 USD per share and needs 26.4 million robots sold annually by 2040 at a 25,000 USD selling price. First external deliveries, factory output and reported unit economics will determine whether the required 12% operating margin is becoming credible."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Robotaxi",
+      "share": "304 USD per share",
+      "economics": "11.6x terminal EV/EBIT · USD 332bn 2040 operating profit · market forecasts vary from USD 168bn to USD 4tn",
+      "text": "Robotaxi is the largest component of the share price, carrying 304 USD of the 384 USD total. The price requires USD 1.11tn of annual sales by 2040 and a 30% operating margin, producing USD 332bn of operating profit. That sales figure is 4.7 times the USD 235bn of global taxi and ride-hailing fares in 2025 and 53% of the USD 2.1tn spent globally on private-car travel in 2026. Published market estimates are widely dispersed: Counterpoint forecasts USD 168bn of driverless ride services in 2035, Morgan Stanley sees roughly USD 1tn across driverless rides, vehicles, software and related businesses in 2040, and ARK has a much more optimistic USD 4tn platform-revenue view for 2030. Tesla had nearly two million unsupervised miles by September 2026 but had not reported Robotaxi sales separately."
+    },
+    {
+      "name": "Optimus",
+      "share": "54 USD per share",
+      "economics": "8.5x terminal EV/EBIT · USD 79.2bn 2040 operating profit · USD 25,000 price and USD 20,000 manufacturing-cost goal",
+      "text": "Optimus contributes 54 USD per share, requiring USD 660bn of annual robot sales in 2040 and roughly USD 79.2bn of operating profit at a 12% margin. The path implies 26.4 million robots a year at 25,000 USD each, compared with about 7,000 full-size humanoids sold worldwide in 2025. Goldman Sachs forecasts a USD 38bn humanoid market in 2035, while Morgan Stanley's longer-term estimate reaches USD 7.5tn in 2050. Tesla began production-quality bot production at Fremont in the third quarter of 2026 but gave no production or sales count. The economics use a USD 20,000 manufacturing-cost goal, not an achieved cost, leaving factory scale, reliability, software, component costs and external customer adoption as the central tests."
+    },
+    {
+      "name": "Cars",
+      "share": "26 USD per share",
+      "economics": "13.1x 2028 operating profit · USD 7.9bn 2028 operating profit · peers median 7.1x",
+      "text": "Cars sells electric vehicles, regulatory credits and related leasing and software services. It contributes 26 USD per share, based on USD 7.9bn of 2028 operating profit on USD 126bn of sales at a 6% operating margin. The 13.1x multiple matches Lucid but is above the industry's 7.1x median and 8.9x upper quartile. Tesla delivered 486,532 passenger vehicles in the third quarter of 2026, down 2% year on year, while production rose 4% to 464,391. Battery availability limited volume, and the quarter's automotive cost of revenue included USD 260m of tariff refunds. The multiple is fixed in the split, so Cars' contribution moves with sales, margin and the durability of profit rather than with a changing peer multiple."
+    },
+    {
+      "name": "Energy",
+      "share": "2 USD per share",
+      "economics": "7.5x 2028 operating profit · USD 1.2bn 2028 operating profit · peers median 7.5x",
+      "text": "Energy sells battery storage and solar systems to homes, businesses and utilities, including leased residential systems. It contributes 2 USD per share, based on USD 1.2bn of 2028 operating profit on USD 19.6bn of sales at a 6% margin. The 7.5x multiple equals the median of Sungrow at 6.6x, CATL at 7.5x and BYD at 8.4x. Tesla generated USD 12.8bn of Energy sales and deployed 46.7 GWh in 2025. The segment's third-quarter 2026 gross margin was 33.1%, but tariff refunds reduced cost of revenue by USD 526m and revenue by USD 339m, so the figure is not a clean benchmark. The Texas Megafactory has planned annual capacity of 50 GWh, while permitting, grid connections, pricing and Chinese competition determine how much profit reaches the forecast."
+    }
+  ],
+  "coreAnalysis": [
+    {
+      "heading": "What the price pays for",
+      "text": "Today's operating businesses explain only 28 USD per share before debt and other claims, less than one-twentieth of the 384 USD share price. Cars contributes 26 USD per share from USD 7.9bn of 2028 operating profit valued at 13.1x EV/EBIT, while Energy contributes 2 USD per share from USD 1.2bn of operating profit valued at 7.5x. Debt and other claims, less cash, subtract 3 USD per share. The remaining 358 USD per share rests on Robotaxi and Optimus, with 304 USD assigned to Robotaxi and 54 USD to Optimus. The company therefore needs more than the analysts' forecast of USD 146bn sales and USD 9.1bn operating profit in 2028: the price needs USD 2.07tn of sales and USD 430bn of operating profit in 2040. Robotaxi must reach USD 1.11tn of sales at a 30% margin, while Optimus must reach USD 660bn at a 12% margin. The implication is that the share price is primarily a claim on the scale, margins and timing of businesses that have little or no separately reported sales today."
+    },
+    {
+      "heading": "Why the price differs from peers",
+      "text": "The established businesses do not carry a uniform market premium. Cars is assigned 13.1x 2028 operating profit, matching Lucid but exceeding the industry median of 7.1x and upper quartile of 8.9x. That multiple depends on Cars achieving USD 126bn of sales and a 6% operating margin in 2028, while Li Auto, NIO and XPENG recorded operating losses or sub-5% margins in their latest cited periods. Energy is assigned 7.5x 2028 operating profit, exactly the median of Sungrow, CATL and BYD, so its contribution depends on the USD 1.2bn profit forecast rather than a distinct multiple premium. The whole company nevertheless trades at 485x 2026 EV/EBIT and 168x 2028 EV/EBIT, because current and forecast established-business profit is small relative to enterprise value. Robotaxi and Optimus are not being compared with mature peer earnings; their assigned contributions are built from 2040 sales, operating margins, capital requirements, discounting and outcome weights. This makes the share-price reading sensitive to execution evidence, not simply to the peer multiples applied to Cars and Energy."
+    },
+    {
+      "heading": "What to watch",
+      "text": "The most informative evidence will arrive before the 2040 outcomes. Robotaxi has not yet reported separate sales, although Tesla listed autonomous rides in eight US cities and had nearly two million unsupervised miles by September 2026. The first sales figure matters against the USD 48bn of annual sales required by 2030; cost per paid mile also needs to move toward 0.30 USD, although reaching that goal alone would not establish a positive margin. Cybercab production depends on the Grünheide permit, a planned construction start in the first half of 2027 and production in 2029. Optimus needs a published sales count, outside-customer deliveries around the end of 2027, factory output approaching an annualised one million robots and evidence that selling prices near 25,000 USD can coexist with manufacturing costs near 20,000 USD. Cars requires fourth-quarter 2026 deliveries to confirm whether the third-quarter 2% decline persists, while Energy requires storage deployments and margins after the USD 526m tariff refund benefit fades. These indicators determine whether the 384 USD price is increasingly supported by operating evidence or remains concentrated in distant assumptions."
+    }
+  ],
+  "risks": [
+    "Robotaxi adoption and economics (Robotaxi): sales may remain far below the USD 1.11tn required in 2040, while the 0.30 USD paid-mile cost goal has not been reached; early warning is the first separate sales figure and paying miles per ride.",
+    "Cybercab capacity (Robotaxi): permitting or construction delays could prevent the Grünheide expansion from producing Cybercabs in 2029; early warning is the production-building permit and construction timetable.",
+    "Humanoid commercialisation (Optimus): external deliveries, reliability and unit costs may fall short of the 26.4 million robots and 12% margin required in 2040; early warning is the first reported paid sales and factory output.",
+    "Vehicle demand and margins (Cars): deliveries may continue falling while production rises, increasing inventory and price-cut risk; early warning is fourth-quarter 2026 deliveries against the third-quarter 2% decline and automotive gross margin excluding credits against 18.1%.",
+    "Energy margin quality (Energy): tariff refunds and competitive pricing may obscure a lower underlying margin; early warning is the segment gross margin after the USD 526m cost-of-revenue refund and USD 339m revenue refund are excluded."
+  ],
+  "catalysts": [
+    "Separate Robotaxi sales disclosure (near-term, Robotaxi): revenue becoming noticeable in the second quarter of 2027 would provide the first direct measure against the USD 48bn of sales required by 2030.",
+    "Cybercab permit and factory progress (near-term, Robotaxi): a permit and construction on the stated timetable would support production from 2029 and the required fleet expansion.",
+    "Optimus external deliveries (medium-term, Optimus): paid deliveries around the end of 2027 would show that outside customers accept the product beyond internal testing.",
+    "Robotaxi cost per paid mile (medium-term, Robotaxi): reaching the 0.30 USD goal together with viable fares would provide evidence for the assumed 30% operating margin.",
+    "Cars and Energy operating execution (near-term, Cars and Energy): improving deliveries, storage deployments and clean margins would strengthen the USD 9.1bn 2028 operating-profit forecast."
+  ],
+  "financials": {
+    "note": "All figures in USD millions unless noted; per-share data in USD.",
+    "incomeStatement": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Net Sales",
+          "values": [
+            "96,773",
+            "97,690",
+            "94,827",
+            "107,996",
+            "122,296",
+            "145,715"
+          ]
+        },
+        {
+          "label": "EBITDA",
+          "values": [
+            "10,123",
+            "12,444",
+            "10,503",
+            "9,857",
+            "12,645",
+            "16,752"
+          ]
+        },
+        {
+          "label": "EBITDA margin",
+          "values": [
+            "10.5%",
+            "12.7%",
+            "11.1%",
+            "9.1%",
+            "10.3%",
+            "11.5%"
+          ]
+        },
+        {
+          "label": "Depreciation",
+          "values": [
+            "-1,232",
+            "-5,368",
+            "-6,148",
+            "-6,704",
+            "-6,742",
+            "-7,635"
+          ]
+        },
+        {
+          "label": "Operating Profit (EBIT)",
+          "values": [
+            "8,891",
+            "7,076",
+            "4,355",
+            "3,153",
+            "5,903",
+            "9,117"
+          ]
+        },
+        {
+          "label": "EBIT margin",
+          "values": [
+            "9.2%",
+            "7.2%",
+            "4.6%",
+            "2.9%",
+            "4.8%",
+            "6.3%"
+          ]
+        },
+        {
+          "label": "Net financial items",
+          "values": [
+            "1,082",
+            "1,914",
+            "923",
+            "1,116",
+            "478",
+            "1,438"
+          ]
+        },
+        {
+          "label": "Pre-tax Profit",
+          "values": [
+            "9,973",
+            "8,990",
+            "5,278",
+            "4,269",
+            "6,381",
+            "10,555"
+          ]
+        },
+        {
+          "label": "Net Earnings",
+          "values": [
+            "14,976",
+            "7,153",
+            "3,839",
+            "3,298",
+            "4,709",
+            "7,040"
+          ]
+        },
+        {
+          "label": "EPS",
+          "values": [
+            "4.7",
+            "2.2",
+            "1.2",
+            "1",
+            "1.5",
+            "2.2"
+          ]
+        },
+        {
+          "label": "DPS",
+          "values": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "Payout ratio",
+          "values": [
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        }
+      ]
+    },
+    "balanceSheet": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Tangible assets",
+          "values": [
+            "45,123",
+            "51,507",
+            "40,643",
+            "50,016",
+            "56,639",
+            "67,485"
+          ]
+        },
+        {
+          "label": "Intangibles",
+          "values": [
+            "362",
+            "1,226",
+            "135",
+            "154",
+            "174",
+            "207"
+          ]
+        },
+        {
+          "label": "Goodwill",
+          "values": [
+            "253",
+            "244",
+            "257",
+            "257",
+            "257",
+            "257"
+          ]
+        },
+        {
+          "label": "Other non-current assets",
+          "values": [
+            "4,531",
+            "4,209",
+            "21,204",
+            "21,204",
+            "21,204",
+            "21,204"
+          ]
+        },
+        {
+          "label": "Non-current assets",
+          "values": [
+            "50,269",
+            "57,186",
+            "62,239",
+            "71,631",
+            "78,274",
+            "89,153"
+          ]
+        },
+        {
+          "label": "Inventories",
+          "values": [
+            "13,626",
+            "12,017",
+            "12,392",
+            "13,823",
+            "15,653",
+            "18,651"
+          ]
+        },
+        {
+          "label": "Receivables",
+          "values": [
+            "19,592",
+            "30,204",
+            "39,737",
+            "40,258",
+            "40,933",
+            "42,038"
+          ]
+        },
+        {
+          "label": "Cash & equivalents",
+          "values": [
+            "16,398",
+            "16,139",
+            "16,513",
+            "18,469",
+            "20,914",
+            "24,919"
+          ]
+        },
+        {
+          "label": "Current assets",
+          "values": [
+            "49,616",
+            "58,360",
+            "68,642",
+            "72,550",
+            "77,500",
+            "85,608"
+          ]
+        },
+        {
+          "label": "Assets outside the model's subtotals",
+          "values": [
+            "6,733",
+            "6,524",
+            "6,925",
+            "6,925",
+            "6,925",
+            "6,925"
+          ]
+        },
+        {
+          "label": "Total Assets",
+          "values": [
+            "106,618",
+            "122,070",
+            "137,806",
+            "151,105",
+            "162,699",
+            "181,686"
+          ]
+        },
+        {
+          "label": "Equity",
+          "values": [
+            "63,609",
+            "73,680",
+            "82,865",
+            "86,163",
+            "90,871",
+            "97,911"
+          ]
+        },
+        {
+          "label": "Long-term debt",
+          "values": [
+            "2,682",
+            "5,535",
+            "6,736",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Short-term debt",
+          "values": [
+            "1,975",
+            "2,343",
+            "1,640",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Long-term liabilities",
+          "values": [
+            "9,345",
+            "13,824",
+            "23,227",
+            "24,762",
+            "26,948",
+            "30,862"
+          ]
+        },
+        {
+          "label": "Current liabilities",
+          "values": [
+            "28,748",
+            "28,821",
+            "31,714",
+            "40,180",
+            "44,880",
+            "52,913"
+          ]
+        },
+        {
+          "label": "Liabilities outside the model's subtotals",
+          "values": [
+            "4,916",
+            "5,745",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "Total liabilities & equity",
+          "values": [
+            "106,618",
+            "122,070",
+            "137,806",
+            "151,105",
+            "162,699",
+            "181,686"
+          ]
+        },
+        {
+          "label": "Other interest-bearing items in net debt",
+          "values": [
+            "4,916",
+            "5,745",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "Net debt",
+          "values": [
+            "-6,825",
+            "-2,516",
+            "-8,137",
+            "-1,926",
+            "-1",
+            "3,823"
+          ]
+        },
+        {
+          "label": "Capital invested",
+          "values": [
+            "51,868",
+            "65,419",
+            "74,728",
+            "84,237",
+            "90,870",
+            "101,734"
+          ]
+        },
+        {
+          "label": "Equity ratio",
+          "values": [
+            "59.7%",
+            "60.4%",
+            "60.1%",
+            "57.0%",
+            "55.9%",
+            "53.9%"
+          ]
+        },
+        {
+          "label": "Gearing",
+          "values": [
+            "-10.7%",
+            "-3.4%",
+            "-9.8%",
+            "-2.2%",
+            "-0.0%",
+            "3.9%"
+          ]
+        },
+        {
+          "label": "Net debt / EBITDA",
+          "values": [
+            "-0.7x",
+            "-0.2x",
+            "-0.8x",
+            "-0.2x",
+            "-0.0x",
+            "0.2x"
+          ]
+        },
+        {
+          "label": "Current ratio",
+          "values": [
+            "1.7",
+            "2",
+            "2.2",
+            "1.8",
+            "1.7",
+            "1.6"
+          ]
+        }
+      ]
+    },
+    "cashFlow": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Cash from operations (Valuatum model)",
+          "values": [
+            "9,485",
+            "3,171",
+            "3,691",
+            "9,885",
+            "11,476",
+            "14,707"
+          ]
+        },
+        {
+          "label": "Operating cash flow (Valuatum calculation)",
+          "values": [
+            "2,195",
+            "1,868",
+            "2,616",
+            "9,023",
+            "11,122",
+            "13,745"
+          ]
+        },
+        {
+          "label": "Change in working capital",
+          "values": [
+            "7,474",
+            "9,298",
+            "6,312",
+            "117",
+            "-9",
+            "-15"
+          ]
+        },
+        {
+          "label": "Gross capex",
+          "values": [
+            "10,408",
+            "12,285",
+            "11,201",
+            "16,096",
+            "13,385",
+            "18,514"
+          ]
+        },
+        {
+          "label": "Capex (ex. M&A)",
+          "values": [
+            "-10,408",
+            "-12,285",
+            "-11,201",
+            "-16,096",
+            "-13,385",
+            "-18,514"
+          ]
+        },
+        {
+          "label": "Cash after capex (CFO - gross capex)",
+          "values": [
+            "-923",
+            "-9,114",
+            "-7,510",
+            "-6,211",
+            "-1,909",
+            "-3,808"
+          ]
+        },
+        {
+          "label": "Free operating cash flow (Valuatum def.)",
+          "values": [
+            "-6,467",
+            "-8,791",
+            "-383",
+            "-7,073",
+            "-2,263",
+            "-4,769"
+          ]
+        },
+        {
+          "label": "Free cash flow to firm",
+          "values": [
+            "-6,465",
+            "-8,791",
+            "-383",
+            "-7,073",
+            "-2,263",
+            "-4,769"
+          ]
+        },
+        {
+          "label": "CF from financing",
+          "values": [
+            "8,306",
+            "8,594",
+            "8,301",
+            "8,167",
+            "4,371",
+            "7,829"
+          ]
+        },
+        {
+          "label": "Dividends paid",
+          "values": [
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Net change in cash",
+          "values": [
+            "7,383",
+            "-520",
+            "791",
+            "1,956",
+            "2,461",
+            "4,021"
+          ]
+        }
+      ]
+    },
+    "ratios": {
+      "columns": [
+        "2026E"
+      ],
+      "rows": [
+        {
+          "label": "P/E",
+          "values": [
+            "460.0x"
+          ]
+        },
+        {
+          "label": "EV/EBITDA",
+          "values": [
+            "155.0x"
+          ]
+        },
+        {
+          "label": "EV/EBIT",
+          "values": [
+            "485x"
+          ]
+        },
+        {
+          "label": "P/BV",
+          "values": [
+            "17.8x"
+          ]
+        },
+        {
+          "label": "ROE",
+          "values": [
+            "3.9%"
+          ]
+        },
+        {
+          "label": "DIV YIELD",
+          "values": [
+            "n/a"
+          ]
+        },
+        {
+          "label": "Net debt / EBITDA",
+          "values": [
+            "-0.2x"
+          ]
+        }
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "q": "What is Tesla's share price made of?",
+      "a": "At 384 USD per share, Cars contributes 26 USD, Energy 2 USD, debt and other claims less cash subtract 3 USD, Robotaxi contributes 304 USD and Optimus 54 USD. The split assigns most of the price to businesses that barely sell anything yet."
+    },
+    {
+      "q": "Why does Tesla trade differently from its established-business peers?",
+      "a": "Cars is assigned 13.1x 2028 operating profit against a 7.1x industry median, while Energy is assigned 7.5x, the median of Sungrow, CATL and BYD. The whole company's 168x 2028 EV/EBIT reflects the value assigned to Robotaxi and Optimus beyond current operations."
+    },
+    {
+      "q": "What do analysts forecast for Tesla's sales and profit?",
+      "a": "Analysts forecast USD 145,715m of sales, USD 9,117m of operating profit and USD 7,040m of net earnings in 2028. The price requires USD 2.07tn of sales and USD 430bn of operating profit in 2040."
+    },
+    {
+      "q": "What should Tesla investors watch?",
+      "a": "Key indicators are separate Robotaxi sales, cost per paid mile, Cybercab permits and production, Optimus sales and external deliveries, robot factory output, vehicle deliveries, automotive margins, storage deployments and Energy margins after tariff refunds."
+    },
+    {
+      "q": "How does Valuatum's market report work?",
+      "a": "The analysis holds analysts' forecasts to 2028, values Cars and Energy using peer EV/EBIT multiples, then assigns the remaining share price to Robotaxi and Optimus through 2040 sales, margins, capital requirements, discounting and outcome weights. It describes the price rather than forecasting it."
+    }
+  ],
+  "sources": [
+    "Primary data: Valuatum market report on Tesla, Inc. dated 19 November 2026 (384 USD share price, Cars at 26 USD per share, Energy at 2 USD per share, Robotaxi at 304 USD per share and Optimus at 54 USD per share).",
+    "Competitor context: Cars versus Lucid at 13.1x 2028 EV/EBIT and the industry median of 7.1x; Energy versus Sungrow at 6.6x, CATL at 7.5x and BYD at 8.4x 2028 EV/EBIT. Negative peer multiples are excluded from the peer median and average as outliers, and Robotaxi and Optimus market forecasts cover different scopes.",
+    "Market data: TSLA at 384 USD on 19 November 2026; analysts' forecasts of USD 145,715m sales and USD 9,117m operating profit in 2028; consensus source ChartMill, with 54 analysts, a 399 USD average and a 25-578 USD range. Cash-flow rows are Valuatum model calculations rather than the company's reported cash-flow statement."
+  ]
+}

@@ -1,0 +1,759 @@
+{
+  "id": "tallink-19112026",
+  "slug": "as-tallink-grupp-equity-report",
+  "reportKind": "market-first",
+  "companyName": "AS Tallink Grupp",
+  "ticker": "TAL1T.TL",
+  "exchange": "NASDAQ Tallinn",
+  "country": "Estonia",
+  "sector": "Marine Shipping",
+  "currency": "EUR",
+  "reportDate": "2026-11-19",
+  "profile": "Runs passenger and cargo ferries across the Baltic Sea between Estonia, Finland and Sweden under the Tallink and Silja Line names. It also operates hotels, restaurants and shops in Estonia, Latvia and Lithuania, and hires out ships to other operators.",
+  "headline": {
+    "currentPrice": "0.62 EUR",
+    "marketCap": "EUR 461m",
+    "enterpriseValue": "EUR 980m"
+  },
+  "otherClaims": {
+    "label": "Debt and other claims, less cash",
+    "value": "-0.69 EUR per share"
+  },
+  "multiples": [
+    {
+      "label": "EV/EBIT 2026",
+      "value": "16x"
+    },
+    {
+      "label": "EV/EBIT 2028",
+      "value": "12x"
+    },
+    {
+      "label": "P/E 2026",
+      "value": "18x"
+    }
+  ],
+  "priceStats": {},
+  "summary": [
+    "Tallink (TAL1T.TL, NASDAQ Tallinn) runs Baltic passenger and cargo ferries, hotels, restaurants, shops and vessel charters. The share price was 0.62 EUR on 19 November 2026, implying a market capitalisation of EUR 461m and an enterprise value of EUR 980m. In this Valuatum market report dated 19 November 2026, analysts' forecasts run to 2028, when revenue reaches EUR 801m and operating profit reaches EUR 82m. The operating model spans four businesses, with the share price read through enterprise value divided by operating profit rather than through a target price or recommendation.",
+    "The share price is split between Estonia–Finland at 0.50 EUR per share, Finland–Sweden at 0.36 EUR per share, Hospitality & charter at 0.32 EUR per share and Estonia–Sweden at 0.13 EUR per share. Together, the businesses contribute 1.31 EUR per share before debt and other claims. The implied multiples are 11.0x 2028 operating profit for Estonia–Finland, 11.0x for Finland–Sweden, 16.0x for Hospitality & charter and 11.0x for Estonia–Sweden. Debt and other claims, less cash, subtract 0.69 EUR per share, leaving the 0.62 EUR share price.",
+    "The businesses together trade at about 12x 2028 operating profit against listed-industry medians of about 10.5x, with each allocated business above its relevant median. The premium rests on Estonia–Finland's roughly 48% Tallinn–Helsinki passenger share, Tallink's sole Tallinn–Stockholm passenger position in 2025 and contracted charter income. The key tests are the Silja Europa extension or replacement after 31 January 2027, a return to EUR 3.3m of January–September profit on Finland–Sweden in 2027, and Estonia–Sweden third-quarter sales above EUR 26.5m."
+  ],
+  "thesis": [
+    {
+      "num": "01",
+      "title": "What You Pay For",
+      "metric": "1.31 EUR",
+      "text": "The share price allocates 1.31 EUR per share to four businesses: Estonia–Finland, Finland–Sweden, Hospitality & charter and Estonia–Sweden. Debt and other claims, less cash, subtract 0.69 EUR per share, leaving 0.62 EUR. The price therefore rests on forecast ferry, hotel, restaurant and charter profit rather than one operating route."
+    },
+    {
+      "num": "02",
+      "title": "Why Above Peers",
+      "metric": "12x vs 10.5x",
+      "text": "The businesses together cost about 12x 2028 operating profit, above listed peers at about 10.5x. The differentiation is route position and contracted income: Estonia–Finland carried about 48% of Tallinn–Helsinki passengers, Tallink was the only Tallinn–Stockholm passenger operator, and Superfast IX was chartered for 36 months."
+    },
+    {
+      "num": "03",
+      "title": "What To Watch",
+      "metric": "31 Jan 2027",
+      "text": "The nearest contract test is the Silja Europa charter ending on 31 January 2027, with a one-year extension option. The wider evidence is quarterly profit and sales: Finland–Sweden needs to recover from a EUR 2.7m January–September 2026 loss, while Estonia–Sweden must rebuild sales after the Paldiski–Kapellskär closure."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Estonia–Finland",
+      "share": "0.50 EUR per share",
+      "economics": "11.0x 2028 operating profit · EUR 34m forecast operating profit · peers median 9.5x",
+      "text": "Estonia–Finland carries passengers, cars and freight between Estonia and Finland. Tallink reported revenue of EUR 314m from outside customers in 2025, with 3,605,948 passengers and 179,370 cargo units, and operated three vessels. The allocation gives the route 2028 revenue of EUR 329m and operating profit of EUR 34m, a 10% margin, against 0.50 EUR per share and 11.0x forecast operating profit. Its 2025 segment result was EUR 70m, or 22.4% of outside revenue, but that measure is before administrative expenses, finance costs and taxes and is not directly comparable with the allocated operating profit. The premium to the 9.5x industry median rests mainly on the roughly 48% Tallinn–Helsinki passenger share. Freight remains contested: cargo units fell 20.0% in 2025 and Eckerö Line held a 46% cargo share."
+    },
+    {
+      "name": "Finland–Sweden",
+      "share": "0.36 EUR per share",
+      "economics": "11.0x 2028 operating profit · EUR 24m forecast operating profit · peers median 9.5x",
+      "text": "Finland–Sweden operates Baltic cruise ferries carrying passengers, cabins, onboard customers and freight. The route produced revenue of EUR 225m from outside customers in 2025, carried 1,382,644 passengers and represented about 36% of Tallink's passenger traffic. The allocation gives it 2028 revenue of EUR 236m and operating profit of EUR 24m, a 10% margin, valued at 0.36 EUR per share and 11.0x forecast operating profit. The forecast requires a marked recovery: the reported segment result was only EUR 1.328m on EUR 225.477m of revenue in 2025, while January–September 2026 produced a EUR 2.7m loss after passenger numbers rose 7.5%. A return to the EUR 3.3m January–September 2025 profit in 2027 would make the allocated margin more credible; continued losses would leave the multiple resting on profit not yet visible in the accounts."
+    },
+    {
+      "name": "Hospitality & charter",
+      "share": "0.32 EUR per share",
+      "economics": "16.0x 2028 operating profit · EUR 15m forecast operating profit · peers median 14.3x",
+      "text": "Hospitality & charter combines vessel leasing with hotels, restaurants and shops. At the end of the third quarter of 2026 it included four hotels and 19 Burger King restaurants across Estonia, Latvia and Lithuania, while three vessels were on charter. Charter income was EUR 54.9m in 2025 and EUR 42.8m in the first nine months of 2026. The allocation gives the segment 2028 revenue of EUR 147m and operating profit of EUR 15m, a 10% margin, valued at 0.32 EUR per share and 16.0x forecast operating profit. That sits above the 14.3x industry median but below the 18.3x upper quartile. Contracted income can justify a higher multiple than ferry crossings dependent on daily load factors, but concentration cuts the other way: one charter ending matters when only three vessels were on charter. Silja Europa's 31 January 2027 expiry is the nearest test."
+    },
+    {
+      "name": "Estonia–Sweden",
+      "share": "0.13 EUR per share",
+      "economics": "11.0x 2028 operating profit · EUR 9m forecast operating profit · peers median 9.5x",
+      "text": "Estonia–Sweden sells passenger crossings and vehicle and freight capacity between Estonia and Sweden. Revenue from outside customers was EUR 85m in 2025, with 542,540 passengers and 35,881 cargo units, while two vessels operated at year-end. The allocation assumes 2028 revenue of EUR 89m and operating profit of EUR 9m, a 10% margin, valued at 0.13 EUR per share and 11.0x forecast operating profit. That is a substantial recovery from the reported 2025 segment loss of EUR 1.240m on EUR 85.258m of revenue. The market position helps: Tallink was the only passenger operator between Tallinn and Stockholm in 2025. However, Paldiski–Kapellskär closed when Superfast IX was chartered, reducing cargo volumes. Third-quarter 2026 revenue was EUR 26.1m against EUR 26.5m a year earlier, making revenue recovery and the route's annual result the critical evidence."
+    }
+  ],
+  "coreAnalysis": [
+    {
+      "heading": "What the price pays for",
+      "text": "Tallink's 0.62 EUR share price is not assigned to one ferry operation. The allocation places 0.50 EUR per share on Estonia–Finland, 0.36 EUR on Finland–Sweden, 0.32 EUR on Hospitality & charter and 0.13 EUR on Estonia–Sweden. The four operating pools therefore total 1.31 EUR per share before debt and other claims, while the forecast end-2026 deduction is 0.69 EUR per share. At group level, EUR 461m of equity value plus EUR 519m of net debt produces EUR 980m of enterprise value. That equates to 16x 2026 operating profit and 12x 2028 operating profit, against analysts' 2028 operating profit forecast of EUR 82m. The allocation is especially dependent on recovery in the two weaker ferry routes. Finland–Sweden is assigned EUR 24m of 2028 operating profit despite a EUR 2.7m January–September 2026 loss, and Estonia–Sweden is assigned EUR 9m despite a EUR 1.240m 2025 segment loss. Hospitality & charter adds contracted charter exposure alongside hotels and restaurants. The share price is therefore made of forecast recovery, route positions and charter continuity, less substantial net debt, rather than simply the reported 2025 earnings base."
+    },
+    {
+      "heading": "Why the price is above peers",
+      "text": "Each business is allocated a multiple above its industry median, but the reasons differ. Estonia–Finland and Finland–Sweden are each read at 11.0x 2028 operating profit against the Marine Shipping median of 9.5x. Estonia–Finland has the strongest established position, with about 48% of Tallinn–Helsinki passenger traffic in 2025, although its cargo units fell 20.0% and Eckerö Line reported a 46% cargo share. Finland–Sweden's premium is more conditional: its 10% allocated 2028 margin is well above the EUR 1.328m 2025 segment result on EUR 225.477m of revenue, and a 7.5% passenger increase in January–September 2026 has not yet generated profit. Hospitality & charter is allocated 16.0x against a 14.3x Travel Lodging median. Its signed vessel agreements offer income different from ferry load factors, but three charter vessels create concentration. Estonia–Sweden also stands at 11.0x against 9.5x despite its EUR 1.240m 2025 loss, because Tallink was the only Tallinn–Stockholm passenger operator. The premium is consequently a price for positions, contracted income and forecast normalisation, not a uniform sector effect."
+    },
+    {
+      "heading": "What to watch",
+      "text": "The next decisive evidence is contractual and operational. Silja Europa's charter ends on 31 January 2027, with a one-year extension option. An extension preserves contracted income; an unextended charter leaves Hospitality & charter with a vessel to place, while the segment reported EUR 42.8m of charter income in the first nine months of 2026 against EUR 54.9m for all of 2025. Superfast IX, now St Patrick, was leased from 1 May 2026 for 36 months, but Tallink disclosed no rate, so its contribution to the EUR 15m 2028 operating profit allocation remains unquantified. Finland–Sweden is the clearest recovery test: a return to the EUR 3.3m January–September 2025 profit in the same period of 2027 would support the allocated EUR 24m 2028 operating profit, whereas another loss would point towards roughly EUR 11m if a 4.7% margin were applied to EUR 236m of revenue. Estonia–Sweden needs third-quarter revenue above EUR 26.5m in 2027 after EUR 26.1m in the third quarter of 2026. Across the group, quarterly operating profit, passenger share, cargo units and revenue will determine whether the allocated multiples remain supported by actual progress."
+    }
+  ],
+  "risks": [
+    "Silja Europa charter expiry (Hospitality & charter): the charter may end on 31 January 2027 without the optional one-year extension, leaving a vessel to place and creating a gap in contracted income, with quarterly vessel-charter income below EUR 54.9m as the early warning.",
+    "Finland–Sweden recovery failure (Finland–Sweden): passenger growth may not convert into revenue and profit, leaving the route below the EUR 24m 2028 operating profit allocation; the January–September segment result is the early warning after a EUR 2.7m loss in 2026.",
+    "Estonia–Sweden route weakness (Estonia–Sweden): the Paldiski–Kapellskär closure may not be offset by the remaining Tallinn–Stockholm service, leaving the route short of EUR 9m of 2028 operating profit; third-quarter revenue below EUR 26.5m is the early warning.",
+    "Freight competition (Estonia–Finland): cargo volumes may continue falling while vessel costs remain, making the allocated 10% margin harder to achieve; quarterly cargo units below the 20.0% decline recorded in 2025 are the early warning.",
+    "Charter concentration (Hospitality & charter): the segment depends on a small number of vessels and contracts, so one contract ending can materially affect income; charter income below EUR 42.8m for the first nine months of 2026 annualised is the early warning."
+  ],
+  "catalysts": [
+    "Silja Europa extension (near-term, Hospitality & charter): a one-year extension after 31 January 2027 would preserve contracted vessel income and support the segment's EUR 15m 2028 operating profit allocation.",
+    "Finland–Sweden returns to profit (near-term, Finland–Sweden): a January–September 2027 result matching the EUR 3.3m profit recorded in 2025 would show that passenger growth is converting into earnings.",
+    "Estonia–Sweden sales recovery (near-term, Estonia–Sweden): third-quarter 2027 revenue above EUR 26.5m would show that the remaining service has recovered the summer gap after the Paldiski–Kapellskär closure.",
+    "Superfast IX contribution disclosed (medium-term, Hospitality & charter): a disclosed charter rate would clarify how the 36-month agreement supports the EUR 15m 2028 operating profit allocation.",
+    "Freight stabilisation (medium-term, Estonia–Finland): cargo units stopping their 20.0% 2025 decline would show that freight is no longer pulling on the route's allocated margin."
+  ],
+  "financials": {
+    "note": "All figures in EUR millions unless noted; per-share data in EUR.",
+    "incomeStatement": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Net Sales",
+          "values": [
+            "835",
+            "786",
+            "765",
+            "787",
+            "793",
+            "801"
+          ]
+        },
+        {
+          "label": "EBITDA",
+          "values": [
+            "215",
+            "175",
+            "130",
+            "120",
+            "133",
+            "144"
+          ]
+        },
+        {
+          "label": "EBITDA margin",
+          "values": [
+            "25.7%",
+            "22.3%",
+            "17.0%",
+            "15.2%",
+            "16.8%",
+            "17.9%"
+          ]
+        },
+        {
+          "label": "Depreciation",
+          "values": [
+            "-101",
+            "-98",
+            "-80",
+            "-60",
+            "-61",
+            "-61"
+          ]
+        },
+        {
+          "label": "Operating Profit (EBIT)",
+          "values": [
+            "113",
+            "77",
+            "50",
+            "60",
+            "72",
+            "82"
+          ]
+        },
+        {
+          "label": "EBIT margin",
+          "values": [
+            "13.6%",
+            "9.9%",
+            "6.6%",
+            "7.6%",
+            "9.1%",
+            "10.3%"
+          ]
+        },
+        {
+          "label": "Net financial items",
+          "values": [
+            "-36",
+            "-28",
+            "-21",
+            "-20",
+            "-19",
+            "-18"
+          ]
+        },
+        {
+          "label": "Pre-tax Profit",
+          "values": [
+            "78",
+            "49",
+            "29",
+            "40",
+            "53",
+            "64"
+          ]
+        },
+        {
+          "label": "Net Earnings",
+          "values": [
+            "79",
+            "40",
+            "17",
+            "26",
+            "42",
+            "51"
+          ]
+        },
+        {
+          "label": "EPS",
+          "values": [
+            "0.1",
+            "0.1",
+            "0",
+            "0",
+            "0.1",
+            "0.1"
+          ]
+        },
+        {
+          "label": "DPS",
+          "values": [
+            "0",
+            "0.1",
+            "0.1",
+            "0",
+            "0",
+            "0.1"
+          ]
+        },
+        {
+          "label": "Payout ratio",
+          "values": [
+            "—",
+            "110.8%",
+            "258.4%",
+            "80.0%",
+            "80.0%",
+            "80.0%"
+          ]
+        }
+      ]
+    },
+    "balanceSheet": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Tangible assets",
+          "values": [
+            "1,378",
+            "1,310",
+            "1,183",
+            "1,250",
+            "1,259",
+            "1,272"
+          ]
+        },
+        {
+          "label": "Intangibles",
+          "values": [
+            "17",
+            "24",
+            "20",
+            "21",
+            "21",
+            "21"
+          ]
+        },
+        {
+          "label": "Goodwill",
+          "values": [
+            "11",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Other non-current assets",
+          "values": [
+            "5",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Non-current assets",
+          "values": [
+            "1,410",
+            "1,334",
+            "1,203",
+            "1,271",
+            "1,281",
+            "1,293"
+          ]
+        },
+        {
+          "label": "Inventories",
+          "values": [
+            "41",
+            "48",
+            "46",
+            "47",
+            "48",
+            "48"
+          ]
+        },
+        {
+          "label": "Receivables",
+          "values": [
+            "40",
+            "41",
+            "47",
+            "44",
+            "44",
+            "44"
+          ]
+        },
+        {
+          "label": "Cash & equivalents",
+          "values": [
+            "42",
+            "19",
+            "13",
+            "16",
+            "16",
+            "16"
+          ]
+        },
+        {
+          "label": "Current assets",
+          "values": [
+            "123",
+            "108",
+            "106",
+            "107",
+            "107",
+            "108"
+          ]
+        },
+        {
+          "label": "Assets outside the model's subtotals",
+          "values": [
+            "22",
+            "22",
+            "22",
+            "22",
+            "22",
+            "22"
+          ]
+        },
+        {
+          "label": "Total Assets",
+          "values": [
+            "1,555",
+            "1,464",
+            "1,331",
+            "1,399",
+            "1,410",
+            "1,424"
+          ]
+        },
+        {
+          "label": "Equity",
+          "values": [
+            "786",
+            "782",
+            "750",
+            "731",
+            "753",
+            "770"
+          ]
+        },
+        {
+          "label": "Long-term debt",
+          "values": [
+            "469",
+            "452",
+            "369",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Short-term debt",
+          "values": [
+            "86",
+            "105",
+            "77",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Long-term liabilities",
+          "values": [
+            "451",
+            "452",
+            "369",
+            "267",
+            "261",
+            "259"
+          ]
+        },
+        {
+          "label": "Current liabilities",
+          "values": [
+            "224",
+            "230",
+            "212",
+            "401",
+            "396",
+            "395"
+          ]
+        },
+        {
+          "label": "Liabilities outside the model's subtotals",
+          "values": [
+            "95",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "Total liabilities & equity",
+          "values": [
+            "1,555",
+            "1,464",
+            "1,331",
+            "1,399",
+            "1,410",
+            "1,424"
+          ]
+        },
+        {
+          "label": "Other interest-bearing items in net debt",
+          "values": [
+            "95",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "Net debt",
+          "values": [
+            "607",
+            "538",
+            "432",
+            "519",
+            "507",
+            "502"
+          ]
+        },
+        {
+          "label": "Capital invested",
+          "values": [
+            "1,299",
+            "1,320",
+            "1,183",
+            "1,250",
+            "1,259",
+            "1,272"
+          ]
+        },
+        {
+          "label": "Equity ratio",
+          "values": [
+            "50.5%",
+            "53.4%",
+            "56.4%",
+            "52.2%",
+            "53.4%",
+            "54.1%"
+          ]
+        },
+        {
+          "label": "Gearing",
+          "values": [
+            "77.3%",
+            "68.7%",
+            "57.7%",
+            "70.9%",
+            "67.3%",
+            "65.2%"
+          ]
+        },
+        {
+          "label": "Net debt / EBITDA",
+          "values": [
+            "2.8x",
+            "3.1x",
+            "3.3x",
+            "4.3x",
+            "3.8x",
+            "3.5x"
+          ]
+        },
+        {
+          "label": "Current ratio",
+          "values": [
+            "0.6",
+            "0.5",
+            "0.5",
+            "0.3",
+            "0.3",
+            "0.3"
+          ]
+        }
+      ]
+    },
+    "cashFlow": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Cash from operations (Valuatum model)",
+          "values": [
+            "166",
+            "117",
+            "103",
+            "86",
+            "103",
+            "112"
+          ]
+        },
+        {
+          "label": "Operating cash flow (Valuatum calculation)",
+          "values": [
+            "200",
+            "140",
+            "119",
+            "99",
+            "118",
+            "127"
+          ]
+        },
+        {
+          "label": "Change in working capital",
+          "values": [
+            "14",
+            "21",
+            "-6",
+            "-1",
+            "-0",
+            "-0"
+          ]
+        },
+        {
+          "label": "Gross capex",
+          "values": [
+            "38",
+            "3",
+            "-69",
+            "128",
+            "71",
+            "74"
+          ]
+        },
+        {
+          "label": "Capex (ex. M&A)",
+          "values": [
+            "-38",
+            "-3",
+            "69",
+            "-128",
+            "-71",
+            "-74"
+          ]
+        },
+        {
+          "label": "Cash after capex (CFO - gross capex)",
+          "values": [
+            "128",
+            "114",
+            "34",
+            "-42",
+            "33",
+            "38"
+          ]
+        },
+        {
+          "label": "Free operating cash flow (Valuatum def.)",
+          "values": [
+            "167",
+            "155",
+            "188",
+            "-29",
+            "48",
+            "53"
+          ]
+        },
+        {
+          "label": "Free cash flow to firm",
+          "values": [
+            "167",
+            "155",
+            "188",
+            "-29",
+            "48",
+            "53"
+          ]
+        },
+        {
+          "label": "CF from financing",
+          "values": [
+            "-199",
+            "-118",
+            "-160",
+            "44",
+            "-33",
+            "-38"
+          ]
+        },
+        {
+          "label": "Dividends paid",
+          "values": [
+            "—",
+            "—",
+            "-45",
+            "-45",
+            "-21",
+            "-34"
+          ]
+        },
+        {
+          "label": "Net change in cash",
+          "values": [
+            "-71",
+            "-5",
+            "12",
+            "2",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    "ratios": {
+      "columns": [
+        "2026E"
+      ],
+      "rows": [
+        {
+          "label": "P/E",
+          "values": [
+            "18.0x"
+          ]
+        },
+        {
+          "label": "EV/EBITDA",
+          "values": [
+            "8.2x"
+          ]
+        },
+        {
+          "label": "EV/EBIT",
+          "values": [
+            "16x"
+          ]
+        },
+        {
+          "label": "P/FCF",
+          "values": [
+            "—"
+          ]
+        },
+        {
+          "label": "P/BV",
+          "values": [
+            "0.6x"
+          ]
+        },
+        {
+          "label": "Dividend Yield",
+          "values": [
+            "4.5%"
+          ]
+        },
+        {
+          "label": "Net Debt / EBITDA",
+          "values": [
+            "4.3x"
+          ]
+        }
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "q": "What is Tallink's share price made of?",
+      "a": "The 0.62 EUR share price is allocated to Estonia–Finland at 0.50 EUR per share, Finland–Sweden at 0.36 EUR, Hospitality & charter at 0.32 EUR and Estonia–Sweden at 0.13 EUR. The businesses total 1.31 EUR per share before debt and other claims, which subtract 0.69 EUR per share."
+    },
+    {
+      "q": "Why does Tallink trade above its ferry and travel peers?",
+      "a": "The allocated businesses together trade at about 12x 2028 operating profit against listed peers at about 10.5x. The premium reflects Estonia–Finland's roughly 48% Tallinn–Helsinki passenger share, Tallink's sole Tallinn–Stockholm passenger position and contracted charter income, while Finland–Sweden and Estonia–Sweden depend on forecast recovery."
+    },
+    {
+      "q": "What do analysts forecast for Tallink's sales and profit?",
+      "a": "Analysts forecast revenue of EUR 801m and operating profit of EUR 82m in 2028, compared with revenue of EUR 765m and operating profit of EUR 50m in 2025. Net earnings are forecast at EUR 51m in 2028, versus EUR 17m in 2025."
+    },
+    {
+      "q": "What should Tallink investors watch?",
+      "a": "The main tests are the Silja Europa charter expiry on 31 January 2027, Finland–Sweden returning towards the EUR 3.3m January–September 2025 profit, and Estonia–Sweden third-quarter revenue exceeding EUR 26.5m after the Paldiski–Kapellskär closure. Quarterly cargo, passenger share, charter income and operating profit provide the early evidence."
+    },
+    {
+      "q": "How does Valuatum's Tallink market report work?",
+      "a": "Analysts' company-wide forecasts are held unchanged to 2028, then allocated between four businesses using reported segment results and revenue. Each business is compared with peer EV/EBIT measures, and one multiple per business is read from the 0.62 EUR share price so the business allocations, less 0.69 EUR per share of debt and other claims, add back to 0.62 EUR."
+    }
+  ],
+  "sources": [
+    "Primary data: Valuatum market report on AS Tallink Grupp dated 19 November 2026 (0.62 EUR share price, the split between Estonia–Finland, Finland–Sweden, Hospitality & charter and Estonia–Sweden).",
+    "Competitor context: DFDS A/S, Viking Line, Irish Continental Group, Scandic Hotels Group AB (publ), SFL Corporation Ltd. and industry quartiles; Marine Shipping multiples of 4.6x / 9.5x / 12.9x and Travel Lodging multiples of 11.1x / 14.3x / 18.3x. Comparisons for Estonia–Sweden include peer multiples on reported 2025 operating profit rather than 2028 forecasts, so they are not like-for-like.",
+    "Market data: TAL1T.TL, 0.62 EUR on 19 November 2026, analysts' forecasts of EUR 801m revenue and EUR 82m operating profit in 2028, and the analysts' consensus forecast source held in the Valuatum financial model. The model's cash-flow rows are Valuatum calculations rather than Tallink's reported cash-flow statement, and the quarterly 2026 EBITDA split does not add to the annual forecast."
+  ]
+}

@@ -14,7 +14,7 @@
 ## Free sample equity reports
 - [Stora Enso (STERV.HE) AI equity report](https://www.aiequityreports.com/reports/stora-enso-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Tesla (TSLA) AI equity report](https://www.aiequityreports.com/reports/tesla-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
-- [UPM (UPM.HE) AI equity report](https://www.aiequityreports.com/reports/upm-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [UPM-Kymmene (UPM.HE) AI equity report](https://www.aiequityreports.com/reports/upm-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 
 ## Paid equity reports (free preview available)
 - [Adobe (ADBE) AI equity report](https://www.aiequityreports.com/reports/adobe-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
@@ -22,7 +22,9 @@
 - [Alphabet (GOOGL) AI equity report](https://www.aiequityreports.com/reports/alphabet-equity-report.html): HOLD, target 312.70 USD (current 342.00 USD).
 - [Amazon.com (AMZN) AI equity report](https://www.aiequityreports.com/reports/amazon-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Apple (AAPL) AI equity report](https://www.aiequityreports.com/reports/apple-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [AS Tallink Grupp (TAL1T.TL) AI equity report](https://www.aiequityreports.com/reports/as-tallink-grupp-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Auroora Yhtiöt (AUROORA.HE) AI equity report](https://www.aiequityreports.com/reports/auroora-yhtiot-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [AutoNation (AN) AI equity report](https://www.aiequityreports.com/reports/autonation-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Consti (CONSTI.HE) AI equity report](https://www.aiequityreports.com/reports/consti-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Elisa (ELISA.HE) AI equity report](https://www.aiequityreports.com/reports/elisa-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Fortum (FORTUM.HE) AI equity report](https://www.aiequityreports.com/reports/fortum-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
@@ -47,6 +49,7 @@
 - [The Coca-Cola Company (KO) AI equity report](https://www.aiequityreports.com/reports/the-coca-cola-company-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Trainers' House (TRH1V.HE) AI equity report](https://www.aiequityreports.com/reports/trainers-house-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Vaisala (VAIAS.HE) AI equity report](https://www.aiequityreports.com/reports/vaisala-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [VEON (VEON) AI equity report](https://www.aiequityreports.com/reports/veon-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Wärtsilä (WRT1V.HE) AI equity report](https://www.aiequityreports.com/reports/wartsila-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 
 ## Stock comparisons
@@ -71,7 +74,7 @@
 - Analyst revision: an analyst's plain-language instruction changes the assumptions; the revised forecast runs through Valuatum's financial model and a 12-month target follows.
 
 ## Company overview pages
-2111 company overview pages include profiles and, where available, financial figures.
+2110 company overview pages include profiles and, where available, financial figures.
 Some describe historical listings or renamed companies; check each page for report availability.
 They are listed in
 [the company index](https://www.aiequityreports.com/companies.html) and in [sitemap.xml](https://www.aiequityreports.com/sitemap.xml).
