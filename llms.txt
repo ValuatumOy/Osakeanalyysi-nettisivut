@@ -23,6 +23,7 @@
 - [Amazon.com (AMZN) AI equity report](https://www.aiequityreports.com/reports/amazon-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Apple (AAPL) AI equity report](https://www.aiequityreports.com/reports/apple-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [AS Tallink Grupp (TAL1T.TL) AI equity report](https://www.aiequityreports.com/reports/as-tallink-grupp-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [Aspo (ASPO.HE) AI equity report](https://www.aiequityreports.com/reports/aspo-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Auroora Yhtiöt (AUROORA.HE) AI equity report](https://www.aiequityreports.com/reports/auroora-yhtiot-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [AutoNation (AN) AI equity report](https://www.aiequityreports.com/reports/autonation-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Consti (CONSTI.HE) AI equity report](https://www.aiequityreports.com/reports/consti-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
@@ -40,7 +41,7 @@
 - [NVIDIA (NVDA) AI equity report](https://www.aiequityreports.com/reports/nvidia-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Olvi (OLVAS.HE) AI equity report](https://www.aiequityreports.com/reports/olvi-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Oriola (ORIOLA.HE) AI equity report](https://www.aiequityreports.com/reports/oriola-equity-report.html): BUY, target 1.60 EUR (current 0.93 EUR).
-- [Orion (ORNAV.HE) AI equity report](https://www.aiequityreports.com/reports/orion-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [Orion (ORNBV.HE) AI equity report](https://www.aiequityreports.com/reports/orion-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Pandora (PNDORA.CO) AI equity report](https://www.aiequityreports.com/reports/pandora-equity-report.html): BUY, target 1,112.30 DKK (current 807.40 DKK).
 - [Puuilo (PUUILO.HE) AI equity report](https://www.aiequityreports.com/reports/puuilo-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Recursion Pharmaceuticals (RXRX) AI equity report](https://www.aiequityreports.com/reports/recursion-pharmaceuticals-equity-report.html): SELL, target 4.10 USD (current 4.84 USD).
@@ -74,7 +75,7 @@
 - Analyst revision: an analyst's plain-language instruction changes the assumptions; the revised forecast runs through Valuatum's financial model and a 12-month target follows.
 
 ## Company overview pages
-2110 company overview pages include profiles and, where available, financial figures.
+2109 company overview pages include profiles and, where available, financial figures.
 Some describe historical listings or renamed companies; check each page for report availability.
 They are listed in
 [the company index](https://www.aiequityreports.com/companies.html) and in [sitemap.xml](https://www.aiequityreports.com/sitemap.xml).
