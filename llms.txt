@@ -36,6 +36,7 @@
 - [Metso Outotec (METSO.HE) AI equity report](https://www.aiequityreports.com/reports/metso-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Neste (NESTE.HE) AI equity report](https://www.aiequityreports.com/reports/neste-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Nokia (NOKIA.HE) AI equity report](https://www.aiequityreports.com/reports/nokia-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [Nokian Tyres (TYRES.HE) AI equity report](https://www.aiequityreports.com/reports/nokian-renkaat-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Novo Nordisk (NOVO-B.CO) AI equity report](https://www.aiequityreports.com/reports/novo-nordisk-equity-report.html): BUY, target 404.50 DKK (current 300.15 DKK).
 - [Nurminen Logistics (NLG1V.HE) AI equity report](https://www.aiequityreports.com/reports/nurminen-logistics-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [NVIDIA (NVDA) AI equity report](https://www.aiequityreports.com/reports/nvidia-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
@@ -75,7 +76,7 @@
 - Analyst revision: an analyst's plain-language instruction changes the assumptions; the revised forecast runs through Valuatum's financial model and a 12-month target follows.
 
 ## Company overview pages
-2109 company overview pages include profiles and, where available, financial figures.
+2108 company overview pages include profiles and, where available, financial figures.
 Some describe historical listings or renamed companies; check each page for report availability.
 They are listed in
 [the company index](https://www.aiequityreports.com/companies.html) and in [sitemap.xml](https://www.aiequityreports.com/sitemap.xml).

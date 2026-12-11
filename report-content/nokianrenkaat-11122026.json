@@ -1,0 +1,747 @@
+{
+  "id": "nokianrenkaat-11122026",
+  "slug": "nokian-renkaat-equity-report",
+  "reportKind": "market-first",
+  "companyName": "Nokian Tyres plc",
+  "ticker": "TYRES.HE",
+  "exchange": "NASDAQ Helsinki",
+  "country": "Finland",
+  "sector": "Auto parts",
+  "currency": "EUR",
+  "reportDate": "2026-12-11",
+  "profile": "Makes winter, summer and all-season tyres for cars, SUVs and vans, as well as tyres for tractors, forestry machines, trucks and other heavy equipment. It sells through distributors, vehicle makers and Vianor, its tyre shops and service centres in Finland, Sweden and Norway.",
+  "headline": {
+    "currentPrice": "13.7 EUR",
+    "marketCap": "EUR 1.9bn",
+    "enterpriseValue": "EUR 2.6bn"
+  },
+  "otherClaims": {
+    "label": "Debt and other claims, less cash",
+    "value": "-5.1 EUR per share"
+  },
+  "consensusTarget": {
+    "value": "13.3 EUR",
+    "analysts": "9",
+    "range": "9.0-15.5 EUR",
+    "source": "StockAnalysis (S&P Global analyst estimates)"
+  },
+  "multiples": [
+    {
+      "label": "EV/EBIT 2026",
+      "value": "24x"
+    },
+    {
+      "label": "EV/EBIT 2028",
+      "value": "12x"
+    },
+    {
+      "label": "P/E 2026",
+      "value": "36x"
+    }
+  ],
+  "priceStats": {
+    "week52High": "16.7 EUR",
+    "week52Low": "8.6 EUR",
+    "oneYearChange": "+57%",
+    "threeYearChange": "+68%"
+  },
+  "summary": [
+    "Nokian Tyres plc (TYRES.HE, NASDAQ Helsinki) makes passenger-car, heavy-equipment and other tyres, and operates the Vianor retail and service network. The share price was 13.7 EUR on 11 December 2026, against market capitalisation of EUR 1.9bn and enterprise value of EUR 2.6bn. In this Valuatum market report dated 11 December 2026, analysts' forecasts run to 2028, when sales reach EUR 1,708m and operating profit reaches EUR 215m. The share price therefore reflects a business recovering from the Romanian factory ramp-up, weak recent profitability and substantial forecast improvement across the three operating businesses.",
+    "The businesses contribute 18.8 EUR per share before debt and other claims: passenger car tyres contribute 13.0 EUR, heavy tyres 3.7 EUR and Vianor 2.1 EUR. Passenger car tyres are priced at 12.2x 2028 operating profit of EUR 147m, heavy tyres at 12.2x 2028 operating profit of EUR 42m, and Vianor at 11.8x 2028 operating profit of EUR 25m. Debt and other claims, less cash, remove 5.1 EUR per share, leaving the 13.7 EUR share price. The whole company is consequently priced at 12x 2028 operating profit, while the peer comparison is about 8.5x.",
+    "The price sits above the listed peer ranges because the businesses require a recovery that peers do not: Oradea must approach 6 million tyres of annual capacity, Heavy tyres must recover from weak forestry volumes, and Vianor must move from a -1.0% 2025 margin towards 6%. The key evidence is the 2026 group margin guidance above 10%, the Q3 passenger-car margin of 17.4%, Oradea's timing and the full-year margins of all three businesses."
+  ],
+  "thesis": [
+    {
+      "num": "01",
+      "title": "Three tyre businesses",
+      "metric": "12x",
+      "text": "The 13.7 EUR share price rests on passenger car tyres, Heavy tyres and Vianor. Together they contribute 18.8 EUR per share before debt and other claims, and each is priced at about 12x forecast 2028 operating profit."
+    },
+    {
+      "num": "02",
+      "title": "Premium to peers",
+      "metric": "8.5x",
+      "text": "The businesses are priced at about 12x 2028 operating profit against listed peers at about 8.5x. Oradea's new capacity, specialist Heavy tyres and Vianor's workshop recovery provide the operating explanations for that premium."
+    },
+    {
+      "num": "03",
+      "title": "Margin and output",
+      "metric": "6m tyres",
+      "text": "The decisive evidence is operational: 2026 group margin guidance is above 10%, Oradea is expected to reach 6 million tyres a year by end-2027, and Vianor must move from a -1.0% margin towards 6%."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Passenger car tyres",
+      "share": "13.0 EUR per share",
+      "economics": "12.2x 2028 operating profit · EUR 147m operating profit · peers 7.4x-9.7x, median 8.8x",
+      "text": "Passenger car tyres are the largest pool, with 13.0 EUR per share, or 69% of the 18.8 EUR contributed by the businesses before debt and other claims. The split assigns EUR 147m of 2028 operating profit on roughly EUR 1bn of sales, a 15% margin, compared with an adjusted 9.4% margin and EUR 81m of adjusted operating profit in 2025. The Romanian Oradea factory made about one million tyres in 2025 against planned annual capacity of 6 million, leaving fixed costs spread over too few tyres. Q3 2026 provided support with a 17.4% operating margin, but one quarter does not establish a full-year outcome. The 12.2x multiple exceeds the five-peer range of 7.4x-9.7x because the price assumes capacity-led margin expansion towards established peer profitability."
+    },
+    {
+      "name": "Heavy tyres",
+      "share": "3.7 EUR per share",
+      "economics": "12.2x 2028 operating profit · EUR 42m operating profit · peers 7.4x-9.7x, median 8.3x",
+      "text": "Heavy tyres contribute 3.7 EUR per share, or 20% of the 18.8 EUR businesses total before debt and other claims. The split assigns EUR 42m of 2028 operating profit on EUR 272m of sales, implying a 16% margin, versus EUR 24.3m of adjusted operating profit and a 10.5% margin in 2025. The business serves farm, forestry, truck, bus, port, mining and other heavy machinery customers, with specialist forestry and mining tyres supporting mix and pricing. Weak forestry volumes reduced fourth-quarter 2025 sales, showing the sensitivity of a largely single-plant operation to volume. The 12.2x multiple is above all three listed peers, whose range is 7.4x-9.7x, so the price relies on both recovery in demand and durable specialist economics."
+    },
+    {
+      "name": "Vianor",
+      "share": "2.1 EUR per share",
+      "economics": "11.8x 2028 operating profit · EUR 25m operating profit · industry quartiles 4.6x / 6.9x / 9.4x",
+      "text": "Vianor contributes 2.1 EUR per share, or 11% of the 18.8 EUR businesses total before debt and other claims. The network operated 170 own service centres and had 349 partners at the end of 2025, selling tyres and services including fitting, storage and vehicle maintenance in Finland, Sweden and Norway. Sales were EUR 364m in 2025, while the split assumes EUR 427m in 2028 and EUR 25m of operating profit, a 6% margin. That assumption contrasts with a EUR 4m loss and -1.0% margin in 2025, despite EUR 11.2m of fourth-quarter operating profit. At 11.8x forecast operating profit, Vianor exceeds the industry's 9.4x upper quartile and pays for a recovery not yet reported."
+    }
+  ],
+  "coreAnalysis": [
+    {
+      "heading": "What the price pays for",
+      "text": "The 13.7 EUR share price is assembled from three operating businesses rather than from a separate asset valuation. Passenger car tyres account for 13.0 EUR per share, Heavy tyres for 3.7 EUR and Vianor for 2.1 EUR, producing 18.8 EUR before debt and other claims. The forecast operating profit behind those amounts is EUR 147m, EUR 42m and EUR 25m respectively in 2028. Each pool is read at a multiple close to 12x: 12.2x for passenger car tyres, 12.2x for Heavy tyres and 11.8x for Vianor. Debt and other claims, less cash, remove 5.1 EUR per share, equivalent to EUR 704m at the end of 2026. The arithmetic leaves the current share price, but the economic claim is more demanding: the price assumes that forecast profit arrives across all three businesses. Passenger car tyres must reach a 15% margin on roughly EUR 1bn of sales, Heavy tyres must reach 16% on EUR 272m of sales, and Vianor must reach 6% on EUR 427m of sales. The share price is therefore mostly a claim on future margins, not a reflection of 2025 reported profitability."
+    },
+    {
+      "heading": "Why the price is above peers",
+      "text": "The whole company trades at 12x 2028 operating profit against listed peers at about 8.5x, and each pool sits above its relevant comparison. Passenger car tyres are priced at 12.2x against a peer range of 7.4x-9.7x and a median of 8.8x. Heavy tyres also use 12.2x against 7.4x-9.7x and an 8.3x median. Vianor uses 11.8x against an industry range of 4.6x-9.4x. The operating explanation is different in each case. Oradea made about one million tyres in 2025 against planned capacity of 6 million, so the price assumes fixed costs will be absorbed by materially higher output. Heavy tyres have specialist forestry and mining exposure, but forestry volumes were weak late in 2025. Vianor is priced for a 6% margin despite losing EUR 4m at a -1.0% margin in 2025. Peer margins show the required outcomes are possible but not assured: Pirelli delivered 13.2%, Continental's tyre group 13.6% adjusted and Hankook's tyre business 16.3% in 2025, while Vianor's service peers earned 1.7%-4.9%."
+    },
+    {
+      "heading": "What to watch",
+      "text": "The first test is the full-year 2026 adjusted group operating margin. Guidance was raised to above 10% of sales on 9 December 2026, from the higher end of 9%-10%, while analysts forecast a 13% company margin for 2028. The second test is Oradea output: reaching 6 million tyres annually by end-2027 would support the passenger-car split, whereas the European Commission's end-2028 timing would leave the margin bridge less certain. The third is recurring passenger-car profitability. Q3 2026 delivered a 17.4% margin, but seasonal tyres require confirmation across later quarters. Heavy tyres need a margin moving from 10.5% in 2025 towards 16%, with forestry volumes and sales above EUR 232m as early evidence. Vianor needs to convert its EUR 11.2m fourth-quarter 2025 operating profit into a full-year margin, with 1% in 2028 still below the 6% embedded in the split. These indicators determine whether the forecast operating profit of EUR 215m in 2028 is supported by production and recurring margins or remains dependent on recovery assumptions."
+    }
+  ],
+  "risks": [
+    "Oradea ramp-up (Passenger car tyres): output may reach 6 million tyres later than end-2027, delaying fixed-cost absorption and the 15% 2028 margin; the early warning is annual production remaining near the one million tyres made in 2025.",
+    "Forestry demand (Heavy tyres): weak forestry volumes may persist through 2027 and 2028, keeping margins near the 10.5% 2025 level; the early warning is Heavy tyres sales remaining at or below EUR 232m.",
+    "Workshop profitability (Vianor): the network may remain near its -1.0% 2025 margin rather than reach 6% in 2028; the early warning is off-season quarters continuing to lose money after the EUR 11.2m fourth-quarter 2025 profit.",
+    "Group margin delivery (all businesses): 2026 adjusted operating margin may fail to exceed the raised guidance of 10% of sales; the early warning is full-year margin below 10%.",
+    "Balance-sheet pressure (all businesses): net debt rises from EUR 664m in 2025 to forecast EUR 704m in 2026 and EUR 870m in 2028; the early warning is net debt / EBITDA moving above the forecast 2.3x in 2028."
+  ],
+  "catalysts": [
+    "Full-year 2026 margin (near-term, all businesses): adjusted operating margin above 10% would confirm progress from the 7% group margin in 2025.",
+    "Q4 passenger-car output and margin (near-term, Passenger car tyres): another strong quarterly margin after Q3's 17.4% would support the move towards a 15% 2028 margin.",
+    "Oradea capacity confirmation (medium-term, Passenger car tyres): production reaching 6 million tyres a year by end-2027 would show that fixed costs are being spread across the planned volume.",
+    "Forestry recovery (medium-term, Heavy tyres): renewed forestry tyre demand and sales above EUR 232m would support movement from the 10.5% 2025 margin towards 16%.",
+    "Vianor cost recovery (medium-term, Vianor): sustained savings from the reduction of Finnish service points and temporary layoffs would help move the network from -1.0% towards a 6% margin."
+  ],
+  "financials": {
+    "note": "All figures in EUR millions unless noted; per-share data in EUR.",
+    "incomeStatement": {
+      "columns": [
+        "2023 A",
+        "2024 A",
+        "2025 A",
+        "2026 E",
+        "2027 E",
+        "2028 E"
+      ],
+      "rows": [
+        {
+          "label": "Net Sales",
+          "values": [
+            "1,174",
+            "1,290",
+            "1,374",
+            "1,464",
+            "1,584",
+            "1,708"
+          ]
+        },
+        {
+          "label": "EBITDA",
+          "values": [
+            "147",
+            "157",
+            "247",
+            "310",
+            "315",
+            "377"
+          ]
+        },
+        {
+          "label": "EBITDA margin",
+          "values": [
+            "12.5%",
+            "12.1%",
+            "17.9%",
+            "21.2%",
+            "19.9%",
+            "22.1%"
+          ]
+        },
+        {
+          "label": "Depreciation",
+          "values": [
+            "-115",
+            "-155",
+            "-211",
+            "-199",
+            "-150",
+            "-162"
+          ]
+        },
+        {
+          "label": "Operating Profit (EBIT)",
+          "values": [
+            "32",
+            "2",
+            "36",
+            "110",
+            "165",
+            "215"
+          ]
+        },
+        {
+          "label": "EBIT margin",
+          "values": [
+            "2.7%",
+            "0.1%",
+            "2.6%",
+            "7.5%",
+            "10.4%",
+            "12.6%"
+          ]
+        },
+        {
+          "label": "Net financial items",
+          "values": [
+            "-18",
+            "-33",
+            "-52",
+            "-40",
+            "-35",
+            "-34"
+          ]
+        },
+        {
+          "label": "Pre-tax Profit",
+          "values": [
+            "14",
+            "-31",
+            "-16",
+            "70",
+            "130",
+            "180"
+          ]
+        },
+        {
+          "label": "Net Earnings",
+          "values": [
+            "-325",
+            "-23",
+            "-15",
+            "52",
+            "105",
+            "146"
+          ]
+        },
+        {
+          "label": "EPS",
+          "values": [
+            "-2.4",
+            "-0.2",
+            "-0.1",
+            "0.4",
+            "0.8",
+            "1.1"
+          ]
+        },
+        {
+          "label": "DPS",
+          "values": [
+            "0.6",
+            "0.3",
+            "0.3",
+            "0.3",
+            "0.6",
+            "0.9"
+          ]
+        },
+        {
+          "label": "Payout ratio",
+          "values": [
+            "-23.3%",
+            "-151.3%",
+            "-230.0%",
+            "80.0%",
+            "80.0%",
+            "80.0%"
+          ]
+        }
+      ]
+    },
+    "balanceSheet": {
+      "columns": [
+        "2023 A",
+        "2024 A",
+        "2025 A",
+        "2026 E",
+        "2027 E",
+        "2028 E"
+      ],
+      "rows": [
+        {
+          "label": "Tangible assets",
+          "values": [
+            "885",
+            "1,177",
+            "1,149",
+            "1,263",
+            "1,367",
+            "1,474"
+          ]
+        },
+        {
+          "label": "Intangibles",
+          "values": [
+            "14",
+            "17",
+            "24",
+            "25",
+            "27",
+            "30"
+          ]
+        },
+        {
+          "label": "Goodwill",
+          "values": [
+            "62",
+            "62",
+            "62",
+            "62",
+            "62",
+            "62"
+          ]
+        },
+        {
+          "label": "Other non-current assets",
+          "values": [
+            "142",
+            "149",
+            "139",
+            "30",
+            "30",
+            "30"
+          ]
+        },
+        {
+          "label": "Non-current assets",
+          "values": [
+            "1,103",
+            "1,404",
+            "1,373",
+            "1,381",
+            "1,487",
+            "1,596"
+          ]
+        },
+        {
+          "label": "Inventories",
+          "values": [
+            "472",
+            "452",
+            "425",
+            "474",
+            "513",
+            "553"
+          ]
+        },
+        {
+          "label": "Receivables",
+          "values": [
+            "281",
+            "337",
+            "308",
+            "347",
+            "376",
+            "405"
+          ]
+        },
+        {
+          "label": "Cash & equivalents",
+          "values": [
+            "415",
+            "176",
+            "147",
+            "172",
+            "186",
+            "200"
+          ]
+        },
+        {
+          "label": "Current assets",
+          "values": [
+            "1,167",
+            "965",
+            "880",
+            "993",
+            "1,075",
+            "1,159"
+          ]
+        },
+        {
+          "label": "Assets outside the model's subtotals",
+          "values": [
+            "55",
+            "55",
+            "60",
+            "60",
+            "60",
+            "60"
+          ]
+        },
+        {
+          "label": "Total Assets",
+          "values": [
+            "2,325",
+            "2,424",
+            "2,314",
+            "2,434",
+            "2,622",
+            "2,815"
+          ]
+        },
+        {
+          "label": "Equity",
+          "values": [
+            "1,348",
+            "1,272",
+            "1,164",
+            "1,182",
+            "1,245",
+            "1,307"
+          ]
+        },
+        {
+          "label": "Long-term debt",
+          "values": [
+            "496",
+            "742",
+            "718",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Short-term debt",
+          "values": [
+            "143",
+            "47",
+            "93",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Long-term liabilities",
+          "values": [
+            "496",
+            "743",
+            "723",
+            "442",
+            "489",
+            "540"
+          ]
+        },
+        {
+          "label": "Current liabilities",
+          "values": [
+            "453",
+            "403",
+            "422",
+            "806",
+            "882",
+            "964"
+          ]
+        },
+        {
+          "label": "Liabilities outside the model's subtotals",
+          "values": [
+            "28",
+            "5",
+            "5",
+            "5",
+            "5",
+            "5"
+          ]
+        },
+        {
+          "label": "Total liabilities & equity",
+          "values": [
+            "2,325",
+            "2,424",
+            "2,314",
+            "2,434",
+            "2,622",
+            "2,815"
+          ]
+        },
+        {
+          "label": "Net debt",
+          "values": [
+            "224",
+            "613",
+            "664",
+            "704",
+            "784",
+            "870"
+          ]
+        },
+        {
+          "label": "Capital invested",
+          "values": [
+            "1,571",
+            "1,885",
+            "1,828",
+            "1,885",
+            "2,029",
+            "2,177"
+          ]
+        },
+        {
+          "label": "Equity ratio",
+          "values": [
+            "58.0%",
+            "52.5%",
+            "50.3%",
+            "48.5%",
+            "47.5%",
+            "46.4%"
+          ]
+        },
+        {
+          "label": "Gearing",
+          "values": [
+            "16.6%",
+            "48.2%",
+            "57.0%",
+            "59.6%",
+            "62.9%",
+            "66.6%"
+          ]
+        },
+        {
+          "label": "Net debt / EBITDA",
+          "values": [
+            "1.5x",
+            "3.9x",
+            "2.7x",
+            "2.3x",
+            "2.5x",
+            "2.3x"
+          ]
+        },
+        {
+          "label": "Current ratio",
+          "values": [
+            "2.6",
+            "2.4",
+            "2.1",
+            "1.2",
+            "1.2",
+            "1.2"
+          ]
+        }
+      ]
+    },
+    "cashFlow": {
+      "columns": [
+        "2023 A",
+        "2024 A",
+        "2025 A",
+        "2026 E",
+        "2027 E",
+        "2028 E"
+      ],
+      "rows": [
+        {
+          "label": "Cash from operations (Valuatum model)",
+          "values": [
+            "-69",
+            "140",
+            "226",
+            "202",
+            "218",
+            "269"
+          ]
+        },
+        {
+          "label": "Operating cash flow (Valuatum calculation)",
+          "values": [
+            "263",
+            "142",
+            "268",
+            "232",
+            "246",
+            "297"
+          ]
+        },
+        {
+          "label": "Change in working capital",
+          "values": [
+            "-142",
+            "-8",
+            "-30",
+            "50",
+            "38",
+            "39"
+          ]
+        },
+        {
+          "label": "Gross capex",
+          "values": [
+            "181",
+            "410",
+            "146",
+            "316",
+            "256",
+            "271"
+          ]
+        },
+        {
+          "label": "Capex (ex. M&A)",
+          "values": [
+            "-181",
+            "-410",
+            "-146",
+            "-316",
+            "-256",
+            "-271"
+          ]
+        },
+        {
+          "label": "Cash after capex (CFO - gross capex)",
+          "values": [
+            "-250",
+            "-270",
+            "80",
+            "-114",
+            "-38",
+            "-2"
+          ]
+        },
+        {
+          "label": "Free operating cash flow (Valuatum def.)",
+          "values": [
+            "74",
+            "-268",
+            "125",
+            "-84",
+            "-10",
+            "25"
+          ]
+        },
+        {
+          "label": "Free cash flow to firm",
+          "values": [
+            "-264",
+            "-268",
+            "125",
+            "-84",
+            "-10",
+            "25"
+          ]
+        },
+        {
+          "label": "CF from financing",
+          "values": [
+            "470",
+            "99",
+            "-68",
+            "30",
+            "52",
+            "17"
+          ]
+        },
+        {
+          "label": "Dividends paid",
+          "values": [
+            "-76",
+            "-76",
+            "-34",
+            "-34",
+            "-42",
+            "-84"
+          ]
+        },
+        {
+          "label": "Net change in cash",
+          "values": [
+            "221",
+            "-171",
+            "12",
+            "-84",
+            "14",
+            "15"
+          ]
+        }
+      ]
+    },
+    "ratios": {
+      "columns": [
+        "2026E"
+      ],
+      "rows": [
+        {
+          "label": "P/E",
+          "values": [
+            "36.4x"
+          ]
+        },
+        {
+          "label": "EV/EBITDA",
+          "values": [
+            "8.4x"
+          ]
+        },
+        {
+          "label": "EV/EBIT",
+          "values": [
+            "24x"
+          ]
+        },
+        {
+          "label": "P/BV",
+          "values": [
+            "1.6x"
+          ]
+        },
+        {
+          "label": "Dividend Yield",
+          "values": [
+            "2.2%"
+          ]
+        },
+        {
+          "label": "Net Debt / EBITDA",
+          "values": [
+            "2.3x"
+          ]
+        }
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "q": "What is Nokian Tyres' share price made of?",
+      "a": "The 13.7 EUR share price is split into 13.0 EUR for passenger car tyres, 3.7 EUR for Heavy tyres and 2.1 EUR for Vianor. The businesses contribute 18.8 EUR per share before debt and other claims, which remove 5.1 EUR per share."
+    },
+    {
+      "q": "Why does Nokian Tyres trade above its peers?",
+      "a": "The businesses are priced at about 12x 2028 operating profit against listed peers at about 8.5x. The premium assumes Oradea reaches 6 million tyres of annual capacity, Heavy tyres benefits from specialist demand and Vianor recovers from its -1.0% 2025 margin."
+    },
+    {
+      "q": "What do analysts forecast for Nokian Tyres' sales and profit?",
+      "a": "Analysts forecast sales of EUR 1,708m and operating profit of EUR 215m in 2028. Net earnings are forecast at EUR 146m, EPS at 1.1 EUR and DPS at 0.9 EUR."
+    },
+    {
+      "q": "What should Nokian Tyres investors watch?",
+      "a": "The main indicators are the full-year 2026 adjusted group margin against guidance above 10%, Oradea's progress towards 6 million tyres annually by end-2027, Heavy tyres' margin versus 10.5% in 2025 and Vianor's recovery from -1.0% towards 6%."
+    },
+    {
+      "q": "How does Valuatum's market report work?",
+      "a": "The method keeps analysts' forecasts unchanged to 2028, splits forecast operating profit between passenger car tyres, Heavy tyres and Vianor, compares each business with peers using EV/EBIT and reads today's share price into the resulting business multiples. It does not provide a target price or recommendation."
+    }
+  ],
+  "sources": [
+    "Primary data: Valuatum market report on Nokian Tyres plc dated 11 December 2026 (13.7 EUR share price, the split of 13.0 EUR for passenger car tyres, 3.7 EUR for Heavy tyres and 2.1 EUR for Vianor).",
+    "Competitor context: Continental AG, Pirelli & C. S.p.A., Bridgestone Corporation, Michelin, Goodyear, The Yokohama Rubber Co., Ltd., Meko AB, Monro and Halfords; the company-wide peer median is 10.0x 2026E P/E and the business comparisons use 2028 EV/EBIT ranges of 7.4x-9.7x for passenger car tyres, 7.4x-9.7x for Heavy tyres and an Auto-Parts industry range of 4.6x-9.4x for Vianor. Goodyear's 117.9x 2027E P/E and Continental's 3.4x 2026E P/BV are qualified outliers excluded from peer averages and medians.",
+    "Market data: TYRES.HE at 13.7 EUR on 11 December 2026; analysts forecast 2028 sales of EUR 1,708m and operating profit of EUR 215m; the consensus price target is 13.3 EUR from 9 analysts, sourced from StockAnalysis (S&P Global analyst estimates)."
+  ]
+}
