@@ -89,6 +89,14 @@ const handler = async (req, res) => {
           revisionsAllowed: session.metadata?.revisionsAllowed || '0',
           amountTotal: session.amount_total,
           currency: session.currency,
+          // A company Wisdom does not have yet (server/checkout.js): created from the ISIN.
+          ...(session.metadata?.newCompany === 'true' && session.metadata?.isin
+            ? { newCompany: true, isin: session.metadata.isin } : {}),
+          // Charged on delivery: the reconciler captures or cancels this PaymentIntent.
+          ...(session.metadata?.captureOnDelivery === 'true' ? {
+            captureOnDelivery: true,
+            paymentIntentId: typeof session.payment_intent === 'string' ? session.payment_intent : session.payment_intent?.id,
+          } : {}),
         });
 
         // Confirmation email is best-effort: the purchase is recorded, and the

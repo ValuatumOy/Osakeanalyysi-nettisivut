@@ -191,11 +191,37 @@ async function getPricing() {
   return json(200, pricing, { 'cache-control': 'no-store, max-age=0' });
 }
 
+// New companies are created in Trunk by the order's gap fill, five years of
+// reports at a time (~11 documents, AI search where no stock-exchange feed
+// has them), so their orders are capped per rolling 24 hours: past the cap
+// the search simply stops offering companies Wisdom does not have.
+// NEW_COMPANY_DAILY_CAP=0 stops them altogether. Counted from the orders
+// table at most once a minute; a failed count closes the door until the next.
+const NEW_COMPANY_DAILY_CAP = Number.parseInt(process.env.NEW_COMPANY_DAILY_CAP || '20', 10);
+let newCompanyGate = { at: 0, open: false };
+
+async function newCompanyOrdersOpen(now = Date.now()) {
+  if (!(NEW_COMPANY_DAILY_CAP > 0)) return false;
+  if (now - newCompanyGate.at < 60 * 1000) return newCompanyGate.open;
+  let open = false;
+  try {
+    const since = now - 24 * 60 * 60 * 1000;
+    const recent = (await ordersStore.list())
+      .filter(order => order.newCompany && (Date.parse(order.createdAt) || 0) >= since).length;
+    open = recent < NEW_COMPANY_DAILY_CAP;
+    if (!open) console.warn('search: new-company orders closed for now', { recent, cap: NEW_COMPANY_DAILY_CAP });
+  } catch (err) {
+    console.warn('search: could not count new-company orders:', err.message);
+  }
+  newCompanyGate = { at: now, open };
+  return open;
+}
+
 async function getSearchCompanies(event) {
   const q = String(event.queryStringParameters?.q || '').trim();
   if (q.length < 1) return json(200, { query: q, results: [] });
   try {
-    const results = await searchCompanies(q);
+    const results = await searchCompanies(q, { global: true, allowNew: await newCompanyOrdersOpen() });
     return json(200, { query: q, results }, { 'cache-control': 'public, max-age=60' });
   } catch (err) {
     console.error('search-companies:', err.message);
@@ -229,6 +255,11 @@ async function postReportPurchases(event) {
       revisionsAllowed: Number(input.revisionsAllowed || 0),
       amountTotal: input.amountTotal,
       currency: input.currency,
+      // A company Wisdom does not have yet: the gap fill creates it from the ISIN.
+      isin: input.isin || undefined,
+      newCompany: input.newCompany === true,
+      captureOnDelivery: input.captureOnDelivery === true,
+      paymentIntentId: input.paymentIntentId || undefined,
     });
     try {
       await invokeWorkerAsync();
@@ -964,6 +995,7 @@ const ADMIN_ROUTES = {
 };
 
 exports.publicReportPayload = publicReportPayload; // exported for tests
+exports.newCompanyOrdersOpen = newCompanyOrdersOpen; // exported for tests
 
 exports.handler = async (event) => {
   await ensureSecrets();

@@ -235,11 +235,17 @@ async function sendGenerationFailedEmail(toEmail, meta) {
           ${heading("We couldn't finish your report.")}
           <p style="color:#8A9590;margin:0 0 20px;font-size:14px;">AI Equity Report for ${company}${ticker}</p>
           <p style="font-size:14px;color:#1A2420;line-height:1.7;margin:0 0 20px;">
-            Something went wrong while generating this report, and it did not complete.
+            ${meta?.notCharged
+    ? `Something went wrong while generating this report, and it did not complete.
+            <strong>Your card has not been charged:</strong> the amount reserved at checkout has been released.
+            Our team has been notified and is looking into it.`
+    : `Something went wrong while generating this report, and it did not complete.
             Our team has been notified and is looking into it. We will either deliver the report
-            to this address once the issue is resolved or get in touch with you about a refund.
+            to this address once the issue is resolved or get in touch with you about a refund.`}
           </p>
-          ${infoBox('You do not need to do anything. If you would like to reach us sooner, reply to this email.')}
+          ${infoBox(meta?.notCharged
+    ? 'You do not need to do anything. If you would like to reach us, reply to this email.'
+    : 'You do not need to do anything. If you would like to reach us sooner, reply to this email.')}
           ${orderLink}`,
     }),
   }, 'generation failed email');

@@ -1,6 +1,6 @@
 # Valuatum AI Equity Reports
 
-> Valuatum AI Equity Reports produces AI-generated equity research on US, Nordic and Baltic listed companies.
+> Valuatum AI Equity Reports produces AI-generated equity research on listed companies worldwide.
 > Each report starts from today's share price and explains it: analysts' consensus forecasts are kept as they are,
 > the price is split between the company's businesses, and each business is set beside listed peers. The base
 > report carries no rating or target; an analyst who revises it gets a 12-month target that follows from their own
@@ -14,25 +14,45 @@
 ## Free sample equity reports
 - [Stora Enso (STERV.HE) AI equity report](https://www.aiequityreports.com/reports/stora-enso-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Tesla (TSLA) AI equity report](https://www.aiequityreports.com/reports/tesla-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
-- [UPM (UPM.HE) AI equity report](https://www.aiequityreports.com/reports/upm-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [UPM-Kymmene (UPM.HE) AI equity report](https://www.aiequityreports.com/reports/upm-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 
 ## Paid equity reports (free preview available)
+- [Adobe (ADBE) AI equity report](https://www.aiequityreports.com/reports/adobe-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Advanced Micro Devices (AMD) AI equity report](https://www.aiequityreports.com/reports/advanced-micro-devices-equity-report.html): HOLD, target 490.50 USD (current 482.05 USD).
 - [Alphabet (GOOGL) AI equity report](https://www.aiequityreports.com/reports/alphabet-equity-report.html): HOLD, target 312.70 USD (current 342.00 USD).
-- [Amazon (AMZN) AI equity report](https://www.aiequityreports.com/reports/amazon-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [Amazon.com (AMZN) AI equity report](https://www.aiequityreports.com/reports/amazon-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [Apple (AAPL) AI equity report](https://www.aiequityreports.com/reports/apple-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [AS Tallink Grupp (TAL1T.TL) AI equity report](https://www.aiequityreports.com/reports/as-tallink-grupp-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [Aspo (ASPO.HE) AI equity report](https://www.aiequityreports.com/reports/aspo-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [Auroora Yhtiöt (AUROORA.HE) AI equity report](https://www.aiequityreports.com/reports/auroora-yhtiot-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [AutoNation (AN) AI equity report](https://www.aiequityreports.com/reports/autonation-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [Consti (CONSTI.HE) AI equity report](https://www.aiequityreports.com/reports/consti-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [Elisa (ELISA.HE) AI equity report](https://www.aiequityreports.com/reports/elisa-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [Fortum (FORTUM.HE) AI equity report](https://www.aiequityreports.com/reports/fortum-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [Harvia (HARVIA.HE) AI equity report](https://www.aiequityreports.com/reports/harvia-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Intel (INTC) AI equity report](https://www.aiequityreports.com/reports/intel-equity-report.html): SELL, target 98.00 USD (current 114.68 USD).
-- [Kesko (KESKOB.HE) AI equity report](https://www.aiequityreports.com/reports/kesko-equity-report.html): SELL, target 17.10 EUR (current 19.20 EUR).
-- [Nokia (NOKIA.HE) AI equity report](https://www.aiequityreports.com/reports/nokia-equity-report.html): SELL, target 9.40 EUR (current 10.28 EUR).
+- [Kesko (KESKOB.HE) AI equity report](https://www.aiequityreports.com/reports/kesko-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [KONE (KNEBV.HE) AI equity report](https://www.aiequityreports.com/reports/kone-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [Metso Outotec (METSO.HE) AI equity report](https://www.aiequityreports.com/reports/metso-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [Neste (NESTE.HE) AI equity report](https://www.aiequityreports.com/reports/neste-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [Nokia (NOKIA.HE) AI equity report](https://www.aiequityreports.com/reports/nokia-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [Nokian Tyres (TYRES.HE) AI equity report](https://www.aiequityreports.com/reports/nokian-renkaat-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Novo Nordisk (NOVO-B.CO) AI equity report](https://www.aiequityreports.com/reports/novo-nordisk-equity-report.html): BUY, target 404.50 DKK (current 300.15 DKK).
-- [NVIDIA (NVDA) AI equity report](https://www.aiequityreports.com/reports/nvidia-equity-report.html): BUY, target 267.00 USD (current 144.69 USD).
+- [Nurminen Logistics (NLG1V.HE) AI equity report](https://www.aiequityreports.com/reports/nurminen-logistics-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [NVIDIA (NVDA) AI equity report](https://www.aiequityreports.com/reports/nvidia-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [Olvi (OLVAS.HE) AI equity report](https://www.aiequityreports.com/reports/olvi-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Oriola (ORIOLA.HE) AI equity report](https://www.aiequityreports.com/reports/oriola-equity-report.html): BUY, target 1.60 EUR (current 0.93 EUR).
-- [Orion (ORNBV.HE) AI equity report](https://www.aiequityreports.com/reports/orion-equity-report.html): BUY, target 74.80 EUR (current 70.50 EUR).
+- [Orion (ORNBV.HE) AI equity report](https://www.aiequityreports.com/reports/orion-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Pandora (PNDORA.CO) AI equity report](https://www.aiequityreports.com/reports/pandora-equity-report.html): BUY, target 1,112.30 DKK (current 807.40 DKK).
-- [Puuilo (PUUILO.HE) AI equity report](https://www.aiequityreports.com/reports/puuilo-equity-report.html): HOLD, target 15.90 EUR (current 17.22 EUR).
+- [Puuilo (PUUILO.HE) AI equity report](https://www.aiequityreports.com/reports/puuilo-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Recursion Pharmaceuticals (RXRX) AI equity report](https://www.aiequityreports.com/reports/recursion-pharmaceuticals-equity-report.html): SELL, target 4.10 USD (current 4.84 USD).
 - [Remedy Entertainment (REMEDY.HE) AI equity report](https://www.aiequityreports.com/reports/remedy-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Sandisk (SNDK) AI equity report](https://www.aiequityreports.com/reports/sandisk-equity-report.html): BUY, target 1,382.70 USD (current 1,212.21 USD).
-- [Wärtsilä (WRT1V.HE) AI equity report](https://www.aiequityreports.com/reports/wartsila-equity-report.html): HOLD, target 32.10 EUR (current 31.89 EUR).
+- [The Coca-Cola Company (KO) AI equity report](https://www.aiequityreports.com/reports/the-coca-cola-company-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [Trainers' House (TRH1V.HE) AI equity report](https://www.aiequityreports.com/reports/trainers-house-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [Vaisala (VAIAS.HE) AI equity report](https://www.aiequityreports.com/reports/vaisala-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [VEON (VEON) AI equity report](https://www.aiequityreports.com/reports/veon-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [Wärtsilä (WRT1V.HE) AI equity report](https://www.aiequityreports.com/reports/wartsila-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 
 ## Stock comparisons
 - None published right now.
@@ -56,6 +76,7 @@
 - Analyst revision: an analyst's plain-language instruction changes the assumptions; the revised forecast runs through Valuatum's financial model and a 12-month target follows.
 
 ## Company overview pages
-1157 listed companies have a page with share price, valuation metrics and company profile,
-each able to generate a fresh AI equity report on demand. They are listed in
+2108 company overview pages include profiles and, where available, financial figures.
+Some describe historical listings or renamed companies; check each page for report availability.
+They are listed in
 [the company index](https://www.aiequityreports.com/companies.html) and in [sitemap.xml](https://www.aiequityreports.com/sitemap.xml).

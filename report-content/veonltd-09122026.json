@@ -1,0 +1,759 @@
+{
+  "id": "veonltd-09122026",
+  "slug": "veon-equity-report",
+  "reportKind": "market-first",
+  "companyName": "VEON Ltd.",
+  "ticker": "VEON",
+  "exchange": "NASDAQ",
+  "country": "United Arab Emirates",
+  "sector": "Telecommunications Services",
+  "currency": "USD",
+  "reportDate": "2026-12-09",
+  "profile": "Runs phone and internet companies in Pakistan, Ukraine, Kazakhstan, Bangladesh and Uzbekistan. It sells mobile and fixed-line connections, internet access and digital services including payments, entertainment, ride-hailing and business services.",
+  "headline": {
+    "currentPrice": "78.4 USD",
+    "marketCap": "USD 5.4bn",
+    "enterpriseValue": "USD 9.2bn"
+  },
+  "otherClaims": {
+    "label": "Debt and other claims, less cash",
+    "value": "-54.2 USD per share"
+  },
+  "consensusTarget": {
+    "value": "107.3 USD",
+    "analysts": "8",
+    "range": "85.0-160.5 USD",
+    "source": "Investing.com"
+  },
+  "multiples": [
+    {
+      "label": "EV/EBIT 2026",
+      "value": "7x"
+    },
+    {
+      "label": "EV/EBIT 2028",
+      "value": "6x"
+    },
+    {
+      "label": "P/E 2026",
+      "value": "7.5x"
+    }
+  ],
+  "priceStats": {
+    "week52High": "89.0 USD",
+    "week52Low": "44.0 USD",
+    "oneYearChange": "+56%",
+    "threeYearChange": "+292%"
+  },
+  "summary": [
+    "VEON Ltd. (VEON, NASDAQ) runs mobile, fixed-line and internet businesses across Pakistan, Ukraine, Kazakhstan, Bangladesh and Uzbekistan, alongside payments and other digital services. The shares traded at 78.4 USD on 9 December 2026, giving the group a market capitalisation of USD 5.4bn and an enterprise value of USD 9.2bn. In this Valuatum market report dated 9 December 2026, analysts forecast 2028 net sales of USD 5,677m and operating profit of USD 1,520m. The group generated USD 4,475m of net sales and USD 1,044m of operating profit in 2025, while the model forecasts USD 4,941m of net sales and USD 1,312m of operating profit for 2026.",
+    "The share price is allocated first to Pakistan at 50.2 USD per share, followed by Ukraine at 36.0 USD per share and Kazakhstan at 25.2 USD per share. Bangladesh contributes 14.2 USD per share and Uzbekistan 6.9 USD per share, so the five businesses add up to 132.6 USD per share before USD 54.2 per share of debt and other claims, less cash. Pakistan, Ukraine, Kazakhstan and Bangladesh are each read at 6.2x 2028 operating profit, while Uzbekistan is read at 4.4x. The underlying 2028 operating-profit allocations are USD 565m, USD 405m, USD 284m, USD 160m and USD 107m respectively.",
+    "The group-wide reading is about 6x 2028 operating profit against listed-peer context of about 10.5x, with the businesses generally positioned near the low end of their relevant ranges. The evidence to watch is operational rather than a change in the share price itself: Jazz's full-year operating margin after spectrum spending, the share of the Kyivstar and UTC network still out of service, Beeline Kazakhstan's customers and 5G decision, Banglalink's customer growth and margin, and Beeline Uzbekistan's customer losses. Group forecasts are USD 5,677m of net sales and USD 1,520m of operating profit for 2028."
+  ],
+  "thesis": [
+    {
+      "num": "01",
+      "title": "What you pay for",
+      "metric": "50.2 USD",
+      "text": "Pakistan is the largest allocation at 50.2 USD per share, or 38% of the 132.6 USD per share attributed to the five businesses before debt. Ukraine adds 36.0 USD per share, leaving the price concentrated in the Pakistan and Ukraine phone businesses."
+    },
+    {
+      "num": "02",
+      "title": "Why below peers",
+      "metric": "6.2x",
+      "text": "Pakistan, Ukraine, Kazakhstan and Bangladesh are each read at 6.2x 2028 operating profit, below the 10.8x industry median used where peer data are limited. Spectrum costs, wartime network disruption, 4G capacity and margin uncertainty explain the cautious readings."
+    },
+    {
+      "num": "03",
+      "title": "What to watch",
+      "metric": "30.5%",
+      "text": "Jazz's next full-year operating margin is the first test of the Pakistan allocation: its latest quarter reached 30.5%, while PTCL reported 15.17% for 2025. Network restoration in Ukraine and customer growth in Kazakhstan provide the next evidence on forecast operating profit."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Pakistan",
+      "share": "50.2 USD per share",
+      "economics": "6.2x 2028 operating profit · USD 565m operating profit · industry median 10.8x",
+      "text": "Pakistan is Jazz, which sells mobile and fixed connectivity, internet access, payments and other digital services. The allocation is 50.2 USD per share, the largest part of the five-business total of 132.6 USD per share before debt and other claims. The 2028 split assigns USD 565m of operating profit on USD 2.1bn of sales, a 27% operating margin, and reads the business at 6.2x operating profit. That sits near the 6.1x lower quartile and below the 10.8x industry median. Jazz had 76.4 million mobile customers at the end of September 2026 and mobile revenue per customer of PKR 320 a month in the third quarter. The 30.5% quarterly operating margin is above the 27% model margin, but spectrum cost of about USD 240m and more than 1,000 5G sites make the full-year margin the key test."
+    },
+    {
+      "name": "Ukraine",
+      "share": "36.0 USD per share",
+      "economics": "6.2x 2028 operating profit · USD 405m operating profit · industry median 10.8x",
+      "text": "Ukraine is Kyivstar, selling mobile and fixed connectivity, internet access and digital services to households and businesses. Its allocation is 36.0 USD per share, equal to 27% of the 132.6 USD per share attributed to the businesses before debt and other claims. The 2028 split gives it USD 405m of operating profit on USD 1.5bn of sales, a 27% margin, and reads the business at 6.2x operating profit. The multiple is just above the 6.1x lower quartile and below the 10.8x industry median. Kyivstar Group reported USD 1,157m of revenue and USD 274m of operating profit in 2025, or about a 23.7% margin. About 5% of the combined Kyivstar and UTC network remained non-functional at the end of 2025, while generators and batteries support service during wartime."
+    },
+    {
+      "name": "Kazakhstan",
+      "share": "25.2 USD per share",
+      "economics": "6.2x 2028 operating profit · USD 284m operating profit · industry median 10.8x",
+      "text": "Kazakhstan is Beeline Kazakhstan, providing mobile connections, internet access and digital services. The allocation is 25.2 USD per share, or 19% of the 132.6 USD per share assigned to the five businesses before debt and other claims. The 2028 split assigns USD 284m of operating profit on USD 1.1bn of sales, a 27% margin, and reads the business at 6.2x operating profit. That is near the 6.1x lower quartile and well below the 10.8x industry median. Beeline ended 2025 with 11.8 million mobile customers, 9.0 million 4G users and 92.7% 4G population coverage. It held 43.1% of active SIM cards, ahead of Kcell at 31.7% and Tele2/Altel at 25.3%. The market has to assess whether a 4G network without a 5G licence can sustain customer growth and margins."
+    },
+    {
+      "name": "Bangladesh",
+      "share": "14.2 USD per share",
+      "economics": "6.2x 2028 operating profit · USD 160m operating profit · industry median 10.8x",
+      "text": "Bangladesh is Banglalink, which sells mobile connectivity, internet access and digital services. Its allocation is 14.2 USD per share, or 11% of the 132.6 USD per share assigned to the businesses before debt and other claims. The split gives it USD 160m of 2028 operating profit on USD 597m of sales, a 27% margin, and reads it at 6.2x operating profit. The multiple is near the 6.1x lower quartile and below the 10.8x industry median. Banglalink had USD 460m of sales and 34.4 million customers in 2025, including 18.4 million 4G users. The split requires 42.1 million customers at about USD 14.2 of annual sales per customer by 2028. Grameenphone retained a 35.7% operating margin in 2025, but its margin fell from 41% in 2023, making both customer growth and margin important."
+    },
+    {
+      "name": "Uzbekistan",
+      "share": "6.9 USD per share",
+      "economics": "4.4x 2028 operating profit · USD 107m operating profit · peers 4.4x-14.8x, median 6.0x",
+      "text": "Uzbekistan is Beeline Uzbekistan, selling mobile connectivity, internet access and digital services to consumers and businesses. The allocation is 6.9 USD per share, or 5.2% of the 132.6 USD per share assigned to the businesses before debt and other claims. The 2028 split gives it USD 107m of operating profit on USD 400m of sales, a 27% margin, and reads it at 4.4x operating profit. That is the bottom of the listed-peer range of 4.4x to 14.8x and below the 6.0x median. Beeline reported USD 308m of sales and a 19.3% operating margin in 2025. Mobile customers fell 6.6% year on year to 7.6 million in the first quarter of 2026. The forecast therefore depends on customer losses easing and the margin rising materially, while 9.3 million digital monthly active users provide a separate usage indicator."
+    }
+  ],
+  "coreAnalysis": [
+    {
+      "heading": "What the price pays for",
+      "text": "The 78.4 USD share price allocates 132.6 USD per share to five operating businesses and subtracts 54.2 USD per share for debt and other claims, less cash. Pakistan contributes 50.2 USD per share, Ukraine 36.0 USD per share and Kazakhstan 25.2 USD per share; Bangladesh contributes 14.2 USD per share and Uzbekistan 6.9 USD per share. The concentration matters because the first two businesses together account for 86.2 USD per share, more than the price after claims are deducted. The 2028 operating-profit split is USD 565m for Pakistan, USD 405m for Ukraine, USD 284m for Kazakhstan, USD 160m for Bangladesh and USD 107m for Uzbekistan. Four businesses are read at 6.2x operating profit, while Uzbekistan is read at 4.4x. The allocation is an explanation of today's price, not a forecast of a future price: analysts' group forecasts remain USD 5,677m of sales and USD 1,520m of operating profit in 2028, while the business-level figures are allocated estimates. The central question is therefore how much of the group value depends on Pakistan's USD 2.1bn of forecast sales and Ukraine's USD 1.5bn, and whether their 27% forecast margins are delivered."
+    },
+    {
+      "heading": "Why the price is below peers",
+      "text": "The businesses are generally read below the 10.8x industry median because the evidence contains business-specific execution burdens rather than one common telecom factor. Jazz must carry a spectrum award of about USD 240m and more than 1,000 5G sites; its 27% 2028 margin is above PTCL's 15.17% 2025 margin but below Jazz's latest quarterly 30.5%. Ukraine's 6.2x reading sits just above the 6.1x lower quartile while about 5% of the Kyivstar and UTC network remained out of service at the end of 2025 and resilience required about 3,740 generators and 252,000 batteries. Kazakhstan has 11.8 million customers and 43.1% of active SIM cards, but no 5G licence, leaving uncertainty over the durability of its 4G position. Bangladesh needs 42.1 million customers by 2028 against 34.4 million in 2025, while Grameenphone's operating margin declined from 41% in 2023 to 35.7% in 2025. Uzbekistan is at 4.4x, the bottom of a 4.4x to 14.8x peer range, after customers fell 6.6% year on year. These facts explain the cautious price composition without converting the comparison into a recommendation."
+    },
+    {
+      "heading": "What to watch",
+      "text": "The next evidence is measurable at operating level. Jazz's full-year margin will show whether the USD 565m 2028 operating-profit allocation can absorb spectrum and rollout costs; a result near 15% would resemble PTCL's 2025 outcome, while a result near 30.5% would support the higher recent quarterly run rate. Ukraine's next annual filing should show whether the roughly 5% of network still out of service has declined, alongside the 23.7% 2025 margin and the 27% 2028 assumption. Beeline Kazakhstan needs customer growth toward the 14.4 million equivalent used for the sales allocation, from 11.8 million at the end of 2025, while its 5G decision remains unresolved. Banglalink needs growth from 34.4 million customers toward 42.1 million and an operating margin that can be compared with Grameenphone's 35.7%. Beeline Uzbekistan needs customer losses to ease from 7.6 million mobile customers in the first quarter of 2026 and its 19.3% 2025 margin to improve. Group guidance of 12% to 15% annual organic revenue and EBITDA growth for 2026-2030 does not settle any individual business, so segment disclosures remain the decisive evidence."
+    }
+  ],
+  "risks": [
+    "Spectrum and 5G costs (Pakistan): Jazz may fail to recover the approximately USD 240m spectrum award and network rollout spending through customer usage, compressing the 27% 2028 operating-margin assumption; the early warning is the next full-year operating margin near PTCL's 15.17% 2025 level.",
+    "Wartime network disruption (Ukraine): damaged or occupied network may continue to limit revenue while generators, batteries and repairs absorb cash; the early warning is approximately 5% of the Kyivstar and UTC network remaining out of service in the next annual filing.",
+    "4G capacity constraint (Kazakhstan): without a 5G licence, Beeline may struggle to sustain customer growth and network economics as traffic rises; the early warning is customers remaining below the 14.4 million equivalent used for 2028 sales.",
+    "Customer and margin pressure (Uzbekistan): continued mobile-customer losses could prevent USD 400m of 2028 sales and leave operating profit nearer USD 77m than USD 107m; the early warning is the quarterly customer count remaining around 7.6 million and margin near 19.3%.",
+    "Bangladesh competitive squeeze (Bangladesh): Banglalink may not reach 42.1 million customers or a 27% operating margin while Grameenphone's margin is declining; the early warning is customer growth below the required pace or an operating margin below 27%."
+  ],
+  "catalysts": [
+    "Jazz full-year margin disclosure (near-term, Pakistan): a margin near 30.5% rather than PTCL's 15.17% would show that spectrum and 5G capacity are being monetised without the forecast margin falling.",
+    "Network restoration (near-term, Ukraine): a reduction from approximately 5% of the Kyivstar and UTC network out of service would show that repaired coverage is returning to service and supporting revenue.",
+    "Customer growth (medium-term, Kazakhstan): Beeline reaching the 14.4 million equivalent used in the sales split from 11.8 million would support the USD 1.1bn sales allocation, subject to sales per customer.",
+    "Banglalink operating progress (medium-term, Bangladesh): customer growth toward 42.1 million and an operating margin approaching Grameenphone's 35.7% would support a larger profit outcome than USD 160m.",
+    "Customer stabilisation and margin recovery (medium-term, Uzbekistan): easing losses from 7.6 million mobile customers and improvement from the 19.3% 2025 operating margin would support the USD 400m sales and USD 107m operating-profit split."
+  ],
+  "financials": {
+    "note": "All figures in USD millions unless noted; per-share data in USD.",
+    "incomeStatement": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Net Sales",
+          "values": [
+            "3,698",
+            "4,004",
+            "4,475",
+            "4,941",
+            "5,321",
+            "5,677"
+          ]
+        },
+        {
+          "label": "EBITDA",
+          "values": [
+            "1,245",
+            "1,838",
+            "1,849",
+            "2,380",
+            "2,382",
+            "2,563"
+          ]
+        },
+        {
+          "label": "EBITDA margin",
+          "values": [
+            "33.7%",
+            "45.9%",
+            "41.3%",
+            "48.2%",
+            "44.8%",
+            "45.1%"
+          ]
+        },
+        {
+          "label": "Depreciation",
+          "values": [
+            "-316",
+            "-728",
+            "-805",
+            "-1,068",
+            "-887",
+            "-1,043"
+          ]
+        },
+        {
+          "label": "Operating Profit (EBIT)",
+          "values": [
+            "929",
+            "1,110",
+            "1,044",
+            "1,312",
+            "1,495",
+            "1,520"
+          ]
+        },
+        {
+          "label": "EBIT margin",
+          "values": [
+            "25.1%",
+            "27.7%",
+            "23.3%",
+            "26.6%",
+            "28.1%",
+            "26.8%"
+          ]
+        },
+        {
+          "label": "Net financial items",
+          "values": [
+            "-370",
+            "-406",
+            "-245",
+            "-525",
+            "-568",
+            "-552"
+          ]
+        },
+        {
+          "label": "Pre-tax Profit",
+          "values": [
+            "559",
+            "704",
+            "798",
+            "787",
+            "927",
+            "968"
+          ]
+        },
+        {
+          "label": "Net Earnings",
+          "values": [
+            "-2,450",
+            "487",
+            "601",
+            "724",
+            "704",
+            "736"
+          ]
+        },
+        {
+          "label": "EPS",
+          "values": [
+            "-34.9",
+            "6.9",
+            "8.4",
+            "10.1",
+            "9.8",
+            "10.3"
+          ]
+        },
+        {
+          "label": "DPS",
+          "values": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "Payout ratio",
+          "values": [
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        }
+      ]
+    },
+    "balanceSheet": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Tangible assets",
+          "values": [
+            "2,898",
+            "3,016",
+            "3,756",
+            "3,999",
+            "4,306",
+            "4,594"
+          ]
+        },
+        {
+          "label": "Intangibles",
+          "values": [
+            "1,270",
+            "1,172",
+            "1,549",
+            "1,710",
+            "1,842",
+            "1,965"
+          ]
+        },
+        {
+          "label": "Goodwill",
+          "values": [
+            "349",
+            "338",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Other non-current assets",
+          "values": [
+            "231",
+            "242",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Non-current assets",
+          "values": [
+            "4,748",
+            "4,768",
+            "5,683",
+            "6,087",
+            "6,526",
+            "6,937"
+          ]
+        },
+        {
+          "label": "Inventories",
+          "values": [
+            "23",
+            "15",
+            "32",
+            "29",
+            "32",
+            "34"
+          ]
+        },
+        {
+          "label": "Receivables",
+          "values": [
+            "1,233",
+            "1,196",
+            "1,349",
+            "1,414",
+            "1,469",
+            "1,520"
+          ]
+        },
+        {
+          "label": "Cash & equivalents",
+          "values": [
+            "1,902",
+            "1,689",
+            "1,732",
+            "1,972",
+            "2,124",
+            "2,266"
+          ]
+        },
+        {
+          "label": "Current assets",
+          "values": [
+            "3,158",
+            "2,900",
+            "3,112",
+            "3,416",
+            "3,624",
+            "3,820"
+          ]
+        },
+        {
+          "label": "Assets outside the model's subtotals",
+          "values": [
+            "312",
+            "368",
+            "418",
+            "418",
+            "418",
+            "418"
+          ]
+        },
+        {
+          "label": "Total Assets",
+          "values": [
+            "8,218",
+            "8,036",
+            "9,213",
+            "9,921",
+            "10,568",
+            "11,175"
+          ]
+        },
+        {
+          "label": "Equity",
+          "values": [
+            "1,071",
+            "1,257",
+            "1,634",
+            "2,358",
+            "3,062",
+            "3,798"
+          ]
+        },
+        {
+          "label": "Long-term debt",
+          "values": [
+            "3,464",
+            "3,028",
+            "4,042",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Short-term debt",
+          "values": [
+            "1,692",
+            "1,666",
+            "1,102",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Long-term liabilities",
+          "values": [
+            "3,537",
+            "3,126",
+            "4,107",
+            "2,539",
+            "2,449",
+            "2,326"
+          ]
+        },
+        {
+          "label": "Current liabilities",
+          "values": [
+            "3,584",
+            "3,626",
+            "3,431",
+            "4,983",
+            "5,017",
+            "5,011"
+          ]
+        },
+        {
+          "label": "Liabilities outside the model's subtotals",
+          "values": [
+            "26",
+            "27",
+            "41",
+            "41",
+            "41",
+            "41"
+          ]
+        },
+        {
+          "label": "Total liabilities & equity",
+          "values": [
+            "8,218",
+            "8,036",
+            "9,213",
+            "9,921",
+            "10,568",
+            "11,175"
+          ]
+        },
+        {
+          "label": "Net debt",
+          "values": [
+            "3,254",
+            "3,005",
+            "3,412",
+            "2,976",
+            "2,643",
+            "2,256"
+          ]
+        },
+        {
+          "label": "Capital invested",
+          "values": [
+            "4,325",
+            "4,262",
+            "5,046",
+            "5,334",
+            "5,705",
+            "6,053"
+          ]
+        },
+        {
+          "label": "Equity ratio",
+          "values": [
+            "13.0%",
+            "15.6%",
+            "17.7%",
+            "23.8%",
+            "29.0%",
+            "34.0%"
+          ]
+        },
+        {
+          "label": "Gearing",
+          "values": [
+            "303.8%",
+            "239.1%",
+            "208.9%",
+            "126.2%",
+            "86.3%",
+            "59.4%"
+          ]
+        },
+        {
+          "label": "Net debt / EBITDA",
+          "values": [
+            "2.6x",
+            "1.6x",
+            "1.8x",
+            "1.3x",
+            "1.1x",
+            "0.9x"
+          ]
+        },
+        {
+          "label": "Current ratio",
+          "values": [
+            "0.9",
+            "0.8",
+            "0.9",
+            "0.7",
+            "0.7",
+            "0.8"
+          ]
+        }
+      ]
+    },
+    "cashFlow": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Cash from operations (Valuatum model)",
+          "values": [
+            "-2,361",
+            "1,328",
+            "1,609",
+            "1,908",
+            "1,659",
+            "1,842"
+          ]
+        },
+        {
+          "label": "Operating cash flow (Valuatum calculation)",
+          "values": [
+            "714",
+            "1,554",
+            "1,758",
+            "2,391",
+            "2,091",
+            "2,262"
+          ]
+        },
+        {
+          "label": "Change in working capital",
+          "values": [
+            "290",
+            "-113",
+            "-200",
+            "-116",
+            "-68",
+            "-64"
+          ]
+        },
+        {
+          "label": "Gross capex",
+          "values": [
+            "-5,764",
+            "748",
+            "1,720",
+            "1,472",
+            "1,326",
+            "1,454"
+          ]
+        },
+        {
+          "label": "Capex (ex. M&A)",
+          "values": [
+            "5,764",
+            "-748",
+            "-1,720",
+            "-1,472",
+            "-1,326",
+            "-1,454"
+          ]
+        },
+        {
+          "label": "Cash after capex (CFO - gross capex)",
+          "values": [
+            "-8,125",
+            "580",
+            "-111",
+            "436",
+            "333",
+            "388"
+          ]
+        },
+        {
+          "label": "Free operating cash flow (Valuatum def.)",
+          "values": [
+            "2,252",
+            "831",
+            "5",
+            "919",
+            "765",
+            "807"
+          ]
+        },
+        {
+          "label": "Free cash flow to firm",
+          "values": [
+            "-578",
+            "831",
+            "5",
+            "919",
+            "765",
+            "807"
+          ]
+        },
+        {
+          "label": "CF from financing",
+          "values": [
+            "-4,496",
+            "-738",
+            "193",
+            "-195",
+            "-181",
+            "-246"
+          ]
+        },
+        {
+          "label": "Dividends paid",
+          "values": [
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Net change in cash",
+          "values": [
+            "-1,093",
+            "-158",
+            "81",
+            "241",
+            "152",
+            "142"
+          ]
+        }
+      ]
+    },
+    "ratios": {
+      "columns": [
+        "2026E"
+      ],
+      "rows": [
+        {
+          "label": "P/E",
+          "values": [
+            "7.5x"
+          ]
+        },
+        {
+          "label": "EV/EBITDA",
+          "values": [
+            "3.9x"
+          ]
+        },
+        {
+          "label": "P/BV",
+          "values": [
+            "2.6x"
+          ]
+        },
+        {
+          "label": "EBIT margin",
+          "values": [
+            "26.6%"
+          ]
+        },
+        {
+          "label": "ROE",
+          "values": [
+            "42.5%"
+          ]
+        },
+        {
+          "label": "Dividend Yield",
+          "values": [
+            "n/a"
+          ]
+        }
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "q": "What is VEON Ltd.'s share price made of?",
+      "a": "The 78.4 USD share price is allocated as 50.2 USD per share to Pakistan, 36.0 USD per share to Ukraine, 25.2 USD per share to Kazakhstan, 14.2 USD per share to Bangladesh and 6.9 USD per share to Uzbekistan. The 132.6 USD per share business total is reduced by 54.2 USD per share of debt and other claims, less cash."
+    },
+    {
+      "q": "Why does VEON trade below its telecommunications peers?",
+      "a": "Pakistan, Ukraine, Kazakhstan and Bangladesh are each read at 6.2x 2028 operating profit, below the 10.8x industry median used where peer data are limited. Spectrum spending, wartime network disruption, the absence of a Kazakhstan 5G licence and customer or margin uncertainty in Bangladesh and Uzbekistan are the operating issues behind the lower readings."
+    },
+    {
+      "q": "What do analysts forecast for VEON's sales and operating profit?",
+      "a": "Analysts forecast net sales of USD 4,941m and operating profit of USD 1,312m for 2026, rising to USD 5,677m of net sales and USD 1,520m of operating profit in 2028. The model allocates 2028 operating profit of USD 565m to Pakistan, USD 405m to Ukraine, USD 284m to Kazakhstan, USD 160m to Bangladesh and USD 107m to Uzbekistan."
+    },
+    {
+      "q": "What should VEON investors watch?",
+      "a": "The main indicators are Jazz's full-year operating margin after an approximately USD 240m spectrum award, the proportion of the Kyivstar and UTC network still out of service, Beeline Kazakhstan's customer count and 5G decision, Banglalink's progress from 34.4 million customers toward 42.1 million, and Beeline Uzbekistan's customer count after it fell to 7.6 million in the first quarter of 2026."
+    },
+    {
+      "q": "How does Valuatum's VEON market report work?",
+      "a": "The method keeps analysts' whole-company forecasts unchanged through 2028, allocates forecast operating profit between the five businesses, compares each business with listed peers using EV/EBIT, and reads today's 78.4 USD share price back into the businesses. The calculation gives a business total of 132.6 USD per share and subtracts 54.2 USD per share of debt and other claims, less cash."
+    }
+  ],
+  "sources": [
+    "Primary data: Valuatum market report on VEON Ltd. dated 9 December 2026 (78.4 USD share price, 132.6 USD per share split between the businesses and -54.2 USD per share of debt and other claims, less cash).",
+    "Competitor context: Telecommunications Services industry quartiles of 6.1x, 10.8x and 14.5x EV/EBIT 2028 for Pakistan, Ukraine, Kazakhstan and Bangladesh; Uzbekistan peers range from 4.4x to 14.8x with a 6.0x median. Airtel Africa Plc is 6.0x, MTN Group Limited 4.4x and Bharti Airtel Limited 14.8x where directly used. Pakistan and Ukraine have fewer than three comparable 2028 readings, so industry quartiles are used; local peer comparisons based on reported historical profit are not like-for-like.",
+    "Market data: VEON, 78.4 USD on 9 December 2026; analysts' forecasts of USD 5,677m net sales and USD 1,520m operating profit for 2028; consensus price target of 107.3 USD from 8 analysts, range 85.0-160.5 USD, sourced from Investing.com. Cash-flow rows are Valuatum model calculations and may differ materially from the company's reported cash-flow statement."
+  ]
+}

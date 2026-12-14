@@ -1,0 +1,759 @@
+{
+  "id": "autonationinc-09122026",
+  "slug": "autonation-equity-report",
+  "reportKind": "market-first",
+  "companyName": "AutoNation, Inc.",
+  "ticker": "AN",
+  "exchange": "New York Stock Exchange",
+  "country": "United States",
+  "sector": "Auto dealerships",
+  "currency": "USD",
+  "reportDate": "2026-12-09",
+  "profile": "Sells new and used cars and light trucks through franchised dealerships and its own used-vehicle stores across the United States. It also earns from servicing, repairs, parts, financing and insurance, collision repair, parts distribution, vehicle auctions and retail lending.",
+  "headline": {
+    "currentPrice": "174 USD",
+    "marketCap": "USD 5.6bn",
+    "enterpriseValue": "USD 14.7bn"
+  },
+  "otherClaims": {
+    "label": "Debt and other claims, less cash",
+    "value": "-281 USD per share"
+  },
+  "consensusTarget": {
+    "value": "214 USD",
+    "analysts": "12",
+    "range": "182-250 USD",
+    "source": "TickerPit"
+  },
+  "multiples": [
+    {
+      "label": "EV/EBIT 2026",
+      "value": "11x"
+    },
+    {
+      "label": "EV/EBIT 2028",
+      "value": "11x"
+    },
+    {
+      "label": "P/E 2026",
+      "value": "6.9x"
+    }
+  ],
+  "priceStats": {
+    "week52High": "236 USD",
+    "week52Low": "152 USD",
+    "oneYearChange": "-19%",
+    "threeYearChange": "+29%"
+  },
+  "summary": [
+    "AutoNation, Inc. (AN, New York Stock Exchange) sells new and used cars and light trucks through franchised dealerships, alongside servicing, parts, financing and insurance, collision repair, auctions and retail lending. The share price was 174 USD on 9 December 2026, against market capitalisation of USD 5.6bn and enterprise value of USD 14.7bn. In this Valuatum market report dated 9 December 2026, the whole company costs 11x analysts’ forecast 2028 operating profit of USD 1,394m. Analysts forecast 2028 net sales of USD 28,982m and net earnings of USD 946m, while forecast net debt falls to USD 7,704m from USD 10,126m in 2025.",
+    "The 174 USD share price is assembled from four operating pools before debt: luxury dealerships contribute 212 USD per share at 11.1x 2028 operating profit of USD 617m; import dealerships contribute 146 USD at 10.8x operating profit of USD 434m; domestic dealerships contribute 77 USD at 9.1x operating profit of USD 273m; and independent operations contribute 21 USD at 9.4x operating profit of USD 71m. Together the businesses contribute 455 USD per share, or enterprise value of USD 14,689m, before debt and other claims less cash subtract 281 USD per share. The split therefore rests overwhelmingly on dealership profit rather than independent operations.",
+    "The pooled dealership multiples sit close to listed peers, but import dealerships at 10.8x versus a 10.3x peer median and independent operations at 9.4x versus an 8.6x industry median sit furthest above their comparators. Luxury dealerships are at 11.1x versus a 10.6x median, while domestic dealerships are at 9.1x versus 8.9x. The reading turns on 2027-2028 vehicle volumes, domestic margin, service growth, acquisition contribution, manufacturer facility spending and stiff fourth-quarter competition. The 2026 operating profit forecast of USD 1,313m is below USD 919m already reported through September 2026 only because the remaining forecast implies a weak fourth quarter."
+  ],
+  "thesis": [
+    {
+      "num": "01",
+      "title": "Dealership profit dominates",
+      "metric": "455 USD",
+      "text": "The four dealership and service businesses contribute 455 USD per share before debt and other claims, against 21 USD from independent operations. Luxury dealerships provide 212 USD, import 146 USD and domestic 77 USD, so the share price is driven principally by dealership operating profit."
+    },
+    {
+      "num": "02",
+      "title": "Mixed peer positioning",
+      "metric": "10.8x",
+      "text": "Import dealerships are read at 10.8x 2028 operating profit versus a 10.3x peer median, while independent operations are at 9.4x versus an 8.6x industry median. Luxury and domestic dealerships sit nearer their peer medians at 11.1x and 9.1x respectively."
+    },
+    {
+      "num": "03",
+      "title": "Volume and margin tests",
+      "metric": "3.25%",
+      "text": "Domestic margin is the clearest pressure point: a 2027 reading below Group 1’s 3.25% 2025 margin would support a thinner outcome. Import volume below 207,677 vehicles, luxury volume near 146,100 vehicles and independent sales near USD 1,500m are the other principal markers."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Luxury dealerships",
+      "share": "212 USD per share",
+      "economics": "11.1x 2028 operating profit · USD 617m forecast operating profit · peers 10.6x median",
+      "text": "Luxury dealerships sell new and used premium-brand vehicles and earn additional income from servicing, parts, finance and insurance. The business generated revenue of USD 10,333.6m in 2025, retailed 142,947 vehicles and produced segment income of USD 685m, a 6.6% margin after inventory interest. The split assigns 2028 revenue of USD 10,800m and operating profit of USD 617m, equivalent to a 6% margin and about 141,300 vehicles at roughly 76,700 USD of total sales per vehicle. The market allocation is 212 USD per share at 11.1x operating profit, slightly above the 10.6x peer median and within the 10.3x-13.5x peer range. A premium mix and a margin above broader dealer-group margins support the positioning, while the margin easing from 6.6% to 6% prevents the multiple from requiring improvement."
+    },
+    {
+      "name": "Import dealerships",
+      "share": "146 USD per share",
+      "economics": "10.8x 2028 operating profit · USD 434m forecast operating profit · peers 10.3x median",
+      "text": "Import dealerships sell new and used imported-brand vehicles and earn from servicing, parts, financing and insurance. Revenue was USD 8,400m in 2025, with 207,677 vehicles retailed, and segment income was USD 490m after inventory interest, a 5.8% margin. The split assigns 2028 revenue of USD 8,800m, about 205,000 vehicles and operating profit of USD 434m at a 5% margin. The business contributes 146 USD per share at 10.8x forecast operating profit, modestly above the 10.3x peer median and below the 13.5x high. The allocation assumes margin slippage rather than improvement, so the premium depends on holding close to current profitability and on acquisitions such as Toyota of Newnan adding volume. A 2027 vehicle count below 207,677 would make that premium harder to maintain."
+    },
+    {
+      "name": "Domestic dealerships",
+      "share": "77 USD per share",
+      "economics": "9.1x 2028 operating profit · USD 273m forecast operating profit · peers 8.9x median",
+      "text": "Domestic dealerships sell new and used domestic-brand cars and light trucks, with additional revenue from servicing, repairs, parts, financing and insurance. Revenue reached USD 7,500m in 2025, when the stores retailed 149,305 vehicles and generated segment income of USD 322m, a 4.3% margin after floorplan interest. The split assigns 2028 revenue of USD 7,800m and operating profit of USD 273m at a 3% margin, below the 2025 outcome. The business contributes 77 USD per share at 9.1x forecast operating profit, just above the 8.9x peer median and within the 3.6x-10.3x peer range. The allocation does not depend on unit growth; it depends on retaining a sufficient share of each sale. Margin below Group 1’s 3.25% 2025 level would put the forecast under pressure."
+    },
+    {
+      "name": "Independent operations",
+      "share": "21 USD per share",
+      "economics": "9.4x 2028 operating profit · USD 71m forecast operating profit · industry median 8.6x",
+      "text": "Independent operations combine AutoNation USA used-car stores, collision repair centres, parts distribution, vehicle auctions and mobile service. The group generated revenue of USD 1,400m in 2025 and comprised 26 used-vehicle stores, 52 collision centres, 4 auction operations and 3 parts distribution centres at year-end. The split assigns 2028 revenue of USD 1,500m and operating profit of USD 71m at a 5% margin, contributing 21 USD per share at 9.4x. That is above the 8.6x industry median but below the 13.6x upper quartile. The comparison is imperfect because no standalone 2025 profit is reported and Corporate and other includes unallocated overhead. The established network can spread fixed costs over greater volume, but third-quarter 2026 Corporate and other sales of USD 320.6m annualise to only about USD 1,280m."
+    }
+  ],
+  "coreAnalysis": [
+    {
+      "heading": "What the price pays for",
+      "text": "The 174 USD share price is mostly a claim on four dealership and service businesses. Luxury dealerships contribute 212 USD per share from USD 617m of 2028 operating profit at 11.1x; import dealerships contribute 146 USD from USD 434m at 10.8x; domestic dealerships contribute 77 USD from USD 273m at 9.1x; and independent operations contribute 21 USD from USD 71m at 9.4x. Those pools add to 455 USD per share, or enterprise value of USD 14,689m, before debt and other claims less cash of 281 USD per share. The result is not a claim that every business is separately traded: each allocation is a way of reading the current share price against forecast operating profit. Almost all the pre-debt value therefore rests on franchised dealerships, where vehicle sales, service income, finance income and inventory costs determine margins. Independent operations are strategically diverse but financially small, representing only 5.1% of 2025 revenue of USD 1,400m and 5.1% of forecast 2028 operating profit. The central price question is consequently whether the three dealership divisions can deliver their allocated operating profit, particularly the domestic margin assumption of 3% on revenue of USD 7,800m."
+    },
+    {
+      "heading": "Why the price sits near peers",
+      "text": "The dealership allocations generally sit inside listed-peer ranges rather than at their extremes. Luxury dealerships are at 11.1x 2028 operating profit against a 10.6x median and a 10.3x-13.5x range; import dealerships are at 10.8x against a 10.3x median and a 3.6x-13.5x range; domestic dealerships are at 9.1x against an 8.9x median and a 3.6x-10.3x range. Independent operations are at 9.4x against an 8.6x industry median, with a 6.0x-13.6x quartile range. The modest premiums have operating evidence behind them but require careful comparison. Luxury segment income was 6.6% of revenue of USD 10,333.6m in 2025, import segment income was 5.8% of revenue of USD 8,400m and domestic segment income was 4.3% of revenue of USD 7,500m; peer margins are generally company-wide and therefore not like-for-like. The forecast does not require margin expansion: luxury falls to 6%, import to 5% and domestic to 3% by 2028. That makes volume, service and finance income, and resilience against inventory and facility costs more important than a growth narrative. The share price is therefore composed of near-peer economics with different operational sensitivities."
+    },
+    {
+      "heading": "What to watch",
+      "text": "The first tests are operating volume and margin in each division. Luxury dealerships need roughly 141,300 vehicles and a 6% margin in 2028, with the Fremont acquisitions potentially adding about 4,800 vehicles and USD 400m of annual revenue. Import dealerships need about 205,000 vehicles and a 5% margin; a 2027 count below 207,677 vehicles would show no increase over 2025, while about 210,200 vehicles in 2028 would exceed the split by roughly 4,900 vehicles. Domestic dealerships need a 3% margin on revenue of USD 7,800m, making the 2027 margin relative to Group 1’s 3.25% 2025 margin more informative than unit growth. Independent operations need revenue of USD 1,500m and a 5% margin, compared with third-quarter 2026 Corporate and other sales of USD 320.6m and a run-rate of about USD 1,280m. External conditions matter too: manufacturer facility requirements could increase capital spending and later depreciation, while stiff fourth-quarter competition could pressure vehicle sales and profit. The 2026 forecast of USD 1,313m operating profit also deserves scrutiny because USD 919m was already reported through September 2026. Quarterly segment results through 2027 will show whether the allocated profits are being earned."
+    }
+  ],
+  "risks": [
+    "Domestic margin compression (domestic dealerships): a margin below Group 1’s 3.25% 2025 level would put 2028 operating profit of USD 273m under pressure, with the 2027 domestic margin as the early warning.",
+    "Vehicle-volume decline (import dealerships): retail volume below 207,677 vehicles in 2027 would leave the division below its 2025 level, with quarterly import sales and segment income as the early warning.",
+    "Competitive vehicle market (whole company): stiff fourth-quarter competition could squeeze sales and operating profit, with Q4 sales against the USD 1,615m forecast as the early warning.",
+    "Franchise facility spending (luxury and domestic dealerships): manufacturer requirements could increase capital spending and later depreciation, with new filing disclosures on facility requirements as the early warning.",
+    "Independent-operations shortfall (independent operations): Corporate and other sales near the USD 1,280m annualised third-quarter 2026 pace would fall below the USD 1,500m 2028 split, with quarterly sales near USD 320.6m as the early warning."
+  ],
+  "catalysts": [
+    "Q3 2026 acquisition contribution (near-term, luxury and import dealerships): Fremont and Toyota of Newnan volumes would show whether acquisitions are adding to vehicle sales rather than merely replacing existing volume.",
+    "Domestic margin stabilisation (near-term, domestic dealerships): a 2027 margin above 3.25% would show that pressure on domestic-brand dealers is easing.",
+    "Import volume recovery (medium-term, import dealerships): 2028 retail volume near 210,200 vehicles would exceed the split estimate of about 205,000 and support the allocated operating profit of USD 434m.",
+    "Independent-sales growth (medium-term, independent operations): quarterly Corporate and other sales clearly above USD 320.6m would support revenue reaching USD 1,500m in 2028.",
+    "Network utilisation (long-term, independent operations): higher sales across 26 used-vehicle stores and 52 collision centres while the margin holds near 5% would show fixed costs being spread over greater volume."
+  ],
+  "financials": {
+    "note": "All figures in USD millions unless noted; per-share data in USD.",
+    "incomeStatement": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Net Sales",
+          "values": [
+            "26,949",
+            "26,765",
+            "27,631",
+            "27,597",
+            "28,320",
+            "28,982"
+          ]
+        },
+        {
+          "label": "EBITDA",
+          "values": [
+            "1,765",
+            "1,546",
+            "1,561",
+            "1,561",
+            "1,648",
+            "1,644"
+          ]
+        },
+        {
+          "label": "EBITDA margin",
+          "values": [
+            "6.5%",
+            "5.8%",
+            "5.7%",
+            "5.7%",
+            "5.8%",
+            "5.7%"
+          ]
+        },
+        {
+          "label": "Depreciation",
+          "values": [
+            "-113",
+            "-241",
+            "-251",
+            "-248",
+            "-262",
+            "-250"
+          ]
+        },
+        {
+          "label": "Operating Profit (EBIT)",
+          "values": [
+            "1,652",
+            "1,306",
+            "1,310",
+            "1,313",
+            "1,386",
+            "1,394"
+          ]
+        },
+        {
+          "label": "EBIT margin",
+          "values": [
+            "6.1%",
+            "4.9%",
+            "4.7%",
+            "4.8%",
+            "4.9%",
+            "4.8%"
+          ]
+        },
+        {
+          "label": "Net financial items",
+          "values": [
+            "-302",
+            "-389",
+            "-425",
+            "-384",
+            "-488",
+            "-472"
+          ]
+        },
+        {
+          "label": "Pre-tax Profit",
+          "values": [
+            "1,350",
+            "917",
+            "885",
+            "929",
+            "898",
+            "922"
+          ]
+        },
+        {
+          "label": "Net Earnings",
+          "values": [
+            "1,021",
+            "692",
+            "649",
+            "817",
+            "894",
+            "946"
+          ]
+        },
+        {
+          "label": "EPS",
+          "values": [
+            "22.9",
+            "17.4",
+            "17",
+            "21.4",
+            "23.5",
+            "24.8"
+          ]
+        },
+        {
+          "label": "DPS",
+          "values": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "Payout ratio",
+          "values": [
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        }
+      ]
+    },
+    "balanceSheet": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Tangible assets",
+          "values": [
+            "4,184",
+            "4,183",
+            "4,413",
+            "4,374",
+            "4,489",
+            "4,594"
+          ]
+        },
+        {
+          "label": "Intangibles",
+          "values": [
+            "928",
+            "906",
+            "1,029",
+            "1,028",
+            "1,055",
+            "1,079"
+          ]
+        },
+        {
+          "label": "Goodwill",
+          "values": [
+            "1,466",
+            "1,453",
+            "1,409",
+            "1,409",
+            "1,409",
+            "1,409"
+          ]
+        },
+        {
+          "label": "Other non-current assets",
+          "values": [
+            "1,096",
+            "1,762",
+            "2,894",
+            "2,894",
+            "2,894",
+            "2,894"
+          ]
+        },
+        {
+          "label": "Non-current assets",
+          "values": [
+            "7,673",
+            "8,304",
+            "9,745",
+            "9,705",
+            "9,846",
+            "9,976"
+          ]
+        },
+        {
+          "label": "Inventories",
+          "values": [
+            "3,033",
+            "3,360",
+            "3,405",
+            "3,423",
+            "3,513",
+            "3,595"
+          ]
+        },
+        {
+          "label": "Receivables",
+          "values": [
+            "1,213",
+            "1,237",
+            "1,184",
+            "1,244",
+            "1,270",
+            "1,294"
+          ]
+        },
+        {
+          "label": "Cash & equivalents",
+          "values": [
+            "61",
+            "102",
+            "59",
+            "75",
+            "77",
+            "78"
+          ]
+        },
+        {
+          "label": "Current assets",
+          "values": [
+            "4,307",
+            "4,698",
+            "4,648",
+            "4,741",
+            "4,859",
+            "4,967"
+          ]
+        },
+        {
+          "label": "Total Assets",
+          "values": [
+            "11,980",
+            "13,002",
+            "14,392",
+            "14,446",
+            "14,706",
+            "14,943"
+          ]
+        },
+        {
+          "label": "Equity",
+          "values": [
+            "2,211",
+            "2,457",
+            "2,341",
+            "3,428",
+            "4,322",
+            "5,268"
+          ]
+        },
+        {
+          "label": "Long-term debt",
+          "values": [
+            "3,378",
+            "3,411",
+            "5,586",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Short-term debt",
+          "values": [
+            "4,294",
+            "4,887",
+            "4,167",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Long-term liabilities",
+          "values": [
+            "3,650",
+            "3,792",
+            "5,985",
+            "4,753",
+            "4,425",
+            "4,060"
+          ]
+        },
+        {
+          "label": "Current liabilities",
+          "values": [
+            "5,583",
+            "6,312",
+            "5,541",
+            "5,734",
+            "5,416",
+            "5,060"
+          ]
+        },
+        {
+          "label": "Liabilities outside the model's subtotals",
+          "values": [
+            "536",
+            "440",
+            "526",
+            "531",
+            "542",
+            "554"
+          ]
+        },
+        {
+          "label": "Total liabilities & equity",
+          "values": [
+            "11,980",
+            "13,002",
+            "14,392",
+            "14,446",
+            "14,706",
+            "14,943"
+          ]
+        },
+        {
+          "label": "Other interest-bearing items in net debt",
+          "values": [
+            "451",
+            "357",
+            "432",
+            "437",
+            "448",
+            "460"
+          ]
+        },
+        {
+          "label": "Net debt",
+          "values": [
+            "8,062",
+            "8,553",
+            "10,126",
+            "9,070",
+            "8,424",
+            "7,704"
+          ]
+        },
+        {
+          "label": "Capital invested",
+          "values": [
+            "9,822",
+            "10,654",
+            "12,035",
+            "12,061",
+            "12,298",
+            "12,513"
+          ]
+        },
+        {
+          "label": "Equity ratio",
+          "values": [
+            "18.5%",
+            "18.9%",
+            "16.3%",
+            "23.7%",
+            "29.4%",
+            "35.3%"
+          ]
+        },
+        {
+          "label": "Gearing",
+          "values": [
+            "364.5%",
+            "348.1%",
+            "432.5%",
+            "264.6%",
+            "194.9%",
+            "146.2%"
+          ]
+        },
+        {
+          "label": "Net debt / EBITDA",
+          "values": [
+            "4.6x",
+            "5.5x",
+            "6.5x",
+            "5.8x",
+            "5.1x",
+            "4.7x"
+          ]
+        },
+        {
+          "label": "Current ratio",
+          "values": [
+            "0.8",
+            "0.7",
+            "0.8",
+            "0.8",
+            "0.9",
+            "1"
+          ]
+        }
+      ]
+    },
+    "cashFlow": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Cash from operations (Valuatum model)",
+          "values": [
+            "204",
+            "719",
+            "856",
+            "993",
+            "1,050",
+            "1,099"
+          ]
+        },
+        {
+          "label": "Operating cash flow (Valuatum calculation)",
+          "values": [
+            "810",
+            "1,011",
+            "1,179",
+            "1,331",
+            "1,536",
+            "1,583"
+          ]
+        },
+        {
+          "label": "Change in working capital",
+          "values": [
+            "1,115",
+            "214",
+            "45",
+            "71",
+            "106",
+            "97"
+          ]
+        },
+        {
+          "label": "Gross capex",
+          "values": [
+            "1,194",
+            "871",
+            "1,692",
+            "208",
+            "403",
+            "380"
+          ]
+        },
+        {
+          "label": "Capex (ex. M&A)",
+          "values": [
+            "-1,194",
+            "-871",
+            "-1,692",
+            "-208",
+            "-403",
+            "-380"
+          ]
+        },
+        {
+          "label": "Cash after capex (CFO - gross capex)",
+          "values": [
+            "-990",
+            "-152",
+            "-836",
+            "785",
+            "647",
+            "719"
+          ]
+        },
+        {
+          "label": "Free operating cash flow (Valuatum def.)",
+          "values": [
+            "-405",
+            "248",
+            "-495",
+            "1,123",
+            "1,132",
+            "1,203"
+          ]
+        },
+        {
+          "label": "Free cash flow to firm",
+          "values": [
+            "-404",
+            "248",
+            "-495",
+            "1,123",
+            "1,132",
+            "1,203"
+          ]
+        },
+        {
+          "label": "CF from financing",
+          "values": [
+            "825",
+            "195",
+            "782",
+            "-769",
+            "-645",
+            "-717"
+          ]
+        },
+        {
+          "label": "Dividends paid",
+          "values": [
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Net change in cash",
+          "values": [
+            "-165",
+            "43",
+            "-54",
+            "16",
+            "2",
+            "2"
+          ]
+        }
+      ]
+    },
+    "ratios": {
+      "columns": [
+        "2026E"
+      ],
+      "rows": [
+        {
+          "label": "P/E",
+          "values": [
+            "6.9x"
+          ]
+        },
+        {
+          "label": "EV/EBITDA",
+          "values": [
+            "9.4x"
+          ]
+        },
+        {
+          "label": "P/BV",
+          "values": [
+            "1.6x"
+          ]
+        },
+        {
+          "label": "EBIT margin",
+          "values": [
+            "4.8%"
+          ]
+        },
+        {
+          "label": "ROE",
+          "values": [
+            "28.3%"
+          ]
+        },
+        {
+          "label": "DIV YIELD",
+          "values": [
+            "n/a"
+          ]
+        },
+        {
+          "label": "Net debt / EBITDA",
+          "values": [
+            "5.8x"
+          ]
+        }
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "q": "What is AutoNation’s share price made of?",
+      "a": "The 174 USD share price is split into 212 USD from luxury dealerships, 146 USD from import dealerships, 77 USD from domestic dealerships and 21 USD from independent operations. The 455 USD per-share business total is reduced by 281 USD per share of debt and other claims less cash."
+    },
+    {
+      "q": "Why does AutoNation trade near its dealership peers?",
+      "a": "The allocations are close to peer EV/EBIT medians: luxury dealerships are at 11.1x versus 10.6x, import dealerships at 10.8x versus 10.3x and domestic dealerships at 9.1x versus 8.9x. Independent operations are at 9.4x versus an 8.6x industry median."
+    },
+    {
+      "q": "What do analysts forecast for AutoNation’s sales and profit?",
+      "a": "Analysts forecast 2028 net sales of USD 28,982m, operating profit of USD 1,394m, net earnings of USD 946m and EPS of 24.8 USD. Forecast 2026 net sales are USD 27,597m and operating profit is USD 1,313m."
+    },
+    {
+      "q": "What should AutoNation investors watch?",
+      "a": "The key indicators are domestic margin against Group 1’s 3.25% 2025 margin, import vehicle volume against 207,677 vehicles, luxury volume against the 141,300-vehicle split, independent sales against USD 1,500m and quarterly competition and service trends."
+    },
+    {
+      "q": "How does Valuatum’s market report work?",
+      "a": "The method keeps analysts’ whole-company forecasts unchanged, divides forecast operating profit between businesses using reported segment results, compares each business with peers using EV/EBIT and reads today’s share price into the resulting multiples. It explains the current price and does not forecast it."
+    }
+  ],
+  "sources": [
+    "Primary data: Valuatum market report on AutoNation, Inc. dated 9 December 2026 (174 USD share price, 455 USD per-share business split and 281 USD per-share debt and other claims less cash).",
+    "Competitor context: Lithia Motors, Inc., Group 1 Automotive, Inc., Asbury Automotive Group, Inc., Penske Automotive Group, Inc. and Sonic Automotive, Inc.; peer EV/EBIT 2028 ranges are 3.6x-13.5x for dealership pools, with medians of 10.6x for luxury, 10.3x for import and 8.9x for domestic dealerships. Independent operations use Specialty Retail quartiles of 6.0x, 8.6x and 13.6x.",
+    "Market data: AN, 174 USD on 9 December 2026; analysts’ forecasts include 2028 revenue of USD 28,982m and operating profit of USD 1,394m; the consensus price target source is TickerPit, with 12 analysts and a 182-250 USD range. Peer comparisons are rough where AutoNation segment margins are compared with company-wide peer margins, and Corporate and other includes unallocated overhead."
+  ]
+}

@@ -6,10 +6,12 @@
 // at all). The functions now call these. The members Lambda shares the
 // extra-round builder for the same reason: two doors, one product, one price.
 //
-// Nothing here talks to the catalog or the orders table — callers look the
-// report up and pass it in, so this module needs only a Stripe client.
+// Ready-report callers pass the catalog entry in; fresh orders are resolved
+// against the same covered-company search as the report picker before charging.
 
 const { getStripePricing, includedRevisions } = require('./stripe-pricing');
+const { isCoveredTicker } = require('./search');
+const { searchCompaniesUpstream } = require('./company-search-upstream');
 
 const MAX_EXTRA_ROUNDS = 10;
 
@@ -74,10 +76,22 @@ function siteUrl() {
 }
 
 // A checkout session counts as done when it was paid, or when a promotion
-// code brought the total to zero.
+// code brought the total to zero. A session charged only on delivery
+// (captureOnDelivery, manual capture) is done once the card is authorized:
+// Stripe completes it with payment_status "unpaid" and the reconciler captures
+// the PaymentIntent when the report goes out.
 function isCompletedCheckout(session) {
   return session?.payment_status === 'paid'
-    || (session?.status === 'complete' && session?.payment_status === 'no_payment_required' && session?.amount_total === 0);
+    || (session?.status === 'complete' && session?.payment_status === 'no_payment_required' && session?.amount_total === 0)
+    || (session?.status === 'complete' && session?.payment_status === 'unpaid' && session?.metadata?.captureOnDelivery === 'true');
+}
+
+// NEW_COMPANY_MANUAL_CAPTURE: charge an order for a company Wisdom does not
+// have yet only when its report is delivered. Off by default because Stripe
+// refuses invoice_creation with manual capture, so such an order gets a
+// receipt but no invoice with the VAT breakdown.
+function manualCaptureForNewCompanies() {
+  return /^(1|true|yes|on)$/i.test(process.env.NEW_COMPANY_MANUAL_CAPTURE || '');
 }
 
 // The durable, emailable page for an order that carries revisions. The
@@ -169,6 +183,9 @@ async function createReadyReportCheckout(stripe, report, options = {}) {
       kind,
       withRevisions: withRevisions ? 'true' : 'false',
       revisionsAllowed: String(included),
+      // A signed-in member's purchase belongs to the member, whichever email
+      // they give Stripe. The members webhook links it to their account.
+      ...(options.userId ? { userId: options.userId } : {}),
     },
     success_url: `${siteUrl()}/checkout/success.html?session_id={CHECKOUT_SESSION_ID}`,
     cancel_url: `${siteUrl()}/reports.html`,
@@ -200,30 +217,59 @@ function freshReportCopy(company, ticker, withRevisions, included) {
 
 // A report generated on demand for a company, with or without revisions.
 async function createFreshReportCheckout(stripe, order = {}) {
-  const company = String(order.company || '').trim();
-  if (!company) throw new CheckoutError(400, 'Company name required');
+  const requestedCompany = String(order.company || '').trim();
+  if (!requestedCompany) throw new CheckoutError(400, 'Company name required');
+  const ticker = String(order.ticker || '').trim().toUpperCase();
+  if (!ticker) throw new CheckoutError(400, 'Select a company from the search results before ordering.');
+  // The search decides what can be ordered: with global search on (the API
+  // marks its rows `orderable`) any listed company, otherwise the covered venues.
+  let match;
+  try {
+    const results = await searchCompaniesUpstream(ticker);
+    match = results.find(item => item.ticker.toUpperCase() === ticker);
+    // A short ticker can be hidden by the upstream's prefix-result limit.
+    // Retry by name, but still require the exact ticker before charging.
+    if (!match && requestedCompany.toUpperCase() !== ticker) {
+      const byName = await searchCompaniesUpstream(requestedCompany);
+      match = byName.find(item => item.ticker.toUpperCase() === ticker);
+    }
+  } catch {
+    throw new CheckoutError(503, 'Company lookup is temporarily unavailable. Please try again shortly.');
+  }
+  if (!match || !(match.orderable || isCoveredTicker(ticker))) {
+    throw new CheckoutError(400, 'This listing is not covered for fresh reports. Select a company from the search results or request coverage.');
+  }
+  const company = match.companyName;
+  // A company Wisdom does not have yet: the order's gap fill creates it in
+  // Trunk from this ISIN, which the server-side search supplied (never the browser).
+  const newCompany = Boolean(match.newCompany && match.isin);
+  const captureOnDelivery = newCompany && manualCaptureForNewCompanies();
   const withRevisions = Boolean(order.withRevisions);
   const pricing = await getStripePricing(stripe, withRevisions ? 'fresh-revisions' : 'fresh', { bypassCache: true });
   const included = withRevisions ? includedRevisions(pricing) : 0;
 
   return stripe.checkout.sessions.create({
     payment_method_types: ['card'],
-    line_items: [lineItem(pricing, freshReportCopy(company, order.ticker, withRevisions, included))],
+    line_items: [lineItem(pricing, freshReportCopy(company, ticker, withRevisions, included))],
     mode: 'payment',
     allow_promotion_codes: true,
-    ...taxParams(),
+    // Stripe refuses invoice_creation together with manual capture.
+    ...taxParams({ invoice: !captureOnDelivery }),
+    ...(captureOnDelivery ? { payment_intent_data: { capture_method: 'manual' } } : {}),
     customer_email: order.email || undefined,
     metadata: {
       site: SITE_TAG,
       isFresh: 'true',
       company,
-      ticker: order.ticker || '',
-      exchange: order.exchange || '',
+      ticker,
+      exchange: order.exchange || match.exchange || '',
       customerEmail: order.email || '',
       purpose: order.purpose || '',
       source: order.source || '',
       withRevisions: withRevisions ? 'true' : 'false',
       revisionsAllowed: String(included),
+      ...(newCompany ? { newCompany: 'true', isin: match.isin } : {}),
+      ...(captureOnDelivery ? { captureOnDelivery: 'true' } : {}),
     },
     success_url: `${siteUrl()}/checkout/success.html?session_id={CHECKOUT_SESSION_ID}&type=fresh`,
     // Abandoning the checkout returns to the page the order was started from —

@@ -1,0 +1,1484 @@
+{
+  "checkedOn": "2026-11-11",
+  "pages": [
+    {
+      "file": "reports/withsecure-equity-report.html",
+      "name": "WithSecure",
+      "message": "WithSecure shares had their last trading day on Nasdaq Helsinki on 26 March 2026.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b91f3476a601c18d6e95d0b79999408d6&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/ultimovacs-equity-report.html",
+      "name": "Ultimovacs",
+      "message": "Ultimovacs ASA became Zelluna ASA on 4 March 2025 following a business combination. Its ticker changed from ULTI to ZLNA.",
+      "source": "https://zelluna.com/content/2025/04/Zelluna-Annual-Report-2024.pdf",
+      "label": "Zelluna annual report",
+      "successor": "/reports/zelluna-equity-report.html",
+      "successorLabel": "View Zelluna"
+    },
+    {
+      "file": "reports/novozymes-equity-report.html",
+      "name": "Novozymes",
+      "message": "Novozymes combined with Chr. Hansen to form Novonesis in January 2024. Its B-share ticker changed from NZYM B to NSIS B in March 2024.",
+      "source": "https://www.novonesis.com/en/investors/company-announcements/novozymes-archive",
+      "label": "Novonesis company history"
+    },
+    {
+      "file": "reports/dala-energi-equity-report.html",
+      "name": "Dala Energi",
+      "message": "Dala Energi AB became Siljansvik AB on 15 December 2025 after reorganising as an ownership and investment company.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b63a355518c55a15c61e0a4abad9a5ed8&lang=sv&src=micro",
+      "label": "Company announcement"
+    },
+    {
+      "file": "reports/adevinta-equity-report.html",
+      "name": "Adevinta",
+      "message": "Adevinta was delisted from Oslo Børs on 5 June 2024.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=bc89a2237bc210c022bbf306f779c9f9c&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/abliva-equity-report.html",
+      "name": "Abliva",
+      "message": "Abliva shares had their last trading day on Nasdaq Stockholm on 17 March 2025.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b7d89c90e2c701ae86282a8d2add501b0&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/basware-equity-report.html",
+      "name": "Basware",
+      "message": "Basware shares were last listed on Nasdaq Helsinki on 9 December 2022.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b305a9815f8956bf55a5d1da988942666&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/caverion-equity-report.html",
+      "name": "Caverion",
+      "message": "Caverion shares were last listed on Nasdaq Helsinki on 1 July 2024.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=bd3ed7b04751016f49be53bae7ae3c2b5&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/chr-hansen-holding-equity-report.html",
+      "name": "Chr. Hansen Holding",
+      "message": "Chr. Hansen merged into Novozymes in January 2024. Its shares had their last trading day on Nasdaq Copenhagen on 30 January 2024.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=bdf8270f9f66ea1be87a7bae6414515d7&lang=en",
+      "label": "Nasdaq merger notice"
+    },
+    {
+      "file": "reports/calliditas-therapeutics-equity-report.html",
+      "name": "Calliditas Therapeutics",
+      "message": "Calliditas Therapeutics shares had their last trading day on Nasdaq Stockholm on 10 October 2024.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b16cd812fc24def617cfb5bb47b8aae17&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/bilot-equity-report.html",
+      "name": "Bilot",
+      "message": "Bilot merged into Vincit in July 2022 and was delisted from Nasdaq Helsinki.",
+      "source": "https://attachment.news.eu.nasdaq.com/ab58a2a7243724a4be478f1913991b724",
+      "label": "Nasdaq surveillance report",
+      "successor": "/reports/vincit-equity-report.html",
+      "successorLabel": "View Vincit"
+    },
+    {
+      "file": "reports/rana-gruber-equity-report.html",
+      "name": "Rana Gruber",
+      "message": "Rana Gruber shares were delisted from Euronext Oslo Børs on 27 April 2026.",
+      "source": "https://live.euronext.com/en/products/equities/company-news/2026-04-22-rana-gruber-asa-delisting",
+      "label": "Euronext delisting notice"
+    },
+    {
+      "file": "reports/lassila-and-tikanoja-equity-report.html",
+      "name": "Former Lassila and Tikanoja",
+      "message": "The former Lassila and Tikanoja demerged on 31 December 2025: its property services business became Luotea, and its circular economy business became a new Lassila and Tikanoja company. This page describes the former combined company.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=bd503be61887e800fd581f3820f9a869e&lang=en&src=listed",
+      "label": "Company demerger announcement"
+    },
+    {
+      "file": "reports/biotage-equity-report.html",
+      "name": "Biotage",
+      "message": "Biotage shares had their last trading day on Nasdaq Stockholm on 21 July 2025.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b510dd3e4c62a3267053e8e67b5a4a702&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/iar-systems-group-equity-report.html",
+      "name": "IAR Systems Group",
+      "message": "I.A.R. Systems Group shares had their last trading day on Nasdaq Stockholm on 3 November 2025.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b195650fb180b9fd10d3a6b05570b9625&lang=en&src=rss",
+      "label": "Nasdaq delisting notice",
+      "successor": "/reports/qt-equity-report.html",
+      "successorLabel": "View Qt Group",
+      "additionalSource": "https://view.news.eu.nasdaq.com/view?id=b3e32ee2f9759667c35ac100f61a60006&lang=en&src=micro"
+    },
+    {
+      "file": "reports/doro-equity-report.html",
+      "name": "Doro",
+      "message": "Doro shares had their last trading day on Nasdaq Stockholm on 17 December 2025.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=bdffc733f102e6db3930b9922ca649824&lang=en&src=micro",
+      "label": "Company delisting notice",
+      "successor": "/reports/xplora-technologies-as-equity-report.html",
+      "successorLabel": "View Xplora Technologies",
+      "additionalSource": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2025/12/11/661705_Xplora%20Technologies%20AS-%20Delisting%20of%20Doro%20AB.pdf"
+    },
+    {
+      "file": "reports/awardit-equity-report.html",
+      "name": "Awardit",
+      "message": "Awardit shares had their last trading day on NGM Nordic SME on 27 May 2025.",
+      "source": "https://news.cision.com/ngm-market-notice/r/25-45-decision-on-delisting-of-awardit-ab--publ--from-nordic-sme%2Cc4149718",
+      "label": "NGM delisting notice"
+    },
+    {
+      "file": "reports/diagonal-bio-equity-report.html",
+      "name": "Diagonal Bio",
+      "message": "Diagonal Bio was declared bankrupt and its shares were delisted from NGM Nordic SME on 11 December 2025.",
+      "source": "https://mb.cision.com/Main/22089/4280552/3838459.pdf",
+      "label": "NGM delisting notice"
+    },
+    {
+      "file": "reports/argeo-as-equity-report.html",
+      "name": "Argeo AS",
+      "identitySource": "https://live.euronext.com/en/products/equities/company-news/2024-06-11-argeo-as-key-information-relating-reverse-share-split-and-change-isin",
+      "message": "Argeo entered bankruptcy proceedings in July 2025 and its shares were delisted from Euronext Oslo Børs on 14 August 2025.",
+      "source": "https://live.euronext.com/en/products/equities/company-news/2025-08-13-argeo-asa-delisting",
+      "label": "Euronext delisting notice",
+      "additionalSource": "https://live.euronext.com/en/products/equities/company-news/2025-07-25-argeo-opening-bankruptcy-proceedings"
+    },
+    {
+      "file": "reports/nortel-as-equity-report.html",
+      "name": "Nortel AS",
+      "message": "Nortel shares had their last trading day on Euronext Growth Oslo on 25 September 2023.",
+      "source": "https://live.euronext.com/en/products/equities/company-news/2023-09-25-nortel-delisting",
+      "label": "Euronext delisting notice"
+    },
+    {
+      "file": "reports/norway-royal-salmon-as-equity-report.html",
+      "name": "Norway Royal Salmon AS",
+      "message": "Norway Royal Salmon merged into SalMar on 7 November 2022.",
+      "source": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2023/04/28/588927_SalMar%20Annual%20Report%202022.pdf",
+      "label": "SalMar annual report",
+      "successor": "/reports/salmar-equity-report.html",
+      "successorLabel": "View SalMar"
+    },
+    {
+      "file": "reports/questback-group-as-equity-report.html",
+      "name": "Questback Group AS",
+      "message": "Questback Group shares had their last trading day on Euronext Growth Oslo on 20 February 2024.",
+      "source": "https://live.euronext.com/en/products/equities/company-news/2023-12-21-questback-group-delisting",
+      "label": "Euronext delisting notice"
+    },
+    {
+      "file": "reports/play-magnus-as-equity-report.html",
+      "name": "Play Magnus AS",
+      "message": "Play Magnus shares had their last trading day on Euronext Growth Oslo on 28 December 2022.",
+      "source": "https://mfn.se/ob/a/play-magnus/play-magnus-as-delisting-14a4e7ac",
+      "label": "Oslo Børs delisting notice"
+    },
+    {
+      "file": "reports/nixu-equity-report.html",
+      "name": "Nixu",
+      "isin": "FI0009008387",
+      "ticker": "NIXU",
+      "message": "Nixu was last listed on Nasdaq Helsinki on 1 December 2023 after its shares were acquired by DNV.",
+      "source": "https://news.cision.com/nixu-oyj/r/arbitral-tribunal-has-confirmed-dnv-s-redemption-right-over-the-minority-shares-in-nixu--dnv-has-gai%2Cc3886917",
+      "label": "Nixu announcement"
+    },
+    {
+      "file": "reports/uponor-equity-report.html",
+      "name": "Uponor",
+      "isin": "FI0009002158",
+      "ticker": "UPONOR.HE",
+      "message": "Uponor was delisted from Nasdaq Helsinki on 29 April 2024 after its shares were acquired by Georg Fischer.",
+      "source": "https://prod.uponor.com/en-en/ir-news/2024/gf-has-gained-title-to-the-minority-shares-in-uponor-and-the-uponor-shares-will-be-delisted-from-nasdaq-helsinki",
+      "label": "Uponor announcement"
+    },
+    {
+      "file": "reports/purmo-group-equity-report.html",
+      "name": "Purmo Group",
+      "isin": "FI4000507488",
+      "ticker": "PURMO.HE",
+      "message": "Purmo Group was delisted from Nasdaq Helsinki on 14 January 2025 after its shares were acquired by Project Grand Bidco.",
+      "source": "https://www.purmogroup.com/news/purmo-group-delists-from-nasdaq-helsinki/",
+      "label": "Purmo Group announcement"
+    },
+    {
+      "file": "reports/tikkurila-equity-report.html",
+      "name": "Tikkurila",
+      "isin": "FI4000008719",
+      "ticker": "0MFI.L",
+      "message": "Tikkurila was delisted from Nasdaq Helsinki on 28 October 2021 after its shares were acquired by PPG.",
+      "source": "https://news.cision.com/ppg/r/ppg-finland-oy-has-gained-title-to-the-minority-shares-in-tikkurila-oyj-and-the-shares-of-tikkurila-%2Cc3442393",
+      "label": "PPG announcement",
+      "financialReview": {
+        "financialYear": 2020,
+        "currency": "EUR",
+        "sourceUrl": "https://tikkurila.com/sites/default/files/2024-06/Annual%20Review%202020.pdf",
+        "revenue": 581.974,
+        "ebit": 61.083,
+        "netEarnings": 43.077,
+        "bookValue": 181.358,
+        "note": "Consolidated statements, amounts in EUR millions. Price and market capitalisation left unavailable for the historical London ticker."
+      }
+    },
+    {
+      "file": "reports/pgs-equity-report.html",
+      "name": "PGS",
+      "isin": "NO0010199151",
+      "ticker": "PGS.OL",
+      "message": "PGS and TGS completed their merger on 1 July 2024.",
+      "source": "https://www.tgs.com/press-releases/tgs-and-pgs-merger-completed",
+      "label": "TGS merger announcement",
+      "successor": "/reports/tgs-equity-report.html",
+      "successorLabel": "View TGS"
+    },
+    {
+      "file": "reports/rovio-entertainment-equity-report.html",
+      "name": "Rovio Entertainment",
+      "isin": "FI4000266804",
+      "ticker": "ROVIO.HE",
+      "message": "Rovio was last listed on Nasdaq Helsinki on 22 January 2024 after Sega Europe acquired its shares.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b904f5e8b8c3ec587b8e19ae6944f5abd&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/next-games-equity-report.html",
+      "name": "Next Games",
+      "isin": "FI4000233267",
+      "ticker": "NXTGMS",
+      "message": "Next Games was last listed on First North Finland on 22 August 2022 after its shares were acquired by Netflix.",
+      "source": "https://www.nasdaq.com/press-release/delisting-from-nasdaq-first-north-growth-market%3A-next-games-corporation-2022-08-22",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/digizuite-equity-report.html",
+      "name": "Digizuite",
+      "isin": "DK0061535937",
+      "ticker": "DIGIZ.CO",
+      "message": "Digizuite shares had their last trading day on First North Denmark on 4 September 2023.",
+      "source": "https://via.ritzau.dk/announcement/7155?lang=en&publisherId=13560358",
+      "label": "Company delisting notice"
+    },
+    {
+      "file": "reports/dignitana-equity-report.html",
+      "name": "Dignitana",
+      "isin": "SE0002108001",
+      "ticker": "DIGN.ST",
+      "message": "Dignitana shares had their last trading day on First North Sweden on 24 June 2025. The company is part of the Paxman group.",
+      "source": "https://mb.cision.com/Main/2116/4161536/3496778.pdf",
+      "label": "Company delisting notice",
+      "successor": "/reports/paxman-equity-report.html",
+      "successorLabel": "View Paxman",
+      "additionalSource": "https://dignitana.com/",
+      "additionalLabel": "Dignitana company information"
+    },
+    {
+      "file": "reports/ecit-as-equity-report.html",
+      "name": "ECIT As",
+      "isin": "NO0010939804",
+      "ticker": "ECIT.OL",
+      "message": "ECIT B shares had their last trading day on Euronext Growth Oslo on 25 November 2024.",
+      "source": "https://live.euronext.com/en/products/equities/company-news/2024-11-22-ecit-delisting",
+      "label": "Euronext delisting notice"
+    },
+    {
+      "file": "reports/edda-wind-equity-report.html",
+      "name": "Edda Wind",
+      "isin": "NO0010998529",
+      "ticker": "EWIND.OL",
+      "message": "Edda Wind shares were last listed on Oslo Børs on 4 August 2025.",
+      "source": "https://live.euronext.com/en/products/equities/company-news/2025-08-04-edda-wind-asa-delisting",
+      "label": "Euronext delisting notice"
+    },
+    {
+      "file": "reports/efecte-oy-equity-report.html",
+      "name": "Efecte Oy",
+      "isin": "FI4000282868",
+      "ticker": "EFECTE.HE",
+      "message": "Efecte shares had their last trading day on First North Finland on 9 August 2024.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=bd1394df89794411391a30b44365b861f&lang=fi",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/elos-medtech-equity-report.html",
+      "name": "Elos Medtech",
+      "isin": "SE0000120776",
+      "ticker": "ELOS-B.ST",
+      "message": "Elos Medtech shares had their last trading day on Nasdaq Stockholm on 19 December 2023.",
+      "source": "https://news.cision.com/elos-medtech-ab/r/elos-medtech-s-application-for-de-listing-has-been-approved,c3880952",
+      "label": "Company delisting notice"
+    },
+    {
+      "file": "reports/enedo-equity-report.html",
+      "name": "Enedo",
+      "isin": "FI4000415252",
+      "ticker": "ENEDO.HE",
+      "message": "Enedo was last listed on Nasdaq Helsinki on 1 June 2023 after Inission acquired all its shares.",
+      "source": "https://www.nasdaq.com/press-release/delisting-from-nasdaq-helsinki%3A-enedo-plc-2023-06-01",
+      "label": "Nasdaq delisting notice",
+      "successor": "/reports/inission-equity-report.html",
+      "successorLabel": "View Inission"
+    },
+    {
+      "file": "reports/fjord1-equity-report.html",
+      "name": "Fjord1",
+      "isin": "NO0010792625",
+      "ticker": "FJORD.OL",
+      "message": "Fjord1 shares were last listed on Oslo Børs on 23 August 2021.",
+      "source": "https://mfn.se/ob/a/fjord1/fjord1-asa-delisting-25fa0cf7",
+      "label": "Oslo Børs delisting notice"
+    },
+    {
+      "file": "reports/fortnox-equity-report.html",
+      "name": "Fortnox",
+      "isin": "SE0017161243",
+      "ticker": "FNOX.ST",
+      "message": "Fortnox shares had their last trading day on Nasdaq Stockholm on 24 July 2025.",
+      "source": "https://storage.mfn.se/19783e3a-5431-48a7-be84-6001fe15db0c/delisting-of-the-shares-in-fortnox-ab-publ-from-nasdaq-stockholm.pdf",
+      "label": "Company delisting notice"
+    },
+    {
+      "file": "reports/gram-car-carriers-equity-report.html",
+      "name": "Gram Car Carriers",
+      "isin": "NO0011109563",
+      "ticker": "GCC.OL",
+      "message": "Gram Car Carriers shares were last listed on Oslo Børs on 5 August 2024.",
+      "source": "https://live.euronext.com/en/products/equities/company-news/2024-08-05-gram-car-carriers-asa-delisting",
+      "label": "Euronext delisting notice"
+    },
+    {
+      "file": "reports/heeros-equity-report.html",
+      "name": "Heeros",
+      "isin": "FI4000127527",
+      "ticker": "HEEROS.HE",
+      "message": "Heeros shares had their last trading day on First North Finland on 19 August 2025.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b95dcee433a807d17c31e2ae10521c44e&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/innofactor-equity-report.html",
+      "name": "Innofactor",
+      "isin": "FI0009007637",
+      "ticker": "IFA1V",
+      "message": "Innofactor shares were last listed on Nasdaq Helsinki on 25 April 2025.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b842d418c4dfa142e62e5669d5f56c22c&lang=fi",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/kahoot-equity-report.html",
+      "name": "Kahoot!",
+      "isin": "NO0010823131",
+      "ticker": "KAHOT.OL",
+      "message": "Kahoot shares were last listed on Oslo Børs on 22 January 2024.",
+      "source": "https://live.euronext.com/en/products/equities/company-news/2024-01-19-kahoot-delisting",
+      "label": "Euronext delisting notice"
+    },
+    {
+      "file": "reports/kindred-group-equity-report.html",
+      "name": "Kindred Group",
+      "isin": "SE0007871645",
+      "ticker": "KIND-SDB.ST",
+      "message": "Kindred Group Swedish depositary receipts had their last trading day on Nasdaq Stockholm on 11 November 2024.",
+      "source": "https://www.kindredgroup.com/contentassets/1169f35a3cd64ee5a86c752987ecc31c/delisting-of-kindred-group-plc.pdf",
+      "label": "Company delisting notice"
+    },
+    {
+      "file": "reports/leovegas-equity-report.html",
+      "name": "LeoVegas",
+      "isin": "SE0008091904",
+      "ticker": "LEO.ST",
+      "message": "LeoVegas shares had their last trading day on Nasdaq Stockholm on 22 September 2022.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b430ec1285ee98e3b0836bed3f5448084&lang=en",
+      "label": "Company delisting notice"
+    },
+    {
+      "file": "reports/aker-carbon-capture-equity-report.html",
+      "name": "Aker Carbon Capture",
+      "isin": "NO0010890304",
+      "ticker": "ACC.OL",
+      "message": "Aker Carbon Capture was delisted from Oslo Børs on 22 October 2025.",
+      "source": "https://live.euronext.com/en/product/equities/NO0010890304-XOSL",
+      "label": "Euronext instrument record"
+    },
+    {
+      "file": "reports/alltainer-equity-report.html",
+      "name": "Alltainer",
+      "isin": "SE0015192828",
+      "ticker": "ALLT.ST",
+      "message": "Alltainer entered bankruptcy proceedings in October 2024 and was delisted from Spotlight Stock Market on 25 October 2024.",
+      "source": "https://news.cision.com/se/spotlight-stock-market/r/spotlight--alltainer-ab-avnoteras-fran-spotlight-stock-market---alltainer-ab-is-delisted-from-spotli%2Cc4056359",
+      "label": "Spotlight delisting notice"
+    },
+    {
+      "file": "reports/arcus-equity-report.html",
+      "name": "Arcus",
+      "isin": "NO0010776875",
+      "ticker": "ARCUS.OL",
+      "message": "Arcus merged into Altia on 1 September 2021, forming Anora Group.",
+      "source": "https://anora.com/fi/altian-ja-arcuksen-sulautuminen-on-rekisteroity-ja-altian-ja-arcuksen-liiketoimintojen-yhdistaminen-on-saatettu-paatokseen-anora-group-on-muodostettu-010920210830",
+      "label": "Anora merger announcement",
+      "successor": "/reports/anora-group-equity-report.html",
+      "successorLabel": "View Anora Group"
+    },
+    {
+      "file": "reports/amniotics-equity-report.html",
+      "name": "Amniotics",
+      "isin": "SE0015961016",
+      "ticker": "AMNI.ST",
+      "message": "Amniotics merged into Magle Chemoswed Holding on 7 October 2024.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b383c3180fd2b64428402da70bf3c50d7&lang=en&src=micro",
+      "label": "Merger announcement",
+      "successor": "/reports/magle-chemoswed-holding-equity-report.html",
+      "successorLabel": "View Magle Chemoswed"
+    },
+    {
+      "file": "reports/alelion-energy-systems-equity-report.html",
+      "name": "Alelion Energy Systems",
+      "isin": "SE0008348072",
+      "ticker": "ALELIO.ST",
+      "message": "Alelion Energy Systems entered bankruptcy proceedings and was delisted from First North Sweden on 6 November 2023.",
+      "source": "https://www.nasdaq.com/press-release/delisting-of-alelion-energy-systems-ab-from-nasdaq-first-north-growth-market-562-23",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/asarina-pharma-equity-report.html",
+      "name": "Asarina Pharma",
+      "isin": "SE0011641794",
+      "ticker": "ASAP.ST",
+      "message": "Asarina Pharma shares had their last trading day on First North Sweden on 1 October 2024.",
+      "source": "https://attachment.news.eu.nasdaq.com/aeaf60d63502289525acf5f01966bbfc7",
+      "label": "Company delisting notice"
+    },
+    {
+      "file": "reports/astralis-equity-report.html",
+      "name": "Astralis",
+      "isin": "DK0061155785",
+      "ticker": "ASTRLS.CO",
+      "message": "Astralis shares had their last trading day on First North Denmark on 25 October 2023.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b2ac8349ade9df7339a13d9b0dda214ec&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/ayima-group-equity-report.html",
+      "name": "Ayima Group",
+      "isin": "SE0009888506",
+      "ticker": "AYIMA-B.ST",
+      "message": "Ayima Group entered bankruptcy proceedings in June 2024 and was delisted from First North Sweden on 18 June 2024.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=be889d5f894bbe09875957b8a74c58688&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/brighter-equity-report.html",
+      "name": "Brighter",
+      "isin": "SE0004019545",
+      "ticker": "BRIG.ST",
+      "message": "Brighter entered bankruptcy proceedings and was delisted from First North Sweden on 23 November 2022.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=bcd35710f77e3614beea39bbca4e00b8f&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/byggfakta-group-nordic-holdco-equity-report.html",
+      "name": "BYGGFAKTA GROUP Nordic HoldCo",
+      "isin": "SE0016798581",
+      "ticker": "BFG.ST",
+      "message": "Byggfakta Group shares had their last trading day on Nasdaq Stockholm on 23 May 2024.",
+      "source": "https://www.nasdaq.com/press-release/delisting-of-byggfakta-group-nordic-holdco-ab-from-nasdaq-stockholm-2024-05-13",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/bricknode-holding-equity-report.html",
+      "name": "Bricknode Holding",
+      "isin": "SE0016288591",
+      "ticker": "BRICK-B.ST",
+      "message": "Bricknode Holding shares had their last trading day on First North Sweden on 1 August 2023.",
+      "source": "https://mb.cision.com/Main/9697/3806294/2193306.pdf",
+      "label": "Company delisting notice"
+    },
+    {
+      "file": "reports/cary-group-holding-equity-report.html",
+      "name": "Cary Group Holding",
+      "isin": "SE0016609671",
+      "ticker": "CARY.ST",
+      "message": "Cary Group Holding shares had their last trading day on Nasdaq Stockholm on 18 October 2022.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b696674552624e12be393f4d47234e490&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/concordia-maritime-equity-report.html",
+      "name": "Concordia Maritime",
+      "isin": "SE0000102824",
+      "ticker": "CCOR-B.ST",
+      "message": "Concordia Maritime shares had their last trading day on Nasdaq Stockholm on 6 February 2024.",
+      "source": "https://www.nasdaq.com/press-release/delisting-of-concordia-maritime-ab-from-nasdaq-stockholm-11-24-2024-01-24",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/cortus-energy-equity-report.html",
+      "name": "Cortus Energy",
+      "isin": "SE0021513108",
+      "ticker": "CE.ST",
+      "message": "Cortus Energy entered bankruptcy proceedings in March 2025 and was delisted from First North Sweden on 20 March 2025.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b80ca285ef6b0df3f8a51fe4448303c68&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/chromogenics-equity-report.html",
+      "name": "ChromoGenics",
+      "isin": "SE0020847481",
+      "ticker": "CHRO.ST",
+      "message": "ChromoGenics shares had their last trading day on First North Sweden on 30 September 2024.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b3e315ff6f18c09999af3965ddddd70ff&lang=en&src=rss",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/ecoonline-holding-as-equity-report.html",
+      "name": "EcoOnline Holding AS",
+      "isin": "NO0010936891",
+      "ticker": "ECO.OL",
+      "message": "EcoOnline Holding shares had their last trading day on Euronext Growth Oslo on 20 September 2022.",
+      "source": "https://www.mfn.se/ob/a/ecoonline-holding/ecoonline-holding-as-delisting-5188d3db",
+      "label": "Oslo Børs delisting notice"
+    },
+    {
+      "file": "reports/simcorp-equity-report.html",
+      "name": "SimCorp",
+      "isin": "DK0060495240",
+      "ticker": "SIM.CO",
+      "message": "SimCorp shares had their last trading day on Nasdaq Copenhagen on 30 October 2023.",
+      "source": "https://www.simcorp.com/about-us/news/2023/nasdaq-as-accepts-delisting-of-simcorp-as-shares",
+      "label": "Company delisting notice"
+    },
+    {
+      "file": "reports/clean-industry-solutions-holding-europe-equity-report.html",
+      "name": "Clean Industry Solutions Holding Europe",
+      "isin": "SE0011762517",
+      "ticker": "CISH.ST",
+      "message": "Clean Industry Solutions shares had their last trading day on First North Sweden on 30 July 2024.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=bccae9ed392f2287d6822815f95563680&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/duearity-equity-report.html",
+      "name": "Duearity",
+      "isin": "SE0015949482",
+      "ticker": "DEAR.ST",
+      "message": "Duearity entered bankruptcy proceedings and was delisted from First North Sweden on 10 September 2024.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b758a541d85b743297edefa14553cb1a8&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/hoylu-equity-report.html",
+      "name": "Hoylu",
+      "isin": "SE0020677854",
+      "ticker": "HOYLU.ST",
+      "message": "Hoylu shares had their last trading day on First North Sweden on 1 August 2024.",
+      "source": "https://www.nasdaq.com/press-release/delisting-hoylu-ab-nasdaq-first-north-growth-market-2024-07-18",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/aventura-group-equity-report.html",
+      "name": "Aventura Group",
+      "isin": "SE0015961438",
+      "ticker": "AVENT-B.ST",
+      "message": "Aventura Group entered bankruptcy proceedings in January 2024 and was delisted from First North Sweden on 31 January 2024.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b2fbf9312ac4d3dd2e1464818f2e2de5e&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/linkfire-equity-report.html",
+      "name": "Linkfire",
+      "isin": "DK0061550811",
+      "ticker": "LINKFI.ST",
+      "message": "Linkfire shares had their last trading day on First North Sweden on 18 January 2024.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b7a91e6a251922e2a146631b84d9be8ca&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/cline-scientific-equity-report.html",
+      "name": "Cline Scientific",
+      "isin": "SE0006758231",
+      "ticker": "CLINE-B.ST",
+      "message": "Cline Scientific entered bankruptcy proceedings and was delisted from First North Sweden on 12 August 2024.",
+      "source": "https://www.nasdaq.com/docs/2025/04/23/European-Surveillance-Annual-Report-2024.pdf",
+      "label": "Nasdaq surveillance report"
+    },
+    {
+      "file": "reports/kiliaro-equity-report.html",
+      "name": "Kiliaro",
+      "isin": "SE0016275333",
+      "ticker": "KILI.ST",
+      "message": "Kiliaro changed its name to Pixfam in September 2025. The company entered bankruptcy proceedings and was delisted from NGM Growth Market on 2 September 2026.",
+      "source": "https://www.skatteverket.se/privat/skatter/vardepapper/aktiehistorik/k/kiliaro.4.96cca41179bad4b1aa8725.html",
+      "label": "Swedish Tax Agency company history",
+      "additionalSource": "https://news.cision.com/ngm-market-notice/r/26-67-decision-on-delisting-of-pixfam-ab-from-ngm-growth-market,c4391300",
+      "additionalLabel": "NGM delisting notice"
+    },
+    {
+      "file": "reports/scandinavian-brake-systems-equity-report.html",
+      "name": "Scandinavian Brake Systems",
+      "isin": "DK0060042612",
+      "ticker": "SBS.CO",
+      "message": "Scandinavian Brake Systems was liquidated and its shares were last listed on Nasdaq Copenhagen on 10 December 2024.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b659e07807705d9df56075be25d6a546e&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/seluxit-equity-report.html",
+      "name": "Seluxit",
+      "isin": "DK0061076130",
+      "ticker": "SLXIT.CO",
+      "message": "Seluxit entered bankruptcy proceedings and was last listed on First North Denmark on 1 July 2024.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b408b55c35bbba61aeb8fe353b924ca7d&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/scape-technologies-equity-report.html",
+      "name": "Scape Technologies",
+      "isin": "DK0061114246",
+      "ticker": "SCAPE.CO",
+      "message": "Scape Technologies shares had their last trading day on First North Denmark on 13 August 2024.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b72a9e4b16f81ce25eb12d55228ebe807&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/fifax-equity-report.html",
+      "name": "FIFAX",
+      "isin": "FI4000496328",
+      "ticker": "FIFAX.HE",
+      "message": "Fifax entered bankruptcy proceedings in July 2025 and was last listed on First North Finland on 22 July 2025.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=bb4963749a37376e4c5b86a900e18f39e&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/kyoto-group-as-equity-report.html",
+      "name": "Kyoto Group AS",
+      "isin": "NO0010936750",
+      "ticker": "KYOTO.OL",
+      "message": "Kyoto Group shares had their last trading day on Euronext Growth Oslo on 1 August 2024.",
+      "source": "https://live.euronext.com/en/products/equities/company-news/2024-08-01-kyoto-group-delisting",
+      "label": "Euronext delisting notice",
+      "financialReview": {
+        "financialYear": 2025,
+        "currency": "EUR",
+        "sourceUrl": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/917001790/2025",
+        "revenue": 1.046969,
+        "ebit": -8.121472,
+        "netEarnings": -8.151029,
+        "bookValue": 9.947669,
+        "note": "Audited consolidated financial statements in EUR millions under Norwegian simplified IFRS; revenue excludes lease income. Share price and market cap are unavailable after delisting."
+      }
+    },
+    {
+      "file": "reports/airthings-equity-report.html",
+      "name": "Airthings",
+      "isin": "NO0010895568",
+      "ticker": "AIRX.OL",
+      "message": "Airthings shares had their last trading day on Oslo Børs on 11 February 2026.",
+      "source": "https://www.airthings.com/newsroom/airthings-asa-delisting",
+      "label": "Company delisting notice",
+      "financialReview": {
+        "financialYear": 2025,
+        "currency": "NOK",
+        "sourceUrl": "https://www.airthings.com/hubfs/01_Website/investors/reports/Airthings_ASA_2025_Annual_Report_vF.pdf",
+        "revenue": 346.117,
+        "ebit": -130.842,
+        "netEarnings": -172.594,
+        "bookValue": 254.794,
+        "note": "Audited consolidated financial statements in NOK millions, prepared under Norwegian GAAP. Share price and market cap are unverified."
+      }
+    },
+    {
+      "file": "reports/aquaporin-equity-report.html",
+      "name": "Aquaporin",
+      "isin": "DK0061555109",
+      "ticker": "AQP.CO",
+      "message": "Aquaporin entered bankruptcy proceedings in February 2026 and was last listed on Nasdaq Copenhagen on 2 February 2026.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=bc3bd03d5c39d2f026655607db730f22b&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/ellen-equity-report.html",
+      "name": "Ellen",
+      "isin": "SE0014730347",
+      "ticker": "ELN.ST",
+      "message": "Ellen changed its name to LN Future Invest in August 2025. Its shares had their last trading day on First North Sweden on 23 February 2026.",
+      "source": "https://www.mfn.se/cis/a/ln-future-invest/beslut-om-avnotering-av-aktierna-i-ln-future-invest-ab-97490a88",
+      "label": "Company delisting notice",
+      "additionalSource": "https://view.news.eu.nasdaq.com/view?id=b0ca7d8880c3f6a0085df9f0e80972e83&lang=en",
+      "additionalLabel": "Nasdaq name-change notice"
+    },
+    {
+      "file": "reports/mackmyra-svensk-whisky-equity-report.html",
+      "name": "Mackmyra Svensk Whisky",
+      "isin": "SE0000731747",
+      "ticker": "MACK-B.ST",
+      "message": "Mackmyra Svensk Whisky entered bankruptcy proceedings and was delisted from First North Sweden on 19 August 2024.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b78e1e5dac63156f4abe0ccc276dcad59&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/mintra-holding-as-equity-report.html",
+      "name": "Mintra Holding AS",
+      "isin": "NO0010895022",
+      "ticker": "MNTR.OL",
+      "message": "Mintra Holding shares had their last trading day on Euronext Growth Oslo on 1 February 2024.",
+      "source": "https://live.euronext.com/en/products/equities/company-news/2024-01-31-mintra-holding-delisting",
+      "label": "Euronext delisting notice"
+    },
+    {
+      "file": "reports/magseis-fairfield-equity-report.html",
+      "name": "Magseis Fairfield",
+      "isin": "NO0010663669",
+      "ticker": "0QWE.L",
+      "message": "Magseis Fairfield was acquired by TGS and was delisted from Oslo Børs in January 2023.",
+      "source": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2024/04/12/615675_2023%20TGS%20Annual%20Report.pdf",
+      "label": "TGS annual report",
+      "successor": "/reports/tgs-equity-report.html",
+      "successorLabel": "View TGS",
+      "additionalSource": "https://live.euronext.com/en/product/equities/NO0010663669-XOSL",
+      "additionalLabel": "Euronext instrument record"
+    },
+    {
+      "file": "reports/mercell-holding-equity-report.html",
+      "name": "Mercell Holding",
+      "isin": "NO0010307143",
+      "ticker": "MRCEL.OL",
+      "message": "Mercell Holding was acquired by Thoma Bravo and delisted from Oslo Børs in 2022.",
+      "source": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-mercell-holding-asa?hs_amp=true",
+      "label": "Acquisition announcement",
+      "additionalSource": "https://live.euronext.com/el/product/equities/NO0010307143-XOSL/ipo",
+      "additionalLabel": "Euronext instrument record"
+    },
+    {
+      "file": "reports/ocean-yield-equity-report.html",
+      "name": "Ocean Yield",
+      "isin": "NO0010657448",
+      "ticker": "OCY.OL",
+      "message": "Ocean Yield was delisted from Oslo Børs on 21 December 2021.",
+      "source": "https://live.euronext.com/en/product/equities/NO0010657448-XOSL",
+      "label": "Euronext instrument record"
+    },
+    {
+      "file": "reports/quantafuel-equity-report.html",
+      "name": "Quantafuel",
+      "isin": "NO0010785967",
+      "ticker": "QFUEL.OL",
+      "message": "Quantafuel shares were last listed on Euronext Growth Oslo on 6 February 2024.",
+      "source": "https://live.euronext.com/en/products/equities/company-news/2024-02-05-quantafuel-delisting",
+      "label": "Euronext delisting notice"
+    },
+    {
+      "file": "reports/relesys-equity-report.html",
+      "name": "Relesys",
+      "isin": "DK0061680436",
+      "ticker": "RELE.CO",
+      "message": "Relesys shares had their last trading day on First North Denmark on 14 May 2024.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=bd759708394277bff8e4db17a3a438b34&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/samesystem-equity-report.html",
+      "name": "Samesystem",
+      "isin": "DK0061551033",
+      "ticker": "SAME.CO",
+      "message": "SameSystem shares had their last trading day on First North Denmark on 18 January 2024.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=bb1d54d045a53dd004312ae52b70f8b38&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/odico-equity-report.html",
+      "name": "Odico",
+      "isin": "DK0061031036",
+      "ticker": "ODICO.CO",
+      "message": "Odico entered bankruptcy proceedings in March 2024 and was last listed on First North Denmark on 20 March 2024.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b33a5431d67df7118dcb726f5d7c85bcd&lang=da",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/teco-2030-equity-report.html",
+      "name": "Teco 2030",
+      "isin": "NO0010887516",
+      "ticker": "TECO.OL",
+      "message": "TECO 2030 applied for bankruptcy in December 2024 and was delisted from Euronext Growth Oslo on 20 January 2025.",
+      "source": "https://live.euronext.com/en/products/equities/company-news/2025-01-16-teco-2030-asa-delisting",
+      "label": "Euronext delisting notice",
+      "additionalSource": "https://live.euronext.com/en/products/equities/company-news/2024-12-10-teco-2030-asa-decision-petition-bankruptcy",
+      "additionalLabel": "Bankruptcy announcement"
+    },
+    {
+      "file": "reports/the-drilling-company-of-1972-equity-report.html",
+      "name": "The Drilling Company of 1972",
+      "isin": "DK0061135753",
+      "ticker": "DRLCO.CO",
+      "message": "The Drilling Company of 1972 was last listed on Nasdaq Copenhagen on 3 October 2022 following its combination with Noble.",
+      "source": "https://www.nasdaq.com/press-release/the-drilling-company-of-1972-a-s-removal-from-trading-and-official-listing-2022-10-03",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/xxl-equity-report.html",
+      "name": "XXL",
+      "isin": "NO0010716863",
+      "ticker": "XXL.OL",
+      "message": "XXL shares were last listed on Oslo Børs on 21 July 2025 after the company was acquired by Frasers.",
+      "source": "https://live.euronext.com/en/products/equities/company-news/2025-07-18-xxl-asa-delisting",
+      "label": "Euronext delisting notice",
+      "additionalSource": "https://live.euronext.com/en/products/equities/company-news/2025-06-30-frasers-group-plc-announces-compulsory-acquisition",
+      "additionalLabel": "Frasers acquisition notice",
+      "identitySource": "https://live.euronext.com/en/products/equities/company-news/2024-07-18-xxl-asa-key-information-relating-reverse-share-split-0"
+    },
+    {
+      "file": "reports/nts-equity-report.html",
+      "name": "NTS",
+      "isin": "NO0004895103",
+      "ticker": "NTS.OL",
+      "message": "NTS was merged into SalMar in December 2023.",
+      "source": "https://www.salmar.no/en/news/salmar-completion-of-intra-group-merger-and-mandatory-notification-of-trade/",
+      "label": "SalMar merger announcement",
+      "successor": "/reports/salmar-equity-report.html",
+      "successorLabel": "View SalMar"
+    },
+    {
+      "file": "reports/piippo-equity-report.html",
+      "name": "Piippo",
+      "isin": "FI4000123070",
+      "ticker": "PIIPPO.HE",
+      "message": "Piippo shares had their last trading day on First North Finland on 29 June 2026.",
+      "source": "https://piippo.info/",
+      "label": "Piippo company information"
+    },
+    {
+      "file": "reports/ntr-holding-equity-report.html",
+      "name": "NTR Holding",
+      "isin": "DK0010027671",
+      "ticker": "NTR-B.CO",
+      "message": "NTR Holding B shares had their last trading day on Nasdaq Copenhagen on 16 January 2026.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=bd637ff112e505766b26c47bf9f2b0084&lang=en&src=rss",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/norwegian-property-equity-report.html",
+      "name": "Norwegian Property",
+      "isin": "NO0010317811",
+      "ticker": "NPRO.OL",
+      "message": "Norwegian Property shares had their last listing day on Oslo Børs on 30 August 2021.",
+      "source": "https://www.norwegianproperty.no/en/ir/corporate-governance",
+      "label": "Company listing history"
+    },
+    {
+      "file": "reports/adderacare-equity-report.html",
+      "name": "AdderaCare",
+      "isin": "SE0009160922",
+      "ticker": "ADDERA.ST",
+      "message": "AdderaCare shares had their last trading day on Nasdaq First North on 20 January 2023.",
+      "source": "https://www.nasdaq.com/press-release/delisting-of-adderacare-ab-from-nasdaq-first-north-growth-market-11-23-2023-01-04",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/fuud-equity-report.html",
+      "name": "Fuud",
+      "isin": "SE0015988134",
+      "ticker": "FUUD.ST",
+      "message": "Fuud was declared bankrupt in October 2022, and its shares were delisted from Nasdaq First North on 25 October 2022.",
+      "source": "https://www.nasdaq.com/press-release/delisting-of-fuud-ab-publ-from-nasdaq-first-north-growth-market-523-22-2022-10-25",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/ghp-specialty-care-equity-report.html",
+      "name": "GHP Specialty Care",
+      "isin": "SE0002579912",
+      "ticker": "GHP.ST",
+      "message": "GHP Specialty Care shares had their last trading day on Nasdaq Stockholm on 20 May 2022.",
+      "source": "https://www.nasdaq.com/press-release/delisting-of-ghp-specialty-care-ab-from-nasdaq-stockholm-62-22-2022-05-06",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/hovding-sverige-equity-report.html",
+      "name": "Hövding Sverige",
+      "isin": "SE0007075262",
+      "ticker": "HOVD.ST",
+      "message": "Hövding Sverige shares had their last trading day on Nasdaq First North on 3 June 2022.",
+      "source": "https://www.nasdaq.com/press-release/delisting-of-hovding-sverige-ab-publ-from-nasdaq-first-north-growth-market-251-22",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/inzile-equity-report.html",
+      "name": "Inzile",
+      "isin": "SE0012570208",
+      "ticker": "INZILE.ST",
+      "message": "Inzile was declared bankrupt and its shares were delisted from Nasdaq First North on 7 November 2022.",
+      "source": "https://www.nasdaq.com/press-release/delisting-of-inzile-ab-publ-from-nasdaq-first-north-growth-market-553-22-2022-11-07",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/isr-immune-system-regulation-holding-equity-report.html",
+      "name": "ISR Immune System Regulation Holding",
+      "isin": "SE0008212195",
+      "ticker": "ISR.ST",
+      "message": "ISR Immune System Regulation Holding shares were delisted from Nasdaq First North on 24 May 2023.",
+      "source": "https://www.nasdaq.com/press-release/delisting-of-isr-immune-system-regulation-holding-ab-publ-from-nasdaq-first-north",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/sanistal-equity-report.html",
+      "name": "Sanistål",
+      "isin": "DK0010245661",
+      "ticker": "SANI.CO",
+      "message": "Sanistål shares had their last trading day on Nasdaq Copenhagen on 30 January 2023.",
+      "source": "https://www.nasdaq.com/press-release/sanistal-a-s-removal-from-trading-2023-01-04",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/biofish-holding-as-equity-report.html",
+      "name": "BioFish Holding AS",
+      "isin": "NO0010955198",
+      "ticker": "BFISH.OL",
+      "message": "BioFish Holding shares had their last listing day on Euronext Growth Oslo on 8 August 2025.",
+      "source": "https://live.euronext.com/en/products/equities/company-news/2025-08-08-biofish-holding-removal-trading",
+      "label": "Euronext delisting notice"
+    },
+    {
+      "file": "reports/bredband2-i-skandinavien-equity-report.html",
+      "name": "Bredband2 i Skandinavien",
+      "isin": "SE0000648669",
+      "ticker": "BRE2.ST",
+      "message": "Bredband2 shares had their last trading day on Nasdaq First North on 23 February 2026.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=bd9ec94c9c5c14b19232967d81d4b8895&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/kancera-equity-report.html",
+      "name": "Kancera",
+      "isin": "SE0015658570",
+      "ticker": "KAN.ST",
+      "message": "Kancera changed its name to Novakand Pharma in 2025. Its last day of trading on Nasdaq First North was 13 April 2026.",
+      "source": "https://novakand.com/en/investors/",
+      "label": "Company investor information",
+      "additionalSource": "https://view.news.eu.nasdaq.com/view?id=b01c6a4f19a29dd27574e320265f3cdb8&lang=en",
+      "additionalLabel": "Nasdaq name-change notice"
+    },
+    {
+      "file": "reports/nilfisk-holding-equity-report.html",
+      "name": "Nilfisk Holding",
+      "isin": "DK0060907293",
+      "ticker": "NLFSK.CO",
+      "message": "Nilfisk Holding shares had their last trading day on Nasdaq Copenhagen on 12 May 2026.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b9e596f59e4539c684425b8dc9e6703e7&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/lipigon-pharmaceuticals-equity-report.html",
+      "name": "Lipigon Pharmaceuticals",
+      "isin": "SE0015382072",
+      "ticker": "LPGO.ST",
+      "message": "Lipigon Pharmaceuticals shares had their last trading day on Nasdaq First North on 18 May 2026.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=bef37ca9a3f08efe1e1510daf72efff2d&lang=sv",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/svitzer-group-equity-report.html",
+      "name": "Svitzer Group",
+      "isin": "DK0062616637",
+      "ticker": "SVITZR.CO",
+      "message": "Svitzer Group shares had their last trading day on Nasdaq Copenhagen on 22 May 2025.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b439d49947d3f6598a9a38cb9db5743d3&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/dovre-group-equity-report.html",
+      "name": "Dovre Group",
+      "isin": "FI0009008098",
+      "ticker": "DOV1V.HE",
+      "message": "Dovre Group was declared bankrupt on 2 November 2026. Trading in its shares was suspended on Nasdaq Helsinki on 2 January 2026.",
+      "source": "https://mfn.se/a/dovre-group/dovre-group-oyj-company-announcement.iframe",
+      "label": "Company bankruptcy notice",
+      "additionalSource": "https://view.news.eu.nasdaq.com/view?id=b32771f7a9392db22d6abe6b4aa785c13&lang=en",
+      "additionalLabel": "Nasdaq suspension notice",
+      "financialReview": {
+        "financialYear": 2025,
+        "currency": "EUR",
+        "sourceUrl": "https://attachment.news.eu.nasdaq.com/ac7b7aec49810709219decb845c43a7b1",
+        "revenue": 91.86,
+        "ebit": -66.325,
+        "netEarnings": -53.461,
+        "bookValue": -48.011,
+        "note": "Audited FY2025 consolidated statements in EUR millions, not prepared on a going-concern basis. Owner earnings include discontinued operations. Share price EUR 0.0734 and market capitalisation approximately EUR 7.9m from the annual report.",
+        "sharePrice": 0.0734,
+        "marketCap": 7.9
+      }
+    },
+    {
+      "file": "reports/karolinska-development-equity-report.html",
+      "name": "KDventures",
+      "isin": "SE0002190926",
+      "ticker": "KDV",
+      "message": "KDventures was previously named Karolinska Development. Its B shares trade on Nasdaq Stockholm under the symbol KDV.",
+      "source": "https://www.skatteverket.se/privat/skatter/vardepapper/aktiehistorik/k/karolinskadevelopment.4.70ac421612e2a997f85800044142.html",
+      "label": "Swedish Tax Agency company history",
+      "additionalSource": "https://www.nasdaq.com/european-market-activity/shares/kdv-b?id=TX877732",
+      "additionalLabel": "Nasdaq B-share listing",
+      "financialReview": {
+        "financialYear": 2025,
+        "currency": "SEK",
+        "sourceUrl": "https://storage.mfn.se/97217529-698d-4772-858c-e5331c43fa44/kd-ar-2025-eng.pdf",
+        "revenue": 1.671,
+        "ebit": -194.124,
+        "netEarnings": -193.855,
+        "bookValue": 1044.868,
+        "note": "Audited FY2025 IFRS 10 investment entity statement, SEK millions. Market values unavailable; the source closing share price is rounded to one decimal."
+      }
+    },
+    {
+      "file": "reports/gpx-medical-equity-report.html",
+      "name": "GPX Medical",
+      "isin": "SE0014829255",
+      "ticker": "GPXMED.ST",
+      "message": "GPX Medical changed its name to Neola Medical in 2022. This legacy page previously used an inconsistent company identifier; its financial figures have been removed pending verification.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=bc4593dd3ceed2c5aa6d54bae29b1b210&lang=en",
+      "label": "Nasdaq name-change notice",
+      "additionalSource": "https://neolamedical.com/neola-medical-investors/neola-medical-stock-information/",
+      "additionalLabel": "Neola share information",
+      "successor": "/reports/neola-medical-equity-report.html",
+      "successorLabel": "See the Neola Medical company page"
+    },
+    {
+      "file": "reports/aker-clean-hydrogen-as-equity-report.html",
+      "name": "Aker Clean Hydrogen AS",
+      "isin": "NO0010936081",
+      "ticker": "ACH.OL",
+      "message": "Aker Clean Hydrogen merged into an Aker Horizons subsidiary in June 2022. Its last trading day was 17 June 2022.",
+      "source": "https://news.cision.com/aker-horizons/r/mergers-with-aker-offshore-wind-and-aker-clean-hydrogen-completed---new-share-capital,c3587727",
+      "label": "Company merger notice",
+      "additionalSource": "https://live.euronext.com/en/product/equities/no0010936081-merk",
+      "additionalLabel": "Euronext instrument history"
+    },
+    {
+      "file": "reports/bergs-timber-equity-report.html",
+      "name": "Bergs Timber",
+      "isin": "SE0018012932",
+      "ticker": "0H2W.L",
+      "message": "Bergs Timber shares had their last trading day on Nasdaq Stockholm on 21 December 2023.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b097e1e6b1a3db076724f4462bada402f&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/bioservo-technologies-equity-report.html",
+      "name": "Bioservo Technologies",
+      "isin": "SE0009779085",
+      "ticker": "BIOS.ST",
+      "message": "Bioservo Technologies shares had their last trading day on Nasdaq First North on 11 January 2024.",
+      "source": "https://www.nasdaq.com/press-release/delisting-of-bioservo-technologies-ab-from-nasdaq-first-north-growth-market-693-23",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/brodrene-hartmann-equity-report.html",
+      "name": "Brødrene Hartmann",
+      "isin": "DK0010256197",
+      "ticker": "HART.CO",
+      "message": "Brødrene Hartmann shares had their last trading day on Nasdaq Copenhagen on 20 December 2023.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b8c773e8aa8bf0e69b54b9b4d5f177fe8&lang=da",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/bw-ideol-as-equity-report.html",
+      "name": "BW Ideol AS",
+      "isin": "NO0010947385",
+      "ticker": "BWIDL.OL",
+      "message": "BW Ideol shares had their last trading day on Euronext Growth Oslo on 19 December 2023.",
+      "source": "https://live.euronext.com/en/products/equities/company-news/2023-12-18-bw-ideol-delisting",
+      "label": "Euronext delisting notice"
+    },
+    {
+      "file": "reports/coala-life-group-equity-report.html",
+      "name": "Coala-Life Group",
+      "isin": "SE0017083983",
+      "ticker": "COALA.ST",
+      "message": "Coala-Life Group was declared bankrupt on 22 March 2024. Its shares were delisted from Nasdaq First North on 3 April 2024.",
+      "source": "https://www.nasdaq.com/press-release/delisting-of-coala-life-group-ab-publ-from-nasdaq-first-north-growth-market-2024-04",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/copyright-agent-equity-report.html",
+      "name": "Copyright Agent",
+      "isin": "DK0061552437",
+      "ticker": "COPY.CO",
+      "message": "Copyright Agent shares had their last trading day on Nasdaq First North on 1 March 2023.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b281104519372ab87908e7769449bef81&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/dof-equity-report.html",
+      "name": "DOF",
+      "isin": "NO0010070063",
+      "ticker": "DOF.OL",
+      "message": "DOF ASA was declared bankrupt on 2 February 2023. Former subsidiaries continued under the separately listed DOF Group ASA.",
+      "source": "https://live.euronext.com/sites/default/files/2023-06/DOF%20Group%20ASA%20Prospectus%2012-jun-2023.pdf",
+      "label": "DOF Group prospectus",
+      "additionalSource": "https://www.mfn.se/ob/a/dof/dof-asa-delisting-e3c6cf08",
+      "additionalLabel": "Delisting notice",
+      "successor": "/reports/dof-group-equity-report.html",
+      "successorLabel": "See the separate DOF Group company page"
+    },
+    {
+      "file": "reports/emplicure-equity-report.html",
+      "name": "Emplicure",
+      "isin": "SE0015812391",
+      "ticker": "EMPLI.ST",
+      "message": "Emplicure shares had their last trading day on Nasdaq First North on 27 November 2023.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b6c7c1928920666a1e0d40de9a8bc0f39&lang=en",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/skartanyab-equity-report.html",
+      "name": "NYAB",
+      "ticker": "NYAB",
+      "isin": "SE0022242434",
+      "message": "NYAB was previously named SkartaNYAB. Its listing moved from Finland to Sweden in June 2024, when its shares were converted one for one.",
+      "source": "https://nyabgroup.com/en/newsroom/nyab-has-completed-the-re-domiciliation-and-transfers-listing-to-sweden-2/",
+      "label": "Company listing transfer",
+      "additionalSource": "https://www.nasdaq.com/press-release/skartanyab-plc%3A-change-of-company-name-and-trading-and-issuer-codes-2022-12-13",
+      "additionalLabel": "Nasdaq name change",
+      "financialReview": {
+        "financialYear": 2025,
+        "currency": "EUR",
+        "marketCurrency": "SEK",
+        "sourceUrl": "https://attachment.news.eu.nasdaq.com/a1525632e3e034ecc2325990eb27adb21",
+        "revenue": 546.995,
+        "ebit": 30.645,
+        "netEarnings": 21.316,
+        "bookValue": 209.527,
+        "sharePrice": null,
+        "marketCap": 4292,
+        "notes": "Audited consolidated figures, EUR million (annual report pp. 83–84); market cap SEK 4,292m is issuer-reported for outstanding shares at year-end (p. 77). 5.87 SEK is the yearly volume-weighted average, not the closing share price. Former Finnish shares FI4000153515 converted 1:1 to Swedish shares SE0022242434 in 2024."
+      }
+    },
+    {
+      "file": "reports/formpipe-software-equity-report.html",
+      "name": "Formpipe Software",
+      "ticker": "FPIP.ST",
+      "isin": "SE0001338039",
+      "message": "Formpipe Software changed its name to Lasernet Group in June 2026. Lasernet Group shares had their last trading day on Nasdaq Stockholm on 24 August 2026.",
+      "source": "https://www.lasernetgroup.com/news-blogs/lasernet-group-delists-from-nasdaq-stockholm",
+      "label": "Company delisting announcement",
+      "additionalSource": "https://view.news.eu.nasdaq.com/view?id=bf96afde966fc39c6e9b309a9e7d63c35&lang=en",
+      "additionalLabel": "Nasdaq name change",
+      "financialReview": {
+        "financialYear": 2025,
+        "currency": "SEK",
+        "marketCurrency": "SEK",
+        "sourceUrl": "https://view.news.eu.nasdaq.com/view?id=bc40e90a80d7cee8dcd973a5a9dd47fbd&lang=en",
+        "bookValue": 870.118,
+        "sharePrice": 26.6,
+        "revenue": 242.4,
+        "ebit": -48.668,
+        "netEarnings": 495.069,
+        "marketCap": 1443.2660186,
+        "modelSnapshot": {
+          "bookValue": 486.17,
+          "sharePrice": 22.9,
+          "revenue": 528.945,
+          "ebit": 24.562,
+          "netEarnings": 17.093,
+          "marketCap": 1242.1189
+        },
+        "notes": "Audited FY2025 consolidated annual report, pages 21, 27, 47–49. SEK million: revenue 242.4, EBIT -48.668, owner net earnings 495.069, equity 870.118. The closing share price was SEK 26.60 and there were 54,258,121 shares, producing market cap SEK 1,443.2660186m."
+      }
+    },
+    {
+      "file": "reports/q-free-equity-report.html",
+      "name": "Q-Free",
+      "ticker": "QFR.OL",
+      "isin": "NO0003103103",
+      "message": "Q-Free shares had their last trading day on Oslo Børs on 14 December 2023.",
+      "source": "https://live.euronext.com/en/products/equities/company-news/2023-12-13-q-free-asa-delisting",
+      "label": "Euronext delisting notice"
+    },
+    {
+      "file": "reports/self-storage-group-equity-report.html",
+      "name": "Self Storage Group",
+      "ticker": "SSG.OL",
+      "isin": "NO0010781206",
+      "message": "Self Storage Group shares had their last day of listing on Oslo Børs on 13 December 2023.",
+      "source": "https://www.nasdaq.com/press-release/correction%3A-last-day-of-trading-in-self-storage-group-asa-667-23-2023-12-13",
+      "label": "Nasdaq correction notice"
+    },
+    {
+      "file": "reports/nordic-shipholding-equity-report.html",
+      "name": "Nordic Shipholding",
+      "ticker": "NORDIC.CO",
+      "isin": "DK0060083996",
+      "message": "Nordic Shipholding's final liquidation was approved and its shares were suspended on Nasdaq Copenhagen on 28 December 2023.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b14223cba946eda06d1a890d57ea69014&lang=en",
+      "label": "Nasdaq liquidation notice"
+    },
+    {
+      "file": "reports/gotenehus-group-equity-report.html",
+      "name": "Götenehus Group",
+      "ticker": "GHUS-B.ST",
+      "isin": "SE0001799636",
+      "message": "Götenehus Group B shares had their last trading day on Nasdaq First North on 11 January 2024.",
+      "source": "https://www.nasdaq.com/press-release/delisting-of-gotenehus-group-ab-from-nasdaq-first-north-growth-market-697-23-2023-12",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/froy-equity-report.html",
+      "name": "Frøy",
+      "ticker": "FROY.OL",
+      "isin": "NO0010936792",
+      "message": "Frøy shares had their last trading day on Oslo Børs on 26 September 2023.",
+      "source": "https://mfn.se/ob/a/froy/froy-asa-delisting-dc203de6",
+      "label": "Oslo Børs delisting notice"
+    },
+    {
+      "file": "reports/hemcheck-sweden-equity-report.html",
+      "name": "Hemcheck Sweden",
+      "ticker": "HEMC.ST",
+      "isin": "SE0009320278",
+      "message": "Hemcheck Sweden became Bio Vitos Pharma in 2023. Following a share consolidation and ISIN change in 2024, Bio Vitos Pharma shares had their last trading day on 11 April 2025.",
+      "source": "https://www.nasdaq.com/press-release/change-of-company-name-for-hemcheck-sweden-ab-publ-630-23-2023-12-05",
+      "label": "Nasdaq name change",
+      "additionalSource": "https://view.news.eu.nasdaq.com/view?id=b94eec6a73e6d8d893ab9638c48dd83e2&lang=en",
+      "additionalLabel": "Nasdaq delisting notice",
+      "identityEvidence": "https://www.nasdaq.com/press-release/reverse-split-and-change-isin-bio-vitos-pharma-ab-2024-11-01"
+    },
+    {
+      "file": "reports/idogen-equity-report.html",
+      "name": "Idogen",
+      "ticker": "IDOGEN.ST",
+      "isin": "SE0014428561",
+      "message": "Idogen was declared bankrupt and its shares were delisted from Nasdaq First North on 7 July 2023.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b7761ca271c67890c7bbb4ab33f82562a&lang=en&src=rss",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/learning-2-sleep-l2s-equity-report.html",
+      "name": "Learning 2 Sleep L2S",
+      "ticker": "L2S.ST",
+      "isin": "SE0017083694",
+      "message": "Learning 2 Sleep L2S was declared bankrupt and its shares were delisted from Nasdaq First North on 15 January 2024.",
+      "source": "https://www.nasdaq.com/press-release/delisting-of-learning-2-sleep-l2s-ab-from-nasdaq-first-north-growth-market-20-24-2024",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/lauritz-com-group-equity-report.html",
+      "name": "Lauritz.com Group",
+      "ticker": "LAUR.ST",
+      "isin": "DK0060733368",
+      "message": "Lauritz.com Group entered bankruptcy proceedings on 11 July 2023, and its shares were delisted from Nasdaq First North on 12 July 2023.",
+      "source": "https://www.nasdaq.com/press-release/delisting-of-lauritz.com-group-a-s-from-nasdaq-first-north-growth-market-379-23-2023",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/wilson-equity-report.html",
+      "name": "Wilson",
+      "ticker": "WILS.OL",
+      "isin": "NO0010252356",
+      "message": "Wilson shares had their last trading day on Oslo Børs on 9 May 2023.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b1c735d4d441da46f7bc67e63f75f4b83&lang=en",
+      "label": "Delisting notice",
+      "financialReview": {
+        "financialYear": 2025,
+        "currency": "EUR",
+        "marketCurrency": "NOK",
+        "sourceUrl": "https://st-wilsonas.nf.cdn.netflexapp.com/1778495720/wilson-annual-report-2025-1.pdf",
+        "bookValue": 216.784,
+        "sharePrice": null,
+        "revenue": 375.11,
+        "ebit": 19.567,
+        "netEarnings": 7.888,
+        "marketCap": null,
+        "modelSnapshot": {
+          "bookValue": 218.265,
+          "sharePrice": 64.599998,
+          "revenue": 439.614,
+          "ebit": 108.82,
+          "netEarnings": 83.834,
+          "marketCap": 2823.0199126
+        },
+        "notes": "Wilson ASA audited FY2025 annual report, pp. 77, 80–81 and 112: EUR million freight revenue 375.110, EBIT 19.567, owner net profit 7.888, equity 216.784. The shares stopped trading in May 2023. Same legal entity, organisation number 882757692."
+      }
+    },
+    {
+      "file": "reports/oceanteam-equity-report.html",
+      "name": "Oceanteam",
+      "ticker": "OTS.OL",
+      "isin": "NO0010317316",
+      "message": "Oceanteam merged into Soiltech ASA on 11 September 2024. Oceanteam shares had their last trading day on 10 September 2024.",
+      "source": "https://soiltech.no/merger-completed-and-publication-of-listing-prospectus/",
+      "label": "Completed merger",
+      "additionalSource": "https://soiltech.no/soiltech-and-oceanteam-key-information-regarding-merger-and-listing-on-euronext-expand/",
+      "additionalLabel": "Trading and merger details"
+    },
+    {
+      "file": "reports/valuer-holding-equity-report.html",
+      "name": "Valuer Holding",
+      "ticker": "VALUER.CO",
+      "isin": "DK0061418977",
+      "message": "Valuer Holding shares had their last trading day on Nasdaq First North on 3 August 2023.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b323cb93b16f04fca5ba97b760051de94&lang=en&src=rss",
+      "label": "Nasdaq delisting notice"
+    },
+    {
+      "file": "reports/savosolar-equity-report.html",
+      "name": "Savosolar",
+      "ticker": "SAVOH.HE",
+      "isin": "FI4000425848",
+      "message": "Savosolar became Meriaura Group and later Summa Defence. The share ISIN changed in September 2025 after a share consolidation.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b8a6b42cacdf2c320be0f57d62d6f351c&lang=en&src=listed",
+      "label": "Company transaction",
+      "additionalSource": "https://view.news.eu.nasdaq.com/view?id=b4299e6b2f2d01b0938f77088bf5ad6c1&lang=en&src=rss",
+      "additionalLabel": "Nasdaq ISIN change",
+      "successor": "/reports/summa-defence-equity-report.html",
+      "successorLabel": "See the Summa Defence company page"
+    },
+    {
+      "file": "reports/gc-rieber-shipping-equity-report.html",
+      "name": "GC Rieber Shipping",
+      "ticker": "RISH.OL",
+      "isin": "NO0010262686",
+      "message": "GC Rieber Shipping shares had their last trading day on Oslo Børs on 13 December 2023. The company later changed its name to GC Rieber Shipping Holding AS.",
+      "source": "https://gcrieber-shipping.com/disclosure_archive/gc-rieber-shipping-asa-delisting/",
+      "label": "Delisting notice",
+      "additionalSource": "https://gcrieber-shipping.com/wp-content/uploads/2024/04/GC-RieberShipping2023-Publish2.pdf",
+      "additionalLabel": "Company name change",
+      "financialReview": {
+        "financialYear": 2025,
+        "currency": "NOK",
+        "marketCurrency": "NOK",
+        "sourceUrl": "https://data.brreg.no/regnskapsregisteret/regnskap/aarsregnskap/kopi/987974532/2025",
+        "bookValue": 813.865,
+        "sharePrice": null,
+        "revenue": null,
+        "ebit": -24.37,
+        "netEarnings": -15.496,
+        "marketCap": null,
+        "modelSnapshot": {
+          "bookValue": 1170.962,
+          "sharePrice": 10.2,
+          "revenue": 5.212,
+          "ebit": -19.96,
+          "netEarnings": 243.135,
+          "marketCap": 878.0874
+        },
+        "notes": "GC Rieber Shipping Holding AS, organisation number 987974532, formerly listed GC Rieber Shipping ASA. Audited simplified IFRS consolidated 2025 statements, pp. 17–18 and note 4: NOK million other income 3.366 (not separately reported as revenue), EBIT -24.370, net earnings -15.496, total equity 813.865. Shares were delisted in 2023."
+      }
+    },
+    {
+      "file": "reports/olav-thon-eiendomsselskap-equity-report.html",
+      "name": "Olav Thon Eiendomsselskap",
+      "ticker": "0FHP.L",
+      "isin": "NO0005638858",
+      "message": "Olav Thon Eiendomsselskap shares were delisted from Oslo Børs on 11 February 2026. The company is now named Olav Thon Eiendom AS.",
+      "source": "https://live.euronext.com/en/products/equities/company-news/2026-02-10-olav-thon-eiendomsselskap-asa-delisting",
+      "label": "Euronext delisting notice",
+      "additionalSource": "https://virksomhet.brreg.no/nb/oppslag/enheter/914594685",
+      "additionalLabel": "Company register",
+      "financialReview": {
+        "financialYear": 2025,
+        "currency": "NOK",
+        "marketCurrency": "GBP",
+        "sourceUrl": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/03/25/669306_%C3%85rsrapport%20OTE%202025.pdf",
+        "bookValue": 32851,
+        "sharePrice": null,
+        "revenue": null,
+        "ebit": 3741,
+        "netEarnings": 1881,
+        "marketCap": null,
+        "modelSnapshot": {
+          "bookValue": 31660,
+          "sharePrice": 227,
+          "revenue": 4885,
+          "ebit": 3602,
+          "netEarnings": 2245,
+          "marketCap": 23035.733
+        },
+        "notes": "Audited 2025 consolidated IFRS statements: operating profit NOK 3,741m, owner net earnings NOK 1,881m, parent shareholders equity NOK 32,851m. Income comprises rental income 4,009m, property-related income 1,040m and other operating income 85m; no single comparable revenue total was used. The published Oslo closing price was NOK 335; the page’s old 227 GBP is not a verified London price. Shares delisted from Oslo in February 2026."
+      }
+    },
+    {
+      "file": "reports/adventure-box-technology-equity-report.html",
+      "name": "Adventure Box Technology",
+      "ticker": "ADVBOX.ST",
+      "isin": "SE0012955276",
+      "message": "Adventure Box Technology shares had their last trading day on Nasdaq First North on 5 August 2025. Bankruptcy proceedings were initiated on 30 March 2026.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b41f544215745d1ef0b40af1362325ab9&lang=en",
+      "label": "Nasdaq delisting notice",
+      "additionalSource": "https://tic.io/sv/foretag/adventure-box-technology-ab-publ-2816194",
+      "additionalLabel": "Company register information"
+    },
+    {
+      "file": "reports/aprendere-skolor-equity-report.html",
+      "name": "Aprendere Skolor",
+      "ticker": "APRNDR.ST",
+      "isin": "SE0015960778",
+      "message": "Aprendere Skolor shares had their last trading day on Nasdaq First North on 9 January 2025 after a takeover by Cedergrenska.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b41c0265a443a9514c5160f8fdf4e93e8&lang=en",
+      "label": "Nasdaq delisting notice",
+      "additionalSource": "https://view.news.eu.nasdaq.com/view?id=b9204d52f54af304a3881f6df71c14182&lang=sv&src=micro",
+      "additionalLabel": "Takeover announcement"
+    },
+    {
+      "file": "reports/auriant-mining-equity-report.html",
+      "name": "Auriant Mining",
+      "ticker": "AUR.ST",
+      "isin": "SE0001337213",
+      "message": "Auriant Mining shares had their last trading day on Nasdaq First North on 3 February 2025.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b1de90884d10576ed7b3538e36d24839e&lang=en",
+      "label": "Company delisting announcement"
+    },
+    {
+      "file": "reports/awilco-drilling-equity-report.html",
+      "name": "Awilco Drilling",
+      "ticker": "AWDR.OL",
+      "isin": "NO0012785098",
+      "message": "Awilco Drilling had its last day of listing on Euronext Growth Oslo on 30 May 2025. The company became AR5 PLC and entered voluntary liquidation in June 2025.",
+      "source": "https://live.euronext.com/en/products/equities/company-news/2025-04-29-awilco-drilling-plc-delisting",
+      "label": "Euronext delisting notice",
+      "additionalSource": "https://find-and-update.company-information.service.gov.uk/company/07114196",
+      "additionalLabel": "Company register"
+    },
+    {
+      "file": "reports/bbs-bioactive-bone-substitutes-equity-report.html",
+      "name": "BBS-Bioactive Bone Substitutes",
+      "ticker": "BONEH.HE",
+      "isin": "FI4000260583",
+      "message": "BBS Bioactive Bone Substitutes was declared bankrupt on 17 February 2025. Its shares had their last day of listing on Nasdaq First North Growth Market Finland on 28 February 2025.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b65fbd52e2893c782e102119c2b4dcb19&lang=en&src=rss",
+      "label": "Nasdaq delisting notice",
+      "additionalSource": "https://view.news.eu.nasdaq.com/view?id=b7f486ba3e08f78513c9bd4eaf1dbc27a&lang=en&src=micro",
+      "additionalLabel": "Bankruptcy announcement"
+    },
+    {
+      "file": "reports/carbiotix-equity-report.html",
+      "name": "Carbiotix",
+      "ticker": "CRBX.ST",
+      "isin": "SE0013016128",
+      "message": "Carbiotix changed its share ISIN to SE0022760252 after a share consolidation in 2024. The shares had their last trading day on Spotlight Stock Market on 15 December 2025. The company was declared bankrupt on 4 June 2026.",
+      "source": "https://chapter11.nu/konkurser/carbiotix-ab-publ-skane-lan-2026-23951",
+      "label": "Bankruptcy record",
+      "additionalSource": "https://news.cision.com/se/spotlight-stock-market/r/market-notice-218-25--carbiotix-ab-will-be-delisted-after-close-of-the-market-on-december-15--2025%2Cc4279533",
+      "additionalLabel": "Spotlight delisting notice",
+      "identityEvidence": "https://news.cision.com/se/carbiotix/r/avstamningsdag-for-sammanlaggning-av-aktier-i-carbiotix-ab--publ-%2Cc4035336"
+    },
+    {
+      "file": "reports/chordate-medical-holding-equity-report.html",
+      "name": "Chordate Medical Holding",
+      "ticker": "CMH.ST",
+      "isin": "SE0009495559",
+      "message": "Chordate Medical Holding changed its share ISIN to SE0022726139 after a share consolidation in 2024. Its shares had their last trading day on Nasdaq First North on 4 March 2026 following a decision to liquidate the company.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b829d2093c2410a54731d090538ca5850&lang=en&src=rss",
+      "label": "Nasdaq delisting notice",
+      "additionalSource": "https://view.news.eu.nasdaq.com/view?id=ba04556f63d856b7bb1976e22a41948eb&lang=en",
+      "additionalLabel": "Share consolidation"
+    },
+    {
+      "file": "reports/concentric-equity-report.html",
+      "name": "Concentric",
+      "ticker": "COIC.ST",
+      "isin": "SE0003950864",
+      "message": "Concentric shares had their last trading day on Nasdaq Stockholm on 7 November 2024.",
+      "source": "https://view.news.eu.nasdaq.com/view?id=b29c8d372389776c21556059301cff669&lang=en",
+      "label": "Nasdaq delisting notice"
+    }
+  ]
+}

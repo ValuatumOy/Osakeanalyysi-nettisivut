@@ -1,0 +1,2010 @@
+{
+  "checkedOn": "2026-11-11",
+  "scope": "Unreviewed company overviews showing FY 2024 or earlier after the eighth reviewed refresh batch; exact ticker and page ISIN checked against Wisdom.",
+  "note": "A newer model year is a candidate for filing review, not evidence that its figures are correct. Same or older does not prove no newer filing exists. Identity mismatches and failed lookups require investigation.",
+  "results": [
+    {
+      "file": "abliva-equity-report.html",
+      "ticker": "ABLI.ST",
+      "isin": "SE0002575340",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b7d89c90e2c701ae86282a8d2add501b0&lang=en"
+    },
+    {
+      "file": "adderacare-equity-report.html",
+      "ticker": "ADDERA.ST",
+      "isin": "SE0009160922",
+      "pageYear": 2021,
+      "status": "same_or_older",
+      "modelYear": 2021,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.nasdaq.com/press-release/delisting-of-adderacare-ab-from-nasdaq-first-north-growth-market-11-23-2023-01-04"
+    },
+    {
+      "file": "adevinta-equity-report.html",
+      "ticker": "ADE.OL",
+      "isin": "NO0010844038",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=bc89a2237bc210c022bbf306f779c9f9c&lang=en"
+    },
+    {
+      "file": "adventure-box-technology-equity-report.html",
+      "ticker": "ADVBOX.ST",
+      "isin": "SE0012955276",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "bankrupt",
+      "statusSource": "https://tic.io/sv/foretag/adventure-box-technology-ab-publ-2816194"
+    },
+    {
+      "file": "airthings-equity-report.html",
+      "ticker": "AIRX.OL",
+      "isin": "NO0010895568",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.airthings.com/newsroom/airthings-asa-delisting"
+    },
+    {
+      "file": "akelius-residential-property-equity-report.html",
+      "ticker": "AKEL-D.ST",
+      "isin": "SE0013110186",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "aker-carbon-capture-equity-report.html",
+      "ticker": "ACC.OL",
+      "isin": "NO0010890304",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://live.euronext.com/en/product/equities/NO0010890304-XOSL"
+    },
+    {
+      "file": "aker-clean-hydrogen-as-equity-report.html",
+      "ticker": "ACH.OL",
+      "isin": "NO0010936081",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "merged",
+      "statusSource": "https://news.cision.com/aker-horizons/r/mergers-with-aker-offshore-wind-and-aker-clean-hydrogen-completed---new-share-capital,c3587727"
+    },
+    {
+      "file": "alelion-energy-systems-equity-report.html",
+      "ticker": "ALELIO.ST",
+      "isin": "SE0008348072",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.nasdaq.com/press-release/delisting-of-alelion-energy-systems-ab-from-nasdaq-first-north-growth-market-562-23"
+    },
+    {
+      "file": "alltainer-equity-report.html",
+      "ticker": "ALLT.ST",
+      "isin": "SE0015192828",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://news.cision.com/se/spotlight-stock-market/r/spotlight--alltainer-ab-avnoteras-fran-spotlight-stock-market---alltainer-ab-is-delisted-from-spotli%2Cc4056359"
+    },
+    {
+      "file": "american-shipping-company-equity-report.html",
+      "ticker": "0JE5.L",
+      "isin": "NO0010272065",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "amniotics-equity-report.html",
+      "ticker": "AMNI.ST",
+      "isin": "SE0015961016",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "merged",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b383c3180fd2b64428402da70bf3c50d7&lang=en&src=micro"
+    },
+    {
+      "file": "aprendere-skolor-equity-report.html",
+      "ticker": "APRNDR.ST",
+      "isin": "SE0015960778",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b41c0265a443a9514c5160f8fdf4e93e8&lang=en"
+    },
+    {
+      "file": "aquaporin-equity-report.html",
+      "ticker": "AQP.CO",
+      "isin": "DK0061555109",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=bc3bd03d5c39d2f026655607db730f22b&lang=en"
+    },
+    {
+      "file": "arcus-equity-report.html",
+      "ticker": "ARCUS.OL",
+      "isin": "NO0010776875",
+      "pageYear": 2020,
+      "status": "same_or_older",
+      "modelYear": 2020,
+      "companyStatus": "merged",
+      "statusSource": "https://anora.com/fi/altian-ja-arcuksen-sulautuminen-on-rekisteroity-ja-altian-ja-arcuksen-liiketoimintojen-yhdistaminen-on-saatettu-paatokseen-anora-group-on-muodostettu-010920210830"
+    },
+    {
+      "file": "argeo-as-equity-report.html",
+      "ticker": "ARGEO.OL",
+      "isin": "NO0010946593",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://live.euronext.com/en/products/equities/company-news/2025-08-13-argeo-asa-delisting"
+    },
+    {
+      "file": "arise-equity-report.html",
+      "ticker": "ARISE.ST",
+      "isin": "SE0002095604",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "arribatec-solutions-equity-report.html",
+      "ticker": "ARR.OL",
+      "isin": "NO0013682948",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "asarina-pharma-equity-report.html",
+      "ticker": "ASAP.ST",
+      "isin": "SE0011641794",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://attachment.news.eu.nasdaq.com/aeaf60d63502289525acf5f01966bbfc7"
+    },
+    {
+      "file": "asetek-equity-report.html",
+      "ticker": "ASTK.CO",
+      "isin": "DK0060477263",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "astralis-equity-report.html",
+      "ticker": "ASTRLS.CO",
+      "isin": "DK0061155785",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b2ac8349ade9df7339a13d9b0dda214ec&lang=en"
+    },
+    {
+      "file": "auriant-mining-equity-report.html",
+      "ticker": "AUR.ST",
+      "isin": "SE0001337213",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b1de90884d10576ed7b3538e36d24839e&lang=en"
+    },
+    {
+      "file": "aventura-group-equity-report.html",
+      "ticker": "AVENT-B.ST",
+      "isin": "SE0015961438",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b2fbf9312ac4d3dd2e1464818f2e2de5e&lang=en"
+    },
+    {
+      "file": "awardit-equity-report.html",
+      "ticker": "AWRD.ST",
+      "isin": "SE0010101824",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://news.cision.com/ngm-market-notice/r/25-45-decision-on-delisting-of-awardit-ab--publ--from-nordic-sme%2Cc4149718"
+    },
+    {
+      "file": "awilco-drilling-equity-report.html",
+      "ticker": "AWDR.OL",
+      "isin": "NO0012785098",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "liquidation",
+      "statusSource": "https://live.euronext.com/en/products/equities/company-news/2025-04-29-awilco-drilling-plc-delisting"
+    },
+    {
+      "file": "ayima-group-equity-report.html",
+      "ticker": "AYIMA-B.ST",
+      "isin": "SE0009888506",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=be889d5f894bbe09875957b8a74c58688&lang=en"
+    },
+    {
+      "file": "basware-equity-report.html",
+      "ticker": "BAS1V",
+      "isin": "FI0009008403",
+      "pageYear": 2021,
+      "status": "same_or_older",
+      "modelYear": 2021,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b305a9815f8956bf55a5d1da988942666&lang=en"
+    },
+    {
+      "file": "bbs-bioactive-bone-substitutes-equity-report.html",
+      "ticker": "BONEH.HE",
+      "isin": "FI4000260583",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "bankrupt",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b65fbd52e2893c782e102119c2b4dcb19&lang=en&src=rss"
+    },
+    {
+      "file": "belships-equity-report.html",
+      "ticker": "0DQB.L",
+      "isin": "NO0003094104",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "bergs-timber-equity-report.html",
+      "ticker": "0H2W.L",
+      "isin": "SE0018012932",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b097e1e6b1a3db076724f4462bada402f&lang=en"
+    },
+    {
+      "file": "besqab-equity-report.html",
+      "ticker": "BESQAB.ST",
+      "isin": "SE0005991411",
+      "pageYear": 2023,
+      "status": "identity_mismatch",
+      "modelYear": 2023
+    },
+    {
+      "file": "bilot-equity-report.html",
+      "ticker": "BILOT.HE",
+      "isin": "FI4000414800",
+      "pageYear": 2021,
+      "status": "same_or_older",
+      "modelYear": 2021,
+      "companyStatus": "delisted",
+      "statusSource": "https://attachment.news.eu.nasdaq.com/ab58a2a7243724a4be478f1913991b724"
+    },
+    {
+      "file": "biofish-holding-as-equity-report.html",
+      "ticker": "BFISH.OL",
+      "isin": "NO0010955198",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://live.euronext.com/en/products/equities/company-news/2025-08-08-biofish-holding-removal-trading"
+    },
+    {
+      "file": "bioservo-technologies-equity-report.html",
+      "ticker": "BIOS.ST",
+      "isin": "SE0009779085",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.nasdaq.com/press-release/delisting-of-bioservo-technologies-ab-from-nasdaq-first-north-growth-market-693-23"
+    },
+    {
+      "file": "biotage-equity-report.html",
+      "ticker": "BIOT.ST",
+      "isin": "SE0000454746",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b510dd3e4c62a3267053e8e67b5a4a702&lang=en"
+    },
+    {
+      "file": "black-sea-property-as-equity-report.html",
+      "ticker": "BSP.OL",
+      "isin": "NO0013685750",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "brain-equity-report.html",
+      "ticker": "BRAINP.CO",
+      "isin": "DK0061670205",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023
+    },
+    {
+      "file": "bredband2-i-skandinavien-equity-report.html",
+      "ticker": "BRE2.ST",
+      "isin": "SE0000648669",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=bd9ec94c9c5c14b19232967d81d4b8895&lang=en"
+    },
+    {
+      "file": "bricknode-holding-equity-report.html",
+      "ticker": "BRICK-B.ST",
+      "isin": "SE0016288591",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://mb.cision.com/Main/9697/3806294/2193306.pdf"
+    },
+    {
+      "file": "brighter-equity-report.html",
+      "ticker": "BRIG.ST",
+      "isin": "SE0004019545",
+      "pageYear": 2021,
+      "status": "same_or_older",
+      "modelYear": 2021,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=bcd35710f77e3614beea39bbca4e00b8f&lang=en"
+    },
+    {
+      "file": "brodrene-hartmann-equity-report.html",
+      "ticker": "HART.CO",
+      "isin": "DK0010256197",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b8c773e8aa8bf0e69b54b9b4d5f177fe8&lang=da"
+    },
+    {
+      "file": "bw-ideol-as-equity-report.html",
+      "ticker": "BWIDL.OL",
+      "isin": "NO0010947385",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://live.euronext.com/en/products/equities/company-news/2023-12-18-bw-ideol-delisting"
+    },
+    {
+      "file": "byggfakta-group-nordic-holdco-equity-report.html",
+      "ticker": "BFG.ST",
+      "isin": "SE0016798581",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.nasdaq.com/press-release/delisting-of-byggfakta-group-nordic-holdco-ab-from-nasdaq-stockholm-2024-05-13"
+    },
+    {
+      "file": "byggmastare-anders-j-ahlstrom-holding-equity-report.html",
+      "ticker": "AJA-B.ST",
+      "isin": "SE0006510491",
+      "pageYear": 2024,
+      "status": "identity_mismatch",
+      "modelYear": 2025
+    },
+    {
+      "file": "calliditas-therapeutics-equity-report.html",
+      "ticker": "CALTX.ST",
+      "isin": "SE0010441584",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b16cd812fc24def617cfb5bb47b8aae17&lang=en"
+    },
+    {
+      "file": "carbiotix-equity-report.html",
+      "ticker": "CRBX.ST",
+      "isin": "SE0013016128",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "bankrupt",
+      "statusSource": "https://chapter11.nu/konkurser/carbiotix-ab-publ-skane-lan-2026-23951"
+    },
+    {
+      "file": "cargotec-equity-report.html",
+      "ticker": "CGCBV.HE",
+      "isin": "FI0009013429",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "cary-group-holding-equity-report.html",
+      "ticker": "CARY.ST",
+      "isin": "SE0016609671",
+      "pageYear": 2021,
+      "status": "same_or_older",
+      "modelYear": 2021,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b696674552624e12be393f4d47234e490&lang=en"
+    },
+    {
+      "file": "cavendish-hydrogen-equity-report.html",
+      "ticker": "CAVEN.OL",
+      "isin": "NO0013219535",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "caverion-equity-report.html",
+      "ticker": "CAV1V.HE",
+      "isin": "FI4000062781",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=bd3ed7b04751016f49be53bae7ae3c2b5&lang=en"
+    },
+    {
+      "file": "chordate-medical-holding-equity-report.html",
+      "ticker": "CMH.ST",
+      "isin": "SE0009495559",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "liquidation",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b829d2093c2410a54731d090538ca5850&lang=en&src=rss"
+    },
+    {
+      "file": "chr-hansen-holding-equity-report.html",
+      "ticker": "CHR.CO",
+      "isin": "DK0060227585",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=bdf8270f9f66ea1be87a7bae6414515d7&lang=en"
+    },
+    {
+      "file": "chromogenics-equity-report.html",
+      "ticker": "CHRO.ST",
+      "isin": "SE0020847481",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b3e315ff6f18c09999af3965ddddd70ff&lang=en&src=rss"
+    },
+    {
+      "file": "clean-industry-solutions-holding-europe-equity-report.html",
+      "ticker": "CISH.ST",
+      "isin": "SE0011762517",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=bccae9ed392f2287d6822815f95563680&lang=en"
+    },
+    {
+      "file": "cline-scientific-equity-report.html",
+      "ticker": "CLINE-B.ST",
+      "isin": "SE0006758231",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.nasdaq.com/docs/2025/04/23/European-Surveillance-Annual-Report-2024.pdf"
+    },
+    {
+      "file": "coala-life-group-equity-report.html",
+      "ticker": "COALA.ST",
+      "isin": "SE0017083983",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.nasdaq.com/press-release/delisting-of-coala-life-group-ab-publ-from-nasdaq-first-north-growth-market-2024-04"
+    },
+    {
+      "file": "combigene-equity-report.html",
+      "ticker": "LARK.ST",
+      "isin": "SE0016101935",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "concentric-equity-report.html",
+      "ticker": "COIC.ST",
+      "isin": "SE0003950864",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b29c8d372389776c21556059301cff669&lang=en"
+    },
+    {
+      "file": "concordia-maritime-equity-report.html",
+      "ticker": "CCOR-B.ST",
+      "isin": "SE0000102824",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.nasdaq.com/press-release/delisting-of-concordia-maritime-ab-from-nasdaq-stockholm-11-24-2024-01-24"
+    },
+    {
+      "file": "copperstone-resources-equity-report.html",
+      "ticker": "COPP-B.ST",
+      "isin": "SE0001915190",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022
+    },
+    {
+      "file": "copyright-agent-equity-report.html",
+      "ticker": "COPY.CO",
+      "isin": "DK0061552437",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b281104519372ab87908e7769449bef81&lang=en"
+    },
+    {
+      "file": "cortus-energy-equity-report.html",
+      "ticker": "CE.ST",
+      "isin": "SE0021513108",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b80ca285ef6b0df3f8a51fe4448303c68&lang=en"
+    },
+    {
+      "file": "crayon-group-holding-equity-report.html",
+      "ticker": "CRAYN.OL",
+      "isin": "NO0010808892",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "creaspac-equity-report.html",
+      "ticker": "CPAC-SPAC.ST",
+      "isin": "SE0016075691",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023
+    },
+    {
+      "file": "csam-health-group-as-equity-report.html",
+      "ticker": "OMDA.OL",
+      "isin": "NO0010894512",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022
+    },
+    {
+      "file": "cyber-security-1-equity-report.html",
+      "ticker": "CYB1.ST",
+      "isin": "SE0007604061",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "cyxone-equity-report.html",
+      "ticker": "CYXO.ST",
+      "isin": "SE0007815428",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023
+    },
+    {
+      "file": "dala-energi-equity-report.html",
+      "ticker": "SIVI.ST",
+      "isin": "SE0000201253",
+      "pageYear": 2024,
+      "status": "newer",
+      "modelYear": 2025
+    },
+    {
+      "file": "danish-aerospace-company-equity-report.html",
+      "ticker": "DAC.CO",
+      "isin": "DK0061140407",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "decideact-equity-report.html",
+      "ticker": "ACT.CO",
+      "isin": "DK0061414471",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023
+    },
+    {
+      "file": "diagonal-bio-equity-report.html",
+      "ticker": "DIABIO.ST",
+      "isin": "SE0015961826",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://mb.cision.com/Main/22089/4280552/3838459.pdf"
+    },
+    {
+      "file": "digizuite-equity-report.html",
+      "ticker": "DIGIZ.CO",
+      "isin": "DK0061535937",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://via.ritzau.dk/announcement/7155?lang=en&publisherId=13560358"
+    },
+    {
+      "file": "dignitana-equity-report.html",
+      "ticker": "DIGN.ST",
+      "isin": "SE0002108001",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://mb.cision.com/Main/2116/4161536/3496778.pdf"
+    },
+    {
+      "file": "dof-equity-report.html",
+      "ticker": "DOF.OL",
+      "isin": "NO0010070063",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "bankruptcy",
+      "statusSource": "https://live.euronext.com/sites/default/files/2023-06/DOF%20Group%20ASA%20Prospectus%2012-jun-2023.pdf"
+    },
+    {
+      "file": "dolphin-drilling-as-equity-report.html",
+      "ticker": "DDRIL.OL",
+      "isin": "NO0012595950",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "doro-equity-report.html",
+      "ticker": "DORO.ST",
+      "isin": "SE0000215493",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=bdffc733f102e6db3930b9922ca649824&lang=en&src=micro"
+    },
+    {
+      "file": "dovre-group-equity-report.html",
+      "ticker": "DOV1V.HE",
+      "isin": "FI0009008098",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "bankruptcy",
+      "statusSource": "https://mfn.se/a/dovre-group/dovre-group-oyj-company-announcement.iframe"
+    },
+    {
+      "file": "duearity-equity-report.html",
+      "ticker": "DEAR.ST",
+      "isin": "SE0015949482",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b758a541d85b743297edefa14553cb1a8&lang=en"
+    },
+    {
+      "file": "ecit-as-equity-report.html",
+      "ticker": "ECIT.OL",
+      "isin": "NO0010939804",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://live.euronext.com/en/products/equities/company-news/2024-11-22-ecit-delisting"
+    },
+    {
+      "file": "ecoclime-group-equity-report.html",
+      "ticker": "ECC-B.ST",
+      "isin": "SE0012729937",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "ecoonline-holding-as-equity-report.html",
+      "ticker": "ECO.OL",
+      "isin": "NO0010936891",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.mfn.se/ob/a/ecoonline-holding/ecoonline-holding-as-delisting-5188d3db"
+    },
+    {
+      "file": "edda-wind-equity-report.html",
+      "ticker": "EWIND.OL",
+      "isin": "NO0010998529",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://live.euronext.com/en/products/equities/company-news/2025-08-04-edda-wind-asa-delisting"
+    },
+    {
+      "file": "eevia-health-equity-report.html",
+      "ticker": "EEVIA.ST",
+      "isin": "FI4000496658",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "efecte-oy-equity-report.html",
+      "ticker": "EFECTE.HE",
+      "isin": "FI4000282868",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=bd1394df89794411391a30b44365b861f&lang=fi"
+    },
+    {
+      "file": "ekobot-equity-report.html",
+      "ticker": "EKOBOT.ST",
+      "isin": "SE0015346812",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023
+    },
+    {
+      "file": "ellen-equity-report.html",
+      "ticker": "ELN.ST",
+      "isin": "SE0014730347",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.mfn.se/cis/a/ln-future-invest/beslut-om-avnotering-av-aktierna-i-ln-future-invest-ab-97490a88"
+    },
+    {
+      "file": "elop-as-equity-report.html",
+      "ticker": "ININ.OL",
+      "isin": "NO0010864036",
+      "pageYear": 2021,
+      "status": "same_or_older",
+      "modelYear": 2021
+    },
+    {
+      "file": "elos-medtech-equity-report.html",
+      "ticker": "ELOS-B.ST",
+      "isin": "SE0000120776",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://news.cision.com/elos-medtech-ab/r/elos-medtech-s-application-for-de-listing-has-been-approved,c3880952"
+    },
+    {
+      "file": "emplicure-equity-report.html",
+      "ticker": "EMPLI.ST",
+      "isin": "SE0015812391",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b6c7c1928920666a1e0d40de9a8bc0f39&lang=en"
+    },
+    {
+      "file": "enedo-equity-report.html",
+      "ticker": "ENEDO.HE",
+      "isin": "FI4000415252",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.nasdaq.com/press-release/delisting-from-nasdaq-helsinki%3A-enedo-plc-2023-06-01"
+    },
+    {
+      "file": "epti-equity-report.html",
+      "ticker": "OODA.ST",
+      "isin": "SE0013774668",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022
+    },
+    {
+      "file": "euroafrica-digital-ventures-equity-report.html",
+      "ticker": "EURA.ST",
+      "isin": "SE0015660345",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023
+    },
+    {
+      "file": "everfuel-equity-report.html",
+      "ticker": "EFUEL.OL",
+      "isin": "DK0061414711",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023
+    },
+    {
+      "file": "fantasma-games-equity-report.html",
+      "ticker": "FAGA.ST",
+      "isin": "SE0015557053",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023
+    },
+    {
+      "file": "fifax-equity-report.html",
+      "ticker": "FIFAX.HE",
+      "isin": "FI4000496328",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=bb4963749a37376e4c5b86a900e18f39e&lang=en"
+    },
+    {
+      "file": "fjord1-equity-report.html",
+      "ticker": "FJORD.OL",
+      "isin": "NO0010792625",
+      "pageYear": 2020,
+      "status": "same_or_older",
+      "modelYear": 2020,
+      "companyStatus": "delisted",
+      "statusSource": "https://mfn.se/ob/a/fjord1/fjord1-asa-delisting-25fa0cf7"
+    },
+    {
+      "file": "formpipe-software-equity-report.html",
+      "ticker": "FPIP.ST",
+      "isin": "SE0001338039",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.lasernetgroup.com/news-blogs/lasernet-group-delists-from-nasdaq-stockholm"
+    },
+    {
+      "file": "fortnox-equity-report.html",
+      "ticker": "FNOX.ST",
+      "isin": "SE0017161243",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://storage.mfn.se/19783e3a-5431-48a7-be84-6001fe15db0c/delisting-of-the-shares-in-fortnox-ab-publ-from-nasdaq-stockholm.pdf"
+    },
+    {
+      "file": "froy-equity-report.html",
+      "ticker": "FROY.OL",
+      "isin": "NO0010936792",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://mfn.se/ob/a/froy/froy-asa-delisting-dc203de6"
+    },
+    {
+      "file": "fuud-equity-report.html",
+      "ticker": "FUUD.ST",
+      "isin": "SE0015988134",
+      "pageYear": 2021,
+      "status": "same_or_older",
+      "modelYear": 2021,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.nasdaq.com/press-release/delisting-of-fuud-ab-publ-from-nasdaq-first-north-growth-market-523-22-2022-10-25"
+    },
+    {
+      "file": "gc-rieber-shipping-equity-report.html",
+      "ticker": "RISH.OL",
+      "isin": "NO0010262686",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://gcrieber-shipping.com/disclosure_archive/gc-rieber-shipping-asa-delisting/"
+    },
+    {
+      "file": "ghp-specialty-care-equity-report.html",
+      "ticker": "GHP.ST",
+      "isin": "SE0002579912",
+      "pageYear": 2021,
+      "status": "same_or_older",
+      "modelYear": 2021,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.nasdaq.com/press-release/delisting-of-ghp-specialty-care-ab-from-nasdaq-stockholm-62-22-2022-05-06"
+    },
+    {
+      "file": "gig-software-equity-report.html",
+      "ticker": "GIG-SDB.ST",
+      "isin": "SE0022760229",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "godsinlosen-nordic-equity-report.html",
+      "ticker": "GIAB.ST",
+      "isin": "SE0016101760",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "golden-energy-offshore-services-as-equity-report.html",
+      "ticker": "GEOS.OL",
+      "isin": "NO0013228585",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "gotenehus-group-equity-report.html",
+      "ticker": "GHUS-B.ST",
+      "isin": "SE0001799636",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.nasdaq.com/press-release/delisting-of-gotenehus-group-ab-from-nasdaq-first-north-growth-market-697-23-2023-12"
+    },
+    {
+      "file": "gpx-medical-equity-report.html",
+      "ticker": "GPXMED.ST",
+      "isin": "SE0006965158",
+      "pageYear": 2021,
+      "status": "identity_mismatch",
+      "modelYear": 2021,
+      "verifiedIsin": "SE0014829255",
+      "identitySource": "https://view.news.eu.nasdaq.com/view?id=bc4593dd3ceed2c5aa6d54bae29b1b210&lang=en",
+      "companyStatus": "renamed",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=bc4593dd3ceed2c5aa6d54bae29b1b210&lang=en"
+    },
+    {
+      "file": "gram-car-carriers-equity-report.html",
+      "ticker": "GCC.OL",
+      "isin": "NO0011109563",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://live.euronext.com/en/products/equities/company-news/2024-08-05-gram-car-carriers-asa-delisting"
+    },
+    {
+      "file": "green-hydrogen-systems-equity-report.html",
+      "ticker": "GREENH.CO",
+      "isin": "DK0061540341",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023
+    },
+    {
+      "file": "harmonychain-as-equity-report.html",
+      "ticker": "LOKO.OL",
+      "isin": "NO0010921299",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022
+    },
+    {
+      "file": "heeros-equity-report.html",
+      "ticker": "HEEROS.HE",
+      "isin": "FI4000127527",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b95dcee433a807d17c31e2ae10521c44e&lang=en"
+    },
+    {
+      "file": "hemcheck-sweden-equity-report.html",
+      "ticker": "HEMC.ST",
+      "isin": "SE0009320278",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.nasdaq.com/press-release/change-of-company-name-for-hemcheck-sweden-ab-publ-630-23-2023-12-05"
+    },
+    {
+      "file": "hifab-group-ab-publ-equity-report.html",
+      "ticker": "HIFA-B.ST",
+      "isin": "SE0000483943",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "hovding-sverige-equity-report.html",
+      "ticker": "HOVD.ST",
+      "isin": "SE0007075262",
+      "pageYear": 2021,
+      "status": "same_or_older",
+      "modelYear": 2021,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.nasdaq.com/press-release/delisting-of-hovding-sverige-ab-publ-from-nasdaq-first-north-growth-market-251-22"
+    },
+    {
+      "file": "hoylu-equity-report.html",
+      "ticker": "HOYLU.ST",
+      "isin": "SE0020677854",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.nasdaq.com/press-release/delisting-hoylu-ab-nasdaq-first-north-growth-market-2024-07-18"
+    },
+    {
+      "file": "hydract-equity-report.html",
+      "ticker": "HYDRCT.CO",
+      "isin": "DK0061531944",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023
+    },
+    {
+      "file": "hypefactors-equity-report.html",
+      "ticker": "HYPE.CO",
+      "isin": "DK0060989911",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023
+    },
+    {
+      "file": "iar-systems-group-equity-report.html",
+      "ticker": "IAR-B.ST",
+      "isin": "SE0005851706",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b195650fb180b9fd10d3a6b05570b9625&lang=en&src=rss"
+    },
+    {
+      "file": "ice-fish-farm-as-equity-report.html",
+      "ticker": "KLDVK.OL",
+      "isin": "NO0010884794",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "idex-biometrics-equity-report.html",
+      "ticker": "IDEX.OL",
+      "isin": "NO0013536078",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "idogen-equity-report.html",
+      "ticker": "IDOGEN.ST",
+      "isin": "SE0014428561",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b7761ca271c67890c7bbb4ab33f82562a&lang=en&src=rss"
+    },
+    {
+      "file": "innofactor-equity-report.html",
+      "ticker": "IFA1V",
+      "isin": "FI0009007637",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b842d418c4dfa142e62e5669d5f56c22c&lang=fi"
+    },
+    {
+      "file": "intellego-technologies-equity-report.html",
+      "ticker": "INT.ST",
+      "isin": "SE0016075063",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "intermail-equity-report.html",
+      "ticker": "IMAIL.CO",
+      "isin": "DK0010212224",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023
+    },
+    {
+      "file": "interoil-exploration-and-production-equity-report.html",
+      "ticker": "IOX.OL",
+      "isin": "NO0013119255",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "inzile-equity-report.html",
+      "ticker": "INZILE.ST",
+      "isin": "SE0012570208",
+      "pageYear": 2021,
+      "status": "same_or_older",
+      "modelYear": 2021,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.nasdaq.com/press-release/delisting-of-inzile-ab-publ-from-nasdaq-first-north-growth-market-553-22-2022-11-07"
+    },
+    {
+      "file": "isr-immune-system-regulation-holding-equity-report.html",
+      "ticker": "ISR.ST",
+      "isin": "SE0008212195",
+      "pageYear": 2021,
+      "status": "same_or_older",
+      "modelYear": 2021,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.nasdaq.com/press-release/delisting-of-isr-immune-system-regulation-holding-ab-publ-from-nasdaq-first-north"
+    },
+    {
+      "file": "jetpak-top-holding-equity-report.html",
+      "ticker": "JETPAK.ST",
+      "isin": "SE0012012508",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023
+    },
+    {
+      "file": "kahoot-equity-report.html",
+      "ticker": "KAHOT.OL",
+      "isin": "NO0010823131",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://live.euronext.com/en/products/equities/company-news/2024-01-19-kahoot-delisting"
+    },
+    {
+      "file": "kancera-equity-report.html",
+      "ticker": "KAN.ST",
+      "isin": "SE0015658570",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://novakand.com/en/investors/"
+    },
+    {
+      "file": "karolinska-development-equity-report.html",
+      "ticker": "KDEV.ST",
+      "isin": "SE0002190926",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "renamed",
+      "statusSource": "https://www.skatteverket.se/privat/skatter/vardepapper/aktiehistorik/k/karolinskadevelopment.4.70ac421612e2a997f85800044142.html",
+      "verifiedTicker": "KDV"
+    },
+    {
+      "file": "kiliaro-equity-report.html",
+      "ticker": "KILI.ST",
+      "isin": "SE0016275333",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://news.cision.com/ngm-market-notice/r/26-67-decision-on-delisting-of-pixfam-ab-from-ngm-growth-market,c4391300"
+    },
+    {
+      "file": "kindred-group-equity-report.html",
+      "ticker": "KIND-SDB.ST",
+      "isin": "SE0007871645",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.kindredgroup.com/contentassets/1169f35a3cd64ee5a86c752987ecc31c/delisting-of-kindred-group-plc.pdf"
+    },
+    {
+      "file": "kmc-properties-equity-report.html",
+      "ticker": "KMCP.OL",
+      "isin": "NO0013637181",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "kollect-on-demand-holding-equity-report.html",
+      "ticker": "KOLL.ST",
+      "isin": "SE0013512019",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "kopy-goldfields-equity-report.html",
+      "ticker": "KOPY.ST",
+      "isin": "SE0002245548",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023
+    },
+    {
+      "file": "kyoto-group-as-equity-report.html",
+      "ticker": "KYOTO.OL",
+      "isin": "NO0010936750",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://live.euronext.com/en/products/equities/company-news/2024-08-01-kyoto-group-delisting"
+    },
+    {
+      "file": "lassila-and-tikanoja-equity-report.html",
+      "ticker": "LUOTEA.HE",
+      "isin": "FI0009010854",
+      "pageYear": 2024,
+      "status": "identity_mismatch",
+      "modelYear": 2024,
+      "companyStatus": "demerged",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=bd503be61887e800fd581f3820f9a869e&lang=en&src=listed"
+    },
+    {
+      "file": "lauritz-com-group-equity-report.html",
+      "ticker": "LAUR.ST",
+      "isin": "DK0060733368",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.nasdaq.com/press-release/delisting-of-lauritz.com-group-a-s-from-nasdaq-first-north-growth-market-379-23-2023"
+    },
+    {
+      "file": "learning-2-sleep-l2s-equity-report.html",
+      "ticker": "L2S.ST",
+      "isin": "SE0017083694",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.nasdaq.com/press-release/delisting-of-learning-2-sleep-l2s-ab-from-nasdaq-first-north-growth-market-20-24-2024"
+    },
+    {
+      "file": "led-ibond-international-equity-report.html",
+      "ticker": "LEDIBOND.CO",
+      "isin": "DK0061274529",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "lehto-equity-report.html",
+      "ticker": "LEHTO.HE",
+      "isin": "FI4000081138",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "leovegas-equity-report.html",
+      "ticker": "LEO.ST",
+      "isin": "SE0008091904",
+      "pageYear": 2021,
+      "status": "same_or_older",
+      "modelYear": 2021,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b430ec1285ee98e3b0836bed3f5448084&lang=en"
+    },
+    {
+      "file": "lidds-equity-report.html",
+      "ticker": "LIDDS.ST",
+      "isin": "SE0001958612",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "lifa-air-equity-report.html",
+      "ticker": "PALLAS.HE",
+      "isin": "FI4000518386",
+      "pageYear": 2022,
+      "status": "identity_mismatch",
+      "modelYear": 2022
+    },
+    {
+      "file": "link-prop-investment-equity-report.html",
+      "ticker": "LINKAB.ST",
+      "isin": "SE0006993804",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "linkfire-equity-report.html",
+      "ticker": "LINKFI.ST",
+      "isin": "DK0061550811",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b7a91e6a251922e2a146631b84d9be8ca&lang=en"
+    },
+    {
+      "file": "lipidor-equity-report.html",
+      "ticker": "LIPI.ST",
+      "isin": "SE0012558617",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "lipigon-pharmaceuticals-equity-report.html",
+      "ticker": "LPGO.ST",
+      "isin": "SE0015382072",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=bef37ca9a3f08efe1e1510daf72efff2d&lang=sv"
+    },
+    {
+      "file": "lipum-equity-report.html",
+      "ticker": "LIPUM.ST",
+      "isin": "SE0015660899",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "loudspring-equity-report.html",
+      "ticker": "EAGLE.HE",
+      "isin": "FI4000092523",
+      "pageYear": 2021,
+      "status": "same_or_older",
+      "modelYear": 2021
+    },
+    {
+      "file": "mackmyra-svensk-whisky-equity-report.html",
+      "ticker": "MACK-B.ST",
+      "isin": "SE0000731747",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b78e1e5dac63156f4abe0ccc276dcad59&lang=en"
+    },
+    {
+      "file": "magseis-fairfield-equity-report.html",
+      "ticker": "0QWE.L",
+      "isin": "NO0010663669",
+      "pageYear": 2021,
+      "status": "same_or_older",
+      "modelYear": 2021,
+      "companyStatus": "delisted",
+      "statusSource": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2024/04/12/615675_2023%20TGS%20Annual%20Report.pdf"
+    },
+    {
+      "file": "mapspeople-equity-report.html",
+      "ticker": "MAPS.CO",
+      "isin": "DK0061549052",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "medhelp-care-aktiebolag-equity-report.html",
+      "ticker": "MEDHLP.ST",
+      "isin": "SE0016799001",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "mercell-holding-equity-report.html",
+      "ticker": "MRCEL.OL",
+      "isin": "NO0010307143",
+      "pageYear": 2021,
+      "status": "same_or_older",
+      "modelYear": 2021,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-mercell-holding-asa?hs_amp=true"
+    },
+    {
+      "file": "mestro-equity-report.html",
+      "ticker": "MESTRO.ST",
+      "isin": "SE0017071020",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023
+    },
+    {
+      "file": "mintra-holding-as-equity-report.html",
+      "ticker": "MNTR.OL",
+      "isin": "NO0010895022",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://live.euronext.com/en/products/equities/company-news/2024-01-31-mintra-holding-delisting"
+    },
+    {
+      "file": "next-biometrics-group-equity-report.html",
+      "ticker": "NEXT.OL",
+      "isin": "NO0010629108",
+      "pageYear": 2024,
+      "status": "identity_mismatch",
+      "modelYear": 2024
+    },
+    {
+      "file": "next-games-equity-report.html",
+      "ticker": "NXTGMS",
+      "isin": "FI4000233267",
+      "pageYear": 2021,
+      "status": "same_or_older",
+      "modelYear": 2021,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.nasdaq.com/press-release/delisting-from-nasdaq-first-north-growth-market%3A-next-games-corporation-2022-08-22"
+    },
+    {
+      "file": "nilfisk-holding-equity-report.html",
+      "ticker": "NLFSK.CO",
+      "isin": "DK0060907293",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b9e596f59e4539c684425b8dc9e6703e7&lang=en"
+    },
+    {
+      "file": "nixu-equity-report.html",
+      "ticker": "NIXU",
+      "isin": "FI0009008387",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://news.cision.com/nixu-oyj/r/arbitral-tribunal-has-confirmed-dnv-s-redemption-right-over-the-minority-shares-in-nixu--dnv-has-gai%2Cc3886917"
+    },
+    {
+      "file": "norcod-as-equity-report.html",
+      "ticker": "NCOD.OL",
+      "isin": "NO0010892912",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "nordic-shipholding-equity-report.html",
+      "ticker": "NORDIC.CO",
+      "isin": "DK0060083996",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "liquidated",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b14223cba946eda06d1a890d57ea69014&lang=en"
+    },
+    {
+      "file": "nortel-as-equity-report.html",
+      "ticker": "NTEL.OL",
+      "isin": "NO0010900087",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://live.euronext.com/en/products/equities/company-news/2023-09-25-nortel-delisting"
+    },
+    {
+      "file": "norway-royal-salmon-as-equity-report.html",
+      "ticker": "NRS.OL",
+      "isin": "NO0010331838",
+      "pageYear": 2021,
+      "status": "same_or_older",
+      "modelYear": 2021,
+      "companyStatus": "delisted",
+      "statusSource": "https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2023/04/28/588927_SalMar%20Annual%20Report%202022.pdf"
+    },
+    {
+      "file": "norwegian-property-equity-report.html",
+      "ticker": "NPRO.OL",
+      "isin": "NO0010317811",
+      "pageYear": 2020,
+      "status": "same_or_older",
+      "modelYear": 2020,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.norwegianproperty.no/en/ir/corporate-governance"
+    },
+    {
+      "file": "novozymes-equity-report.html",
+      "ticker": "NZYM-B.CO",
+      "isin": "DK0060336014",
+      "pageYear": 2024,
+      "status": "newer",
+      "modelYear": 2025
+    },
+    {
+      "file": "ntr-holding-equity-report.html",
+      "ticker": "NTR-B.CO",
+      "isin": "DK0010027671",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=bd637ff112e505766b26c47bf9f2b0084&lang=en&src=rss"
+    },
+    {
+      "file": "nts-equity-report.html",
+      "ticker": "NTS.OL",
+      "isin": "NO0004895103",
+      "pageYear": 2021,
+      "status": "same_or_older",
+      "modelYear": 2021,
+      "companyStatus": "merged",
+      "statusSource": "https://www.salmar.no/en/news/salmar-completion-of-intra-group-merger-and-mandatory-notification-of-trade/"
+    },
+    {
+      "file": "ocean-yield-equity-report.html",
+      "ticker": "OCY.OL",
+      "isin": "NO0010657448",
+      "pageYear": 2020,
+      "status": "same_or_older",
+      "modelYear": 2020,
+      "companyStatus": "delisted",
+      "statusSource": "https://live.euronext.com/en/product/equities/NO0010657448-XOSL"
+    },
+    {
+      "file": "oceanteam-equity-report.html",
+      "ticker": "OTS.OL",
+      "isin": "NO0010317316",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "merged",
+      "statusSource": "https://soiltech.no/merger-completed-and-publication-of-listing-prospectus/"
+    },
+    {
+      "file": "odico-equity-report.html",
+      "ticker": "ODICO.CO",
+      "isin": "DK0061031036",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b33a5431d67df7118dcb726f5d7c85bcd&lang=da"
+    },
+    {
+      "file": "olav-thon-eiendomsselskap-equity-report.html",
+      "ticker": "0FHP.L",
+      "isin": "NO0005638858",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://live.euronext.com/en/products/equities/company-news/2026-02-10-olav-thon-eiendomsselskap-asa-delisting"
+    },
+    {
+      "file": "orderyoyo-equity-report.html",
+      "ticker": "YOYO.CO",
+      "isin": "DK0061553831",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "ossur-hf-equity-report.html",
+      "ticker": "OSSR.CO",
+      "isin": "IS0000000040",
+      "pageYear": 2023,
+      "status": "lookup_failed",
+      "reason": "No exact Wisdom company match found for ticker OSSR.CO"
+    },
+    {
+      "file": "pci-biotech-holding-equity-report.html",
+      "ticker": "0JGL.L",
+      "isin": "NO0010405640",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "penneo-equity-report.html",
+      "ticker": "PENNEO.CO",
+      "isin": "DK0061283009",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023
+    },
+    {
+      "file": "pgs-equity-report.html",
+      "ticker": "PGS.OL",
+      "isin": "NO0010199151",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "merged",
+      "statusSource": "https://www.tgs.com/press-releases/tgs-and-pgs-merger-completed"
+    },
+    {
+      "file": "piippo-equity-report.html",
+      "ticker": "PIIPPO.HE",
+      "isin": "FI4000123070",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://piippo.info/"
+    },
+    {
+      "file": "play-magnus-as-equity-report.html",
+      "ticker": "PMG.OL",
+      "isin": "NO0010890726",
+      "pageYear": 2021,
+      "status": "same_or_older",
+      "modelYear": 2021,
+      "companyStatus": "delisted",
+      "statusSource": "https://mfn.se/ob/a/play-magnus/play-magnus-as-delisting-14a4e7ac"
+    },
+    {
+      "file": "purmo-group-equity-report.html",
+      "ticker": "PURMO.HE",
+      "isin": "FI4000507488",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.purmogroup.com/news/purmo-group-delists-from-nasdaq-helsinki/"
+    },
+    {
+      "file": "q-free-equity-report.html",
+      "ticker": "QFR.OL",
+      "isin": "NO0003103103",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://live.euronext.com/en/products/equities/company-news/2023-12-13-q-free-asa-delisting"
+    },
+    {
+      "file": "quantafuel-equity-report.html",
+      "ticker": "QFUEL.OL",
+      "isin": "NO0010785967",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://live.euronext.com/en/products/equities/company-news/2024-02-05-quantafuel-delisting"
+    },
+    {
+      "file": "questback-group-as-equity-report.html",
+      "ticker": "QUEST.OL",
+      "isin": "NO0011019119",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://live.euronext.com/en/products/equities/company-news/2023-12-21-questback-group-delisting"
+    },
+    {
+      "file": "rana-gruber-equity-report.html",
+      "ticker": "RANA.OL",
+      "isin": "NO0010907389",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://live.euronext.com/en/products/equities/company-news/2026-04-22-rana-gruber-asa-delisting"
+    },
+    {
+      "file": "relesys-equity-report.html",
+      "ticker": "RELE.CO",
+      "isin": "DK0061680436",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=bd759708394277bff8e4db17a3a438b34&lang=en"
+    },
+    {
+      "file": "risma-systems-equity-report.html",
+      "ticker": "RISMA.CO",
+      "isin": "DK0061534377",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "rovio-entertainment-equity-report.html",
+      "ticker": "ROVIO.HE",
+      "isin": "FI4000266804",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b904f5e8b8c3ec587b8e19ae6944f5abd&lang=en"
+    },
+    {
+      "file": "saga-pure-equity-report.html",
+      "ticker": "SAGA.OL",
+      "isin": "NO0010572589",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "samesystem-equity-report.html",
+      "ticker": "SAME.CO",
+      "isin": "DK0061551033",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=bb1d54d045a53dd004312ae52b70f8b38&lang=en"
+    },
+    {
+      "file": "sanistal-equity-report.html",
+      "ticker": "SANI.CO",
+      "isin": "DK0010245661",
+      "pageYear": 2021,
+      "status": "same_or_older",
+      "modelYear": 2021,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.nasdaq.com/press-release/sanistal-a-s-removal-from-trading-2023-01-04"
+    },
+    {
+      "file": "savosolar-equity-report.html",
+      "ticker": "SAVOH.HE",
+      "isin": "FI4000425848",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "renamed",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b8a6b42cacdf2c320be0f57d62d6f351c&lang=en&src=listed"
+    },
+    {
+      "file": "scandinavian-brake-systems-equity-report.html",
+      "ticker": "SBS.CO",
+      "isin": "DK0060042612",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b659e07807705d9df56075be25d6a546e&lang=en"
+    },
+    {
+      "file": "scandion-oncology-equity-report.html",
+      "ticker": "SCOL.ST",
+      "isin": "DK0061031895",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "scape-technologies-equity-report.html",
+      "ticker": "SCAPE.CO",
+      "isin": "DK0061114246",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b72a9e4b16f81ce25eb12d55228ebe807&lang=en"
+    },
+    {
+      "file": "self-storage-group-equity-report.html",
+      "ticker": "SSG.OL",
+      "isin": "NO0010781206",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.nasdaq.com/press-release/correction%3A-last-day-of-trading-in-self-storage-group-asa-667-23-2023-12-13"
+    },
+    {
+      "file": "seluxit-equity-report.html",
+      "ticker": "SLXIT.CO",
+      "isin": "DK0061076130",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b408b55c35bbba61aeb8fe353b924ca7d&lang=en"
+    },
+    {
+      "file": "shape-robotics-equity-report.html",
+      "ticker": "SHAPE.CO",
+      "isin": "DK0061273125",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "simcorp-equity-report.html",
+      "ticker": "SIM.CO",
+      "isin": "DK0060495240",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.simcorp.com/about-us/news/2023/nasdaq-as-accepts-delisting-of-simcorp-as-shares"
+    },
+    {
+      "file": "skartanyab-equity-report.html",
+      "ticker": "SKARTA.HE",
+      "isin": "FI4000153515",
+      "pageYear": 2021,
+      "status": "same_or_older",
+      "modelYear": 2021,
+      "companyStatus": "listing_transferred",
+      "statusSource": "https://nyabgroup.com/en/newsroom/nyab-has-completed-the-re-domiciliation-and-transfers-listing-to-sweden-2/",
+      "verifiedTicker": "NYAB",
+      "verifiedIsin": "SE0022242434"
+    },
+    {
+      "file": "smartcraft-equity-report.html",
+      "ticker": "SMCRT.OL",
+      "isin": "NO0011008971",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "standard-supply-as-equity-report.html",
+      "ticker": "STSU.OL",
+      "isin": "NO0012547308",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "svitzer-group-equity-report.html",
+      "ticker": "SVITZR.CO",
+      "isin": "DK0062616637",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b439d49947d3f6598a9a38cb9db5743d3&lang=en"
+    },
+    {
+      "file": "teco-2030-equity-report.html",
+      "ticker": "TECO.OL",
+      "isin": "NO0010887516",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://live.euronext.com/en/products/equities/company-news/2025-01-16-teco-2030-asa-delisting"
+    },
+    {
+      "file": "the-drilling-company-of-1972-equity-report.html",
+      "ticker": "DRLCO.CO",
+      "isin": "DK0061135753",
+      "pageYear": 2021,
+      "status": "same_or_older",
+      "modelYear": 2021,
+      "companyStatus": "delisted",
+      "statusSource": "https://www.nasdaq.com/press-release/the-drilling-company-of-1972-a-s-removal-from-trading-and-official-listing-2022-10-03"
+    },
+    {
+      "file": "tikkurila-equity-report.html",
+      "ticker": "0MFI.L",
+      "isin": "FI4000008719",
+      "pageYear": 2020,
+      "status": "same_or_older",
+      "modelYear": 2020,
+      "companyStatus": "delisted",
+      "statusSource": "https://news.cision.com/ppg/r/ppg-finland-oy-has-gained-title-to-the-minority-shares-in-tikkurila-oyj-and-the-shares-of-tikkurila-%2Cc3442393"
+    },
+    {
+      "file": "ultimovacs-equity-report.html",
+      "ticker": "ULTI.OL",
+      "isin": "NO0010851603",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "uponor-equity-report.html",
+      "ticker": "UPONOR.HE",
+      "isin": "FI0009002158",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023,
+      "companyStatus": "delisted",
+      "statusSource": "https://prod.uponor.com/en-en/ir-news/2024/gf-has-gained-title-to-the-minority-shares-in-uponor-and-the-uponor-shares-will-be-delisted-from-nasdaq-helsinki"
+    },
+    {
+      "file": "valuer-holding-equity-report.html",
+      "ticker": "VALUER.CO",
+      "isin": "DK0061418977",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b323cb93b16f04fca5ba97b760051de94&lang=en&src=rss"
+    },
+    {
+      "file": "volue-equity-report.html",
+      "ticker": "VOLUE.OL",
+      "isin": "NO0010894603",
+      "pageYear": 2023,
+      "status": "same_or_older",
+      "modelYear": 2023
+    },
+    {
+      "file": "western-bulk-chartering-as-equity-report.html",
+      "ticker": "WEST.OL",
+      "isin": "NO0010768096",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "wilson-equity-report.html",
+      "ticker": "WILS.OL",
+      "isin": "NO0010252356",
+      "pageYear": 2022,
+      "status": "same_or_older",
+      "modelYear": 2022,
+      "companyStatus": "delisted",
+      "statusSource": "https://view.news.eu.nasdaq.com/view?id=b1c735d4d441da46f7bc67e63f75f4b83&lang=en"
+    },
+    {
+      "file": "withsecure-equity-report.html",
+      "ticker": "WITH.HE",
+      "isin": "FI4000519228",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024
+    },
+    {
+      "file": "xxl-equity-report.html",
+      "ticker": "XXL.OL",
+      "isin": "NO0010716863",
+      "pageYear": 2024,
+      "status": "same_or_older",
+      "modelYear": 2024,
+      "companyStatus": "delisted",
+      "statusSource": "https://live.euronext.com/en/products/equities/company-news/2025-07-18-xxl-asa-delisting"
+    }
+  ]
+}

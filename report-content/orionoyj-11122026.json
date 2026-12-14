@@ -1,0 +1,763 @@
+{
+  "id": "orionoyj-11122026",
+  "slug": "orion-equity-report",
+  "reportKind": "market-first",
+  "companyName": "Orion Oyj",
+  "ticker": "ORNBV.HE",
+  "exchange": "NASDAQ Helsinki",
+  "country": "Finland",
+  "sector": "Drug Manufacturers general",
+  "currency": "EUR",
+  "reportDate": "2026-12-11",
+  "profile": "Makes prescription medicines, generic drugs, non-prescription health products and medicines for pets and farm animals. It also produces pharmaceutical ingredients for other drug companies, sells through wholesalers, pharmacies, hospitals and vets, and develops some medicines with partners.",
+  "headline": {
+    "currentPrice": "104 EUR",
+    "marketCap": "EUR 14.6bn",
+    "enterpriseValue": "EUR 14.5bn"
+  },
+  "otherClaims": {
+    "label": "Cash, less debt and other claims",
+    "value": "+0.50 EUR per share"
+  },
+  "consensusTarget": {
+    "value": "92 EUR",
+    "analysts": "6",
+    "range": "78-115 EUR",
+    "source": "StockAnalysis, reporting S&P Global analyst consensus"
+  },
+  "multiples": [
+    {
+      "label": "EV/EBIT 2026",
+      "value": "19x"
+    },
+    {
+      "label": "EV/EBIT 2028",
+      "value": "14x"
+    },
+    {
+      "label": "P/E 2026",
+      "value": "24x"
+    }
+  ],
+  "priceStats": {
+    "week52High": "108 EUR",
+    "week52Low": "59 EUR",
+    "oneYearChange": "+70%",
+    "threeYearChange": "+178%"
+  },
+  "summary": [
+    "Orion Oyj (ORNBV.HE, NASDAQ Helsinki) makes prescription medicines, generics, consumer health products, animal medicines and pharmaceutical ingredients, with Nubeqa royalties central to recent growth. The share price was 104 EUR on 11 December 2026, giving a market capitalisation of EUR 14.6bn and enterprise value of EUR 14.5bn. In this Valuatum market report dated 11 December 2026, analysts forecast 2028 net sales of EUR 2.7bn and operating profit of EUR 1.1bn. The current enterprise value corresponds to 19x 2026 forecast operating profit and 14x 2028 forecast operating profit, while 2026 P/E is 24x.",
+    "The 104 EUR share price is split chiefly between Innovative Medicines at 46 EUR per share, Generics and Consumer Health at 37 EUR, Branded Medicines at 15 EUR and Animal Health at 5 EUR, with cash less debt and other claims adding 0.50 EUR. Those parts imply 13.5x 2028 operating profit for Innovative Medicines, 16.1x for Generics and Consumer Health, 11.7x for Branded Medicines and 9.4x for Animal Health. The four operating businesses together represent 103.6 EUR per share and approximately 13.5x 2028 operating profit.",
+    "The combined price multiple is below listed peers at about 15x 2028 operating profit, but the reasons differ by business. Innovative Medicines depends heavily on Nubeqa, Generics and Consumer Health recorded a 1.0% sales decline in January–September 2026, and Branded Medicines depends on Easyhaler growth supporting a 40% forecast margin. Animal Health trades near peers despite a forecast 39% margin. Watch Nubeqa royalties, 2027 generics sales, Easyhaler capacity and wider animal-health distribution."
+  ],
+  "thesis": [
+    {
+      "num": "01",
+      "title": "What you pay for",
+      "metric": "103.6 EUR",
+      "text": "Almost all of the 104 EUR share price pays for four medicine businesses: 46 EUR for Innovative Medicines, 37 EUR for Generics and Consumer Health, 15 EUR for Branded Medicines and 5 EUR for Animal Health. Cash less debt and other claims adds 0.50 EUR per share."
+    },
+    {
+      "num": "02",
+      "title": "Why below peers",
+      "metric": "13.5x",
+      "text": "The four businesses together cost about 13.5x 2028 operating profit, against listed peers at about 15x. Innovative Medicines relies on Nubeqa royalties, Generics sales fell 1.0% in January–September 2026, and Branded Medicines must support a 40% forecast margin."
+    },
+    {
+      "num": "03",
+      "title": "What to watch",
+      "metric": "€1bn",
+      "text": "Nubeqa annual sales exceeding EUR 1bn by the end of the decade would validate the largest pool. Easyhaler capacity must support sales approaching EUR 465m in 2028, Generics sales must recover from EUR 398.7m in January–September 2026, and wider distribution could lift Animal Health toward EUR 208m."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Innovative Medicines",
+      "share": "46 EUR per share",
+      "economics": "13.5x 2028 operating profit · EUR 475m operating profit · industry median 14.2x",
+      "text": "Innovative Medicines sells prescription medicines to wholesalers and healthcare providers, but its economics are dominated by Nubeqa. Bayer holds the global commercial rights; Orion manufactures tablets, bears manufacturing costs, co-promotes the medicine in Europe and receives royalties averaging around 25%. Nubeqa generated EUR 432.5m of royalties and EUR 177.3m of tablet sales in 2025, while January–September 2026 division revenue was EUR 675.6m, including EUR 661.7m from Nubeqa. The split assigns EUR 475m of 2028 operating profit on EUR 1.2bn of sales and a 40% margin, with 46 EUR per share paid at 13.5x. That is slightly below the industry median of 14.2x, reflecting visible growth but narrow dependence on one medicine. A flattening royalty stream or Bayer pricing and volume pressure would weaken the profit base."
+    },
+    {
+      "name": "Generics and Consumer Health",
+      "share": "37 EUR per share",
+      "economics": "16.1x 2028 operating profit · EUR 323m operating profit · peers median 18.3x",
+      "text": "Generics and Consumer Health sells generic prescription medicines and non-prescription health products through pharmacies, wholesalers and direct consumer channels. Its 2025 external sales were EUR 552.8m, comprising EUR 420.0m of generic prescription drugs and EUR 132.8m of consumer health products. The split assigns EUR 817m of 2028 sales and EUR 323m of operating profit, a 40% margin, and reads 37 EUR per share at 16.1x. The multiple is below the peer median of 18.3x, although the peer range from 10.7x to 122.6x is distorted by Viatris's small profit base. The central issue is whether the forecast margin and sales growth appear in reported results: sales were EUR 398.7m in January–September 2026, down 1.0% year on year. Nordic expansion, online consumer sales and wider distribution are the evidence needed to support the higher forecast."
+    },
+    {
+      "name": "Branded Medicines",
+      "share": "15 EUR per share",
+      "economics": "11.7x 2028 operating profit · EUR 184m operating profit · peers median 13.4x",
+      "text": "Branded Medicines sells prescription products, led by the Easyhaler respiratory portfolio, with central-nervous-system and women's-health medicines also contributing. External sales reached EUR 314.6m in 2025, up 9.4%, while Easyhaler combination products grew 13.6%. The split assigns EUR 465m of 2028 sales and EUR 184m of operating profit at a 40% margin, with 15 EUR per share paid at 11.7x. That is below the peer median of 13.4x and reflects both concentration in one product family and a margin materially above the 25.6% recorded by Recordati, 21.4% at H. Lundbeck and 17.9% at Astellas in 2025. Capital spending of EUR 112.9m in 2025 included investment to increase Easyhaler capacity, but the timing and utilisation of that capacity remain unconfirmed. Sales growth and mix will determine whether the forecast margin is credible."
+    },
+    {
+      "name": "Animal Health",
+      "share": "5 EUR per share",
+      "economics": "9.4x 2028 operating profit · EUR 82m operating profit · peers median 9.7x",
+      "text": "Animal Health sells medicines for pets and farm animals through Orion's network in the Nordic countries, Belgium, France, some Eastern European countries and Vietnam, and through partners elsewhere. External sales rose from EUR 128.2m in 2024 to EUR 140.9m in 2025, although the sedative portfolio declined 2.1% to EUR 31.3m. The split assigns EUR 208m of 2028 sales and EUR 82m of operating profit at a 39% margin, with 5 EUR per share paid at 9.4x. That is close to the peer median of 9.7x, but the forecast margin is well above Vetoquinol's 15.0% in 2025. The key question is therefore margin as much as growth: sales near EUR 208m with the forecast margin would support the allocated profit, while a margin closer to Vetoquinol's would leave profit materially lower. Partner distribution and the sedative portfolio are the clearest operating tests."
+    }
+  ],
+  "coreAnalysis": [
+    {
+      "heading": "What the price pays for",
+      "text": "The 104 EUR share price is overwhelmingly a claim on operating businesses rather than on uncounted forests, property or other assets. Innovative Medicines contributes 46 EUR per share, Generics and Consumer Health 37 EUR, Branded Medicines 15 EUR and Animal Health 5 EUR; cash less debt and other claims adds 0.50 EUR. The business values total 103.6 EUR per share and use each division's split of analysts' 2028 operating profit multiplied by the multiple read from the current price. Innovative Medicines is assigned EUR 475m of operating profit and 13.5x, Generics and Consumer Health EUR 323m and 16.1x, Branded Medicines EUR 184m and 11.7x, and Animal Health EUR 82m and 9.4x. The resulting enterprise values are EUR 6,415m, EUR 5,204m, EUR 2,151m and EUR 771m respectively. The whole-company enterprise value is EUR 14.5bn, equal to 19x 2026 forecast operating profit and 14x 2028 forecast operating profit. The composition therefore rests on four distinct profit pools, with the largest two accounting for 83 EUR per share and Innovative Medicines alone accounting for the largest share of the price."
+    },
+    {
+      "heading": "Why the price is below peers",
+      "text": "The combined businesses cost about 13.5x 2028 operating profit, compared with listed peers at about 15x, but the discount is not explained by one group-wide weakness. Innovative Medicines trades at 13.5x against an industry median of 14.2x because growth is visible but rests largely on Nubeqa and Bayer's commercial execution. Generics and Consumer Health trades at 16.1x against a peer median of 18.3x because the split requires a 40% margin while reported sales fell 1.0% to EUR 398.7m in January–September 2026; the peer range is also distorted by Viatris at 122.6x. Branded Medicines trades at 11.7x against a 13.4x median because the split requires a 40% margin, well above Recordati's 25.6%, H. Lundbeck's 21.4% and Astellas's 17.9%. Animal Health is closest to peers at 9.4x against 9.7x, although its 39% forecast margin is far above Vetoquinol's 15.0%. The price consequently reflects different uncertainties: one-product dependence, unproven margin expansion, concentrated inhaler growth and a margin that may not be repeatable."
+    },
+    {
+      "heading": "What to watch",
+      "text": "The decisive evidence is whether reported business results converge with the split used to explain the price. Innovative Medicines needs annual sales near EUR 1.2bn in 2028, with royalties growing faster than tablet sales; January–September 2026 royalties were EUR 489.7m and tablet sales EUR 172.0m. Nubeqa annual sales above EUR 1bn by the end of the decade would support the largest pool, while a flat royalty line would expose its concentration. Generics and Consumer Health needs sales to move from EUR 398.7m in January–September 2026 toward EUR 817m in 2028, with the Swedish online store, Nordic market share and the January 2027 reorganisation providing possible growth channels. Branded Medicines needs Easyhaler capacity to lift sales toward EUR 465m, with combination products maintaining or exceeding their 13.6% 2025 growth. Animal Health needs sales near EUR 208m and evidence that the 39% margin can be sustained, while partner distribution expands beyond Orion's own network. Company-wide context is the raised 2026 operating-profit outlook of EUR 730m to EUR 790m and the 2028 forecast of EUR 1,064m. Quarterly royalties, division sales, margins and product mix will show which parts of the current price are supported."
+    }
+  ],
+  "risks": [
+    "Nubeqa concentration (Innovative Medicines): Bayer's pricing, volumes or commercial execution could reduce Orion's royalty and tablet income, with a flattening royalty line against EUR 489.7m in January–September 2026 as the early warning.",
+    "Generic competition (Generics and Consumer Health): price pressure could prevent sales recovering from EUR 398.7m in January–September 2026 and undermine the split's 40% 2028 margin, with sales at or below the 2026 level in January–September 2027 as the early warning.",
+    "Easyhaler capacity and mix (Branded Medicines): insufficient capacity or weaker older inhaler sales could prevent revenue reaching EUR 465m and leave the 40% forecast margin unsupported, with combination-product growth below 13.6% as the early warning.",
+    "Forecast margin shortfall (Animal Health): a margin closer to Vetoquinol's 15.0% than the split's 39% would materially reduce EUR 82m of allocated 2028 operating profit, with reported operating margin moving toward 15.0% as the early warning."
+  ],
+  "catalysts": [
+    "Q4 2026 results (near-term, Innovative Medicines): operating profit within the raised EUR 730m to EUR 790m outlook, supported by royalties, would confirm the immediate earnings trajectory.",
+    "2027 Nubeqa royalty growth (near-term, Innovative Medicines): royalties continuing to grow faster than EUR 172.0m of January–September 2026 tablet sales would support the higher-profit outcome.",
+    "Easyhaler capacity utilisation (medium-term, Branded Medicines): combination-product sales approaching the EUR 465m 2028 allocation would show that capacity investment is translating into growth.",
+    "Generics recovery and Nordic expansion (medium-term, Generics and Consumer Health): sales above EUR 398.7m in January–September 2027, supported by the Swedish online store and Scandinavian share gains, would validate the EUR 817m 2028 sales path.",
+    "Partner distribution expansion (long-term, Animal Health): wider sales outside Orion's own network would support the route toward EUR 208m of 2028 sales."
+  ],
+  "financials": {
+    "note": "All figures in EUR millions unless noted; per-share data in EUR.",
+    "incomeStatement": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Net Sales",
+          "values": [
+            "1,190",
+            "1,542",
+            "1,890",
+            "2,103",
+            "2,416",
+            "2,691"
+          ]
+        },
+        {
+          "label": "EBITDA",
+          "values": [
+            "326",
+            "509",
+            "688",
+            "823",
+            "961",
+            "1,135"
+          ]
+        },
+        {
+          "label": "EBITDA margin",
+          "values": [
+            "27.4%",
+            "33.0%",
+            "36.4%",
+            "39.1%",
+            "39.8%",
+            "42.2%"
+          ]
+        },
+        {
+          "label": "Depreciation",
+          "values": [
+            "-51",
+            "-93",
+            "-57",
+            "-54",
+            "-69",
+            "-71"
+          ]
+        },
+        {
+          "label": "Operating Profit (EBIT)",
+          "values": [
+            "275",
+            "417",
+            "632",
+            "768",
+            "891",
+            "1,064"
+          ]
+        },
+        {
+          "label": "EBIT margin",
+          "values": [
+            "23.1%",
+            "27.0%",
+            "33.4%",
+            "36.5%",
+            "36.9%",
+            "39.5%"
+          ]
+        },
+        {
+          "label": "Net financial items",
+          "values": [
+            "-3",
+            "-3",
+            "-4",
+            "-2",
+            "-36",
+            "-68"
+          ]
+        },
+        {
+          "label": "Pre-tax Profit",
+          "values": [
+            "272",
+            "413",
+            "628",
+            "766",
+            "855",
+            "996"
+          ]
+        },
+        {
+          "label": "Net Earnings",
+          "values": [
+            "217",
+            "330",
+            "500",
+            "605",
+            "710",
+            "850"
+          ]
+        },
+        {
+          "label": "EPS",
+          "values": [
+            "1.5",
+            "2.4",
+            "3.6",
+            "4.3",
+            "5.1",
+            "6"
+          ]
+        },
+        {
+          "label": "DPS",
+          "values": [
+            "1.6",
+            "1.6",
+            "1.8",
+            "2.5",
+            "3",
+            "3.5"
+          ]
+        },
+        {
+          "label": "Payout ratio",
+          "values": [
+            "104.9%",
+            "69.8%",
+            "50.6%",
+            "58.3%",
+            "58.3%",
+            "58.3%"
+          ]
+        }
+      ]
+    },
+    "balanceSheet": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Tangible assets",
+          "values": [
+            "401",
+            "418",
+            "457",
+            "530",
+            "609",
+            "678"
+          ]
+        },
+        {
+          "label": "Intangibles",
+          "values": [
+            "113",
+            "88",
+            "100",
+            "112",
+            "128",
+            "143"
+          ]
+        },
+        {
+          "label": "Goodwill",
+          "values": [
+            "87",
+            "87",
+            "87",
+            "87",
+            "87",
+            "87"
+          ]
+        },
+        {
+          "label": "Other non-current assets",
+          "values": [
+            "8",
+            "12",
+            "16",
+            "16",
+            "16",
+            "16"
+          ]
+        },
+        {
+          "label": "Non-current assets",
+          "values": [
+            "609",
+            "604",
+            "661",
+            "745",
+            "840",
+            "924"
+          ]
+        },
+        {
+          "label": "Inventories",
+          "values": [
+            "362",
+            "419",
+            "456",
+            "530",
+            "609",
+            "678"
+          ]
+        },
+        {
+          "label": "Receivables",
+          "values": [
+            "357",
+            "392",
+            "727",
+            "713",
+            "819",
+            "913"
+          ]
+        },
+        {
+          "label": "Cash & equivalents",
+          "values": [
+            "107",
+            "206",
+            "161",
+            "215",
+            "246",
+            "274"
+          ]
+        },
+        {
+          "label": "Other current assets",
+          "values": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "99"
+          ]
+        },
+        {
+          "label": "Current assets",
+          "values": [
+            "825",
+            "1,016",
+            "1,344",
+            "1,458",
+            "1,675",
+            "1,965"
+          ]
+        },
+        {
+          "label": "Assets outside the model's subtotals",
+          "values": [
+            "4",
+            "8",
+            "5",
+            "5",
+            "5",
+            "5"
+          ]
+        },
+        {
+          "label": "Total Assets",
+          "values": [
+            "1,439",
+            "1,629",
+            "2,010",
+            "2,208",
+            "2,520",
+            "2,894"
+          ]
+        },
+        {
+          "label": "Equity",
+          "values": [
+            "890",
+            "1,005",
+            "1,285",
+            "1,636",
+            "1,994",
+            "2,430"
+          ]
+        },
+        {
+          "label": "Long-term debt",
+          "values": [
+            "171",
+            "297",
+            "115",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Short-term debt",
+          "values": [
+            "29",
+            "30",
+            "190",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Long-term liabilities",
+          "values": [
+            "252",
+            "314",
+            "127",
+            "84",
+            "51",
+            "12"
+          ]
+        },
+        {
+          "label": "Current liabilities",
+          "values": [
+            "265",
+            "271",
+            "557",
+            "446",
+            "433",
+            "411"
+          ]
+        },
+        {
+          "label": "Liabilities outside the model's subtotals",
+          "values": [
+            "32",
+            "38",
+            "42",
+            "42",
+            "42",
+            "42"
+          ]
+        },
+        {
+          "label": "Total liabilities & equity",
+          "values": [
+            "1,439",
+            "1,629",
+            "2,010",
+            "2,208",
+            "2,520",
+            "2,894"
+          ]
+        },
+        {
+          "label": "Net debt",
+          "values": [
+            "93",
+            "122",
+            "145",
+            "-71",
+            "-167",
+            "-374"
+          ]
+        },
+        {
+          "label": "Capital invested",
+          "values": [
+            "983",
+            "1,127",
+            "1,429",
+            "1,565",
+            "1,826",
+            "2,056"
+          ]
+        },
+        {
+          "label": "Equity ratio",
+          "values": [
+            "61.9%",
+            "61.7%",
+            "63.9%",
+            "74.1%",
+            "79.1%",
+            "84.0%"
+          ]
+        },
+        {
+          "label": "Gearing",
+          "values": [
+            "10.5%",
+            "12.1%",
+            "11.2%",
+            "-4.3%",
+            "-8.4%",
+            "-15.4%"
+          ]
+        },
+        {
+          "label": "Net debt / EBITDA",
+          "values": [
+            "0.3x",
+            "0.2x",
+            "0.2x",
+            "-0.1x",
+            "-0.2x",
+            "-0.3x"
+          ]
+        },
+        {
+          "label": "Current ratio",
+          "values": [
+            "3.1",
+            "3.8",
+            "2.4",
+            "3.3",
+            "3.9",
+            "4.8"
+          ]
+        }
+      ]
+    },
+    "cashFlow": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Cash from operations (Valuatum model)",
+          "values": [
+            "73",
+            "336",
+            "310",
+            "607",
+            "614",
+            "775"
+          ]
+        },
+        {
+          "label": "Operating cash flow (Valuatum calculation)",
+          "values": [
+            "64",
+            "339",
+            "317",
+            "609",
+            "644",
+            "834"
+          ]
+        },
+        {
+          "label": "Change in working capital",
+          "values": [
+            "195",
+            "87",
+            "247",
+            "52",
+            "165",
+            "145"
+          ]
+        },
+        {
+          "label": "Gross capex",
+          "values": [
+            "35",
+            "88",
+            "107",
+            "139",
+            "165",
+            "155"
+          ]
+        },
+        {
+          "label": "Capex (ex. M&A)",
+          "values": [
+            "-35",
+            "-88",
+            "-106",
+            "-139",
+            "-165",
+            "-155"
+          ]
+        },
+        {
+          "label": "Cash after capex (CFO - gross capex)",
+          "values": [
+            "39",
+            "248",
+            "203",
+            "468",
+            "449",
+            "620"
+          ]
+        },
+        {
+          "label": "Free operating cash flow (Valuatum def.)",
+          "values": [
+            "29",
+            "190",
+            "207",
+            "470",
+            "479",
+            "679"
+          ]
+        },
+        {
+          "label": "Free cash flow to firm",
+          "values": [
+            "29",
+            "190",
+            "207",
+            "470",
+            "479",
+            "679"
+          ]
+        },
+        {
+          "label": "CF from financing",
+          "values": [
+            "-249",
+            "-149",
+            "-246",
+            "-415",
+            "-418",
+            "-493"
+          ]
+        },
+        {
+          "label": "Dividends paid",
+          "values": [
+            "-224",
+            "-227",
+            "-230",
+            "-253",
+            "-353",
+            "-414"
+          ]
+        },
+        {
+          "label": "Net change in cash",
+          "values": [
+            "-211",
+            "99",
+            "-43",
+            "54",
+            "32",
+            "127"
+          ]
+        }
+      ]
+    },
+    "ratios": {
+      "columns": [
+        "2026E"
+      ],
+      "rows": [
+        {
+          "label": "P/E",
+          "values": [
+            "24.2x"
+          ]
+        },
+        {
+          "label": "EV/EBITDA",
+          "values": [
+            "17.7x"
+          ]
+        },
+        {
+          "label": "EV/EBIT",
+          "values": [
+            "19x"
+          ]
+        },
+        {
+          "label": "P/BV",
+          "values": [
+            "8.9x"
+          ]
+        },
+        {
+          "label": "Dividend Yield",
+          "values": [
+            "—"
+          ]
+        },
+        {
+          "label": "Net Debt / EBITDA",
+          "values": [
+            "-0.1x"
+          ]
+        }
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "q": "What is Orion Oyj's share price made of?",
+      "a": "The 104 EUR share price is split into 46 EUR for Innovative Medicines, 37 EUR for Generics and Consumer Health, 15 EUR for Branded Medicines, 5 EUR for Animal Health and 0.50 EUR of cash less debt and other claims."
+    },
+    {
+      "q": "Why does Orion Oyj trade below its listed peers?",
+      "a": "The four businesses together cost about 13.5x 2028 operating profit, against listed peers at about 15x. The difference reflects Nubeqa concentration, Generics sales down 1.0% in January–September 2026, and 40% forecast margins for Generics and Branded Medicines that remain to be demonstrated."
+    },
+    {
+      "q": "What do analysts forecast for Orion Oyj's sales and profit?",
+      "a": "Analysts forecast 2028 net sales of EUR 2,691m, EBITDA of EUR 1,135m, operating profit of EUR 1,064m, net earnings of EUR 850m, EPS of 6 EUR and DPS of 3.5 EUR."
+    },
+    {
+      "q": "What should Orion Oyj investors watch?",
+      "a": "The key indicators are Nubeqa royalties, 2027 Generics and Consumer Health sales, Easyhaler capacity and combination-product growth, and Animal Health distribution. The business split uses EUR 1.2bn, EUR 817m, EUR 465m and EUR 208m of 2028 sales respectively."
+    },
+    {
+      "q": "How does Valuatum's market report work?",
+      "a": "The method starts with analysts' whole-company forecasts to 2028, splits operating profit between Orion's four businesses, compares each business with listed peers using EV/EBIT and reads today's 104 EUR share price back into the businesses. It does not provide a target price or recommendation."
+    }
+  ],
+  "sources": [
+    "Primary data: Valuatum market report on Orion Oyj dated 11 December 2026 (104 EUR share price, 46 EUR Innovative Medicines, 37 EUR Generics and Consumer Health, 15 EUR Branded Medicines, 5 EUR Animal Health and 0.50 EUR cash less debt and other claims).",
+    "Competitor context: AstraZeneca at 13.2x and Bayer at 11.6x for Innovative Medicines; Viatris at 122.6x, Krka at 18.3x and Teva at 10.7x for Generics and Consumer Health; Recordati at 16.8x, Almirall at 13.4x and Hikma at 7.5x for Branded Medicines; Zoetis at 9.7x, Elanco at 15.7x and Virbac at 8.5x for Animal Health. Viatris's 122.6x multiple is distorted by a small profit base; the report excludes outlier multiples from peer medians where applicable.",
+    "Market data: ORNBV.HE, 104 EUR on 11 December 2026; analysts forecast 2028 net sales of EUR 2,691m and operating profit of EUR 1,064m; the consensus price target is 92 EUR from 6 analysts, with StockAnalysis reporting S&P Global analyst consensus. Cash-flow rows are Valuatum model calculations rather than the company's reported cash-flow statement."
+  ]
+}

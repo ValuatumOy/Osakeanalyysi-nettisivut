@@ -1,0 +1,764 @@
+{
+  "id": "upm-25112026",
+  "slug": "upm-equity-report",
+  "reportKind": "market-first",
+  "companyName": "UPM-Kymmene Oyj",
+  "ticker": "UPM.HE",
+  "exchange": "NASDAQ Helsinki",
+  "country": "Finland",
+  "sector": "Paper, Lumber & Forest Products",
+  "currency": "EUR",
+  "reportDate": "2026-11-25",
+  "profile": "Makes pulp, timber, electricity, self-adhesive label materials, specialty papers, graphic papers and renewable fuels. It also owns forests and provides forestry services to manufacturers, energy buyers, label printers, brand owners and printing, publishing and distribution companies.",
+  "headline": {
+    "currentPrice": "21.7 EUR",
+    "marketCap": "EUR 11.4bn",
+    "enterpriseValue": "EUR 14.2bn"
+  },
+  "otherClaims": {
+    "label": "Debt and other claims, less cash",
+    "value": "-5.4 EUR per share"
+  },
+  "consensusTarget": {
+    "value": "24.7 EUR",
+    "analysts": "15",
+    "range": "17.6-30.0 EUR",
+    "source": "MarketScreener"
+  },
+  "multiples": [
+    {
+      "label": "EV/EBIT 2026",
+      "value": "16x"
+    },
+    {
+      "label": "EV/EBIT 2028",
+      "value": "9.3x"
+    },
+    {
+      "label": "P/E 2026",
+      "value": "17x"
+    }
+  ],
+  "priceStats": {
+    "week52High": "27.9 EUR",
+    "week52Low": "21.1 EUR",
+    "oneYearChange": "-6.6%",
+    "threeYearChange": "-31%"
+  },
+  "summary": [
+    "UPM-Kymmene Oyj (UPM.HE, NASDAQ Helsinki) makes pulp, timber, electricity, label materials, specialty and graphic papers, renewable fuels and forestry services. The share price was 21.7 EUR on 25 November 2026, against market capitalisation of EUR 11.4bn and enterprise value of EUR 14.2bn. In this Valuatum market report dated 25 November 2026, the whole company trades at 16x 2026 operating profit and 9.3x 2028 operating profit. Analysts' 2028 forecast is operating profit of EUR 1,536m, while the price split assigns EUR 27.0 per share to the businesses before EUR 5.4 per share of debt and other claims, less cash.",
+    "Fibres is the largest business component at 8.64 EUR per share and 10.2x 2028 operating profit, followed by Adhesive materials at 4.11 EUR per share and 7.9x, Forests at 4.02 EUR per share based on 80% of reported forest value, Specialty papers at 3.36 EUR per share and 8.4x, Energy at 3.31 EUR per share and 9.8x, Graphic papers at 2.65 EUR per share and 4.4x, and Biofuels at 0.92 EUR per share and 5.5x. The businesses total EUR 27.0 per share; forecast debt and other claims, less cash, reduce that total by EUR 5.4 per share to the current share price.",
+    "The reading against listed peers is lowest for Graphic papers at 4.4x versus a peer median of 11.5x, while Fibres, Adhesive materials, Specialty papers and Energy also sit below their peer ranges or medians. The central watchpoints are whether Fibres reaches a 15% 2028 margin from 9.7% in 2025, whether label materials reaches 16% from 7.5%, the European Commission decision on the Sappi graphic-paper venture, and whether Forests remains counted at 80% of reported value."
+  ],
+  "thesis": [
+    {
+      "num": "01",
+      "title": "What you pay for",
+      "metric": "EUR 27.0",
+      "text": "Fibres, Adhesive materials and Forests account for 8.64 EUR, 4.11 EUR and 4.02 EUR per share respectively. The seven businesses total EUR 27.0 per share before EUR 5.4 per share of debt and other claims, less cash, leaving the share price at 21.7 EUR."
+    },
+    {
+      "num": "02",
+      "title": "Below listed peers",
+      "metric": "8.0x",
+      "text": "The businesses other than Forests cost about 8.0x 2028 operating profit, compared with listed peers at about 11.5x. Graphic papers faces excess capacity, Fibres curtailed Kaukas production for eight weeks, and Adhesive materials was affected by customer destocking."
+    },
+    {
+      "num": "03",
+      "title": "Watch the evidence",
+      "metric": "15%",
+      "text": "Fibres needs to move from a 9.7% 2025 adjusted operating margin toward 15% by 2028 for its split profit to become credible. The next results, the Forests reading and the Sappi decision are the clearest tests of what the share price is made of."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Fibres",
+      "share": "8.64 EUR per share",
+      "economics": "10.2x 2028 operating profit · EUR 449m forecast operating profit · peers 11.4x to 24.2x, median 12.4x",
+      "text": "Fibres sells pulp to manufacturers and sawn timber to construction and furniture customers. Outside sales were EUR 2.9bn in 2025, pulp deliveries were 5.163 million tonnes and combined mill capacity was 5.8 million tonnes. The split assigns EUR 449m of 2028 operating profit on sales of EUR 3.1bn, a 15% margin, and reads 8.64 EUR per share at 10.2x that profit. The comparison is below the peer median of 12.4x and below the lowest peer multiple of 11.4x. The evidence behind the lower reading is uneven regional profitability: Fibres South had a 23% comparable operating margin in the third quarter of 2026, against 2.8% for Fibres North. Kaukas production was curtailed for eight weeks in 2026, despite an 8% second-to-third-quarter rise in average pulp price. The key test is whether northern margins and mill utilisation improve."
+    },
+    {
+      "name": "Adhesive materials",
+      "share": "4.11 EUR per share",
+      "economics": "7.9x 2028 operating profit · EUR 276m forecast operating profit · peers 8.5x to 14.3x, median 11.3x",
+      "text": "Adhesive materials makes self-adhesive label materials for label printers and brand owners. Sales were EUR 1.7bn in 2025, all to outside customers, and the split has sales of EUR 1.8bn in 2028. It assigns EUR 276m of 2028 operating profit, a 16% margin, and reads 4.11 EUR per share at 7.9x profit. That multiple is below every listed peer, whose range is 8.5x to 14.3x and whose median is 11.3x. The forecast requires a substantial margin improvement from the 7.5% adjusted margin in 2025; sales growth contributes little because sales barely change. Third-quarter 2026 deliveries were held back by customer destocking, European label-material shipments fell 5% year on year and the reported margin was 6.9%. The Gujarat factory, planned for early 2028, and the return of customer orders are the evidence needed for the forecast margin."
+    },
+    {
+      "name": "Forests",
+      "share": "4.02 EUR per share",
+      "economics": "Reference value · EUR 2.1bn counted value · Handelsbanken reading of 80%",
+      "text": "UPM owned 917,000 hectares of forest land in Finland, Uruguay and the United States at the end of 2025 and managed about 1.66 million hectares of privately owned Finnish forests. The forests supplied 7.8 million cubic metres of the EUR 27.7 million cubic metres of wood used in 2025, while the split assigns EUR 15m of 2028 operating profit on sales of EUR 140m. Because that profit is small relative to the asset base, the price reads Forests at EUR 2.1bn, or 80% of the EUR 2.6bn reported value, equivalent to 4.02 EUR per share. This is a reference-value treatment rather than an operating-profit multiple. The basis is one published before-debt reading: Handelsbanken valued SCA's forests at 80% of reported forest value. Other published readings use after-debt measures or cover all assets, so they are not like-for-like comparisons. The next SCA reading and UPM's reported forest value are decisive."
+    },
+    {
+      "name": "Specialty papers",
+      "share": "3.36 EUR per share",
+      "economics": "8.4x 2028 operating profit · EUR 210m forecast operating profit · peers 9.1x to 24.9x, median 11.4x",
+      "text": "Specialty papers sells label papers, release papers, flexible packaging papers and other specialty papers. Outside sales were EUR 1.1bn in 2025, with 1.398 million tonnes delivered from 2.0 million tonnes of capacity. The split assigns EUR 210m of 2028 operating profit on sales of EUR 1.2bn, an 18% margin, and reads 3.36 EUR per share at 8.4x profit. That sits below all four listed peers, whose range is 9.1x to 24.9x and whose median is 11.4x. The forecast margin is about five percentage points above the 13.3% adjusted margin in 2025, so the reading depends on fuller mills and firmer prices. Production was 1.59 million tonnes in 2025, above deliveries but below capacity, while overcapacity pressured operating rates and selling prices. The relevant evidence is a sustained improvement in annual margin, tonnes delivered and prices rather than one strong quarter."
+    },
+    {
+      "name": "Energy",
+      "share": "3.31 EUR per share",
+      "economics": "9.8x 2028 operating profit · EUR 178m forecast operating profit · peers 10.0x to 17.3x, median 12.4x",
+      "text": "Energy sells electricity and related services to businesses and other energy customers. Outside sales were EUR 480m in 2025, while generation capacity was 1,943 MW across hydropower, nuclear and thermal plants. The split assigns EUR 178m of 2028 operating profit on sales of EUR 510m, a 35% margin, and reads 3.31 EUR per share at 9.8x profit. The multiple is just below the peer range of 10.0x to 17.3x and below the 12.4x median. The forecast requires an improvement from the 31.5% adjusted margin in 2025, when adjusted operating profit was EUR 151m. UPM's average electricity selling price fell to EUR 50.3 per MWh in 2025 from EUR 51.4 per MWh in 2024, while Finland's average day-ahead price was EUR 40.48 per MWh. Selling prices, production costs and new Finnish grid connections determine whether the margin rises."
+    },
+    {
+      "name": "Graphic papers",
+      "share": "2.65 EUR per share",
+      "economics": "4.4x 2028 operating profit · EUR 321m forecast operating profit · peers 4.4x to 24.9x, median 11.5x",
+      "text": "Graphic papers sells paper to printers, publishers, merchants and distributors. Outside sales were EUR 2.5bn in 2025 on 2.893 million tonnes delivered. The split assigns EUR 321m of 2028 operating profit on sales of EUR 2.6bn, a 12% margin, and reads 2.65 EUR per share at 4.4x profit. That is at the lowest peer multiple, against a peer median of 11.5x. The forecast margin rises from 7.4% adjusted in 2025 even though European demand fell 8% in 2025 and another 7% in the third quarter of 2026. UPM closed Kaukas and Ettringen, removing 13% of paper-production capacity, while third-quarter 2026 comparable operating profit was a EUR 8m loss. The Sappi joint venture could bring about EUR 100m of annual synergies if cleared, but the European Commission decision will determine whether the business remains wholly inside UPM or changes shape."
+    },
+    {
+      "name": "Biofuels",
+      "share": "0.92 EUR per share",
+      "economics": "5.5x 2028 operating profit · EUR 88m forecast operating profit · industry quartiles 5.5x / 8.7x / 11.4x",
+      "text": "Biofuels sells wood-based renewable diesel to transport customers and renewable naphtha to transport and chemical customers. The Lappeenranta refinery produced at about 130,000 tonnes a year in 2025, and full capacity was expected in 2027. The split assigns EUR 88m of 2028 operating profit on sales of EUR 560m, a 16% margin, and reads 0.92 EUR per share at 5.5x profit. That is the lower quartile of the specialty-chemicals industry, whose median is 8.7x and upper quartile 11.4x. The cautious reading reflects volatile margins: Biofuels reported a comparable operating loss of EUR 6m in the first half of 2025, followed by EUR 58m of profit and a 35% margin in the first half of 2026. Neste's renewable-products margin moved from 6.7% in 2023 to -4.7% in 2024 and 1.9% in 2025, underscoring the durability test."
+    }
+  ],
+  "coreAnalysis": [
+    {
+      "heading": "What the price pays for",
+      "text": "The share price is built from seven businesses worth EUR 27.0 per share before debt and other claims, less cash. Fibres is the largest component at 8.64 EUR per share, followed by Adhesive materials at 4.11 EUR and Forests at 4.02 EUR. Specialty papers, Energy, Graphic papers and Biofuels contribute 3.36 EUR, 3.31 EUR, 2.65 EUR and 0.92 EUR respectively. Forecast debt and other claims, less cash, subtract EUR 5.4 per share, or EUR 2.8bn at group level, from the operating businesses. The split therefore depends chiefly on forecast operating profit for Fibres and the reference value assigned to Forests, rather than on one group-wide earnings multiple. Fibres requires EUR 449m of 2028 operating profit and a 15% margin, while Adhesive materials requires EUR 276m and a 16% margin. Graphic papers requires EUR 321m and a 12% margin despite a shrinking European market. Forests is different: EUR 2.1bn is counted against the EUR 2.6bn reported value because its EUR 15m of forecast operating profit is too small to anchor a conventional multiple. The share price is thus a combination of operating recovery assumptions, peer-relative multiples and one forest-asset reference."
+    },
+    {
+      "heading": "Why the price sits below peers",
+      "text": "The businesses other than Forests cost about 8.0x 2028 operating profit, compared with listed peers at about 11.5x. The gap is clearest in Graphic papers, where 4.4x sits at the bottom of a 4.4x to 24.9x peer range, and in Adhesive materials, where 7.9x is below every peer. Fibres at 10.2x is below its 11.4x lowest peer and 12.4x median, while Specialty papers at 8.4x is below a 9.1x lowest peer. Energy at 9.8x is only just below a 10.0x lowest peer. These discounts reflect profits that have yet to be demonstrated. Fibres' 15% split margin compares with 9.7% in 2025, and Fibres North produced a 2.8% margin in the third quarter of 2026. Adhesive materials needs 16% against 7.5% adjusted in 2025, while Graphic papers needs 12% against 7.4%. European graphic-paper demand fell 7% in the third quarter of 2026, label-material shipments fell 5%, and Kaukas pulp production was curtailed for eight weeks. The pricing therefore reflects execution and cyclicality concerns, not simply a mechanical peer discount."
+    },
+    {
+      "heading": "What to watch",
+      "text": "The first evidence is the annual margin path. Fibres needs to move from 9.7% in 2025 towards 15% by 2028, Adhesive materials from 7.5% towards 16%, Specialty papers from 13.3% towards 18%, Graphic papers from 7.4% towards 12%, and Energy from 31.5% towards 35%. A late improvement would leave little time for investors to trust the forecast. The second evidence is the European Commission's decision on the Sappi graphic-paper venture, expected by the end of 2026 or shortly afterwards. Clearance, a block or remedies affecting capacity would each change how Graphic papers is read; the proposed venture has about EUR 100m of expected annual synergies and would involve EUR 475m of cash, EUR 88m and EUR 10m of loan receivables, and EUR 167m of equity at book value for UPM at closing. The third evidence is asset treatment. Handelsbanken's 80% reading of SCA's reported forest value is the only like-for-like published basis, so a change would alter the Forests component. Gujarat's early-2028 opening, Lappeenranta's 2027 full-capacity milestone and electricity prices will test the smaller pools."
+    }
+  ],
+  "risks": [
+    "Forest valuation (Forests): a lower Handelsbanken reading for SCA below 80% of reported value would point to counting UPM's forests below EUR 2.1bn; the early warning is the next before-debt forest assessment.",
+    "Margin recovery fails (Fibres): a northern margin near the third-quarter 2026 level of 2.8% or renewed Kaukas curtailments would leave 2028 operating profit below EUR 449m; the early warning is the annual adjusted margin against 9.7%.",
+    "Demand and excess capacity (Graphic papers): European demand falling faster than 7% could undermine 2.95 million tonnes of 2028 volume and the 12% margin; the early warning is another quarterly comparable loss after EUR 8m in the third quarter of 2026.",
+    "Customer destocking (Adhesive materials): deliveries could remain below use, keeping the margin near 7.5% rather than 16%; the early warning is another annual decline after the 5% fall in European label-material shipments.",
+    "Fuel-price volatility (Biofuels): margins could return towards the weak first half of 2025 and leave EUR 88m of 2028 operating profit unsupported; the early warning is quarterly comparable margin moving away from the 35% first-half 2026 level."
+  ],
+  "catalysts": [
+    "European Commission decision (near-term, Graphic papers): clearance of the Sappi venture would remove structural uncertainty and could allow the business to access about EUR 100m of annual synergies.",
+    "Annual margin improvement (near-term, Fibres and Adhesive materials): Fibres North moving above its 2.8% third-quarter 2026 margin and label-material deliveries recovering would make the EUR 449m and EUR 276m forecast profits more credible.",
+    "Gujarat factory opening (medium-term, Adhesive materials): an early-2028 opening followed by rapid utilisation would add volume and spread fixed costs across more label-material sales.",
+    "Lappeenranta full capacity (medium-term, Biofuels): reaching full capacity in 2027 would spread fixed costs over more tonnes and test the EUR 560m sales and 16% margin split.",
+    "Forest-asset reassessment (medium-term, Forests): a published before-debt reading above 80% or a higher reported forest value would increase the forest component of the share-price split."
+  ],
+  "financials": {
+    "note": "All figures in EUR millions unless noted; per-share data in EUR.",
+    "incomeStatement": {
+      "columns": [
+        "2023 A",
+        "2024 A",
+        "2025 A",
+        "2026 E",
+        "2027 E",
+        "2028 E"
+      ],
+      "rows": [
+        {
+          "label": "Net Sales",
+          "values": [
+            "10,460",
+            "10,339",
+            "9,656",
+            "9,441",
+            "9,685",
+            "9,850"
+          ]
+        },
+        {
+          "label": "EBITDA",
+          "values": [
+            "912",
+            "1,743",
+            "1,374",
+            "1,390",
+            "2,115",
+            "2,315"
+          ]
+        },
+        {
+          "label": "EBITDA margin",
+          "values": [
+            "8.7%",
+            "16.9%",
+            "14.2%",
+            "14.7%",
+            "21.8%",
+            "23.5%"
+          ]
+        },
+        {
+          "label": "Depreciation",
+          "values": [
+            "-304",
+            "-1,139",
+            "-625",
+            "-497",
+            "-759",
+            "-779"
+          ]
+        },
+        {
+          "label": "Operating Profit (EBIT)",
+          "values": [
+            "608",
+            "604",
+            "749",
+            "892",
+            "1,356",
+            "1,536"
+          ]
+        },
+        {
+          "label": "EBIT margin",
+          "values": [
+            "5.8%",
+            "5.8%",
+            "7.8%",
+            "9.5%",
+            "14.0%",
+            "15.6%"
+          ]
+        },
+        {
+          "label": "Net financial items",
+          "values": [
+            "-143",
+            "-104",
+            "-59",
+            "-4",
+            "-84",
+            "-76"
+          ]
+        },
+        {
+          "label": "Pre-tax Profit",
+          "values": [
+            "465",
+            "500",
+            "690",
+            "888",
+            "1,272",
+            "1,460"
+          ]
+        },
+        {
+          "label": "Net Earnings",
+          "values": [
+            "395",
+            "436",
+            "479",
+            "669",
+            "973",
+            "1,073"
+          ]
+        },
+        {
+          "label": "EPS",
+          "values": [
+            "0.7",
+            "0.8",
+            "0.9",
+            "1.3",
+            "1.8",
+            "2"
+          ]
+        },
+        {
+          "label": "DPS",
+          "values": [
+            "1.5",
+            "1.5",
+            "1.5",
+            "1",
+            "1.5",
+            "1.6"
+          ]
+        },
+        {
+          "label": "Payout ratio",
+          "values": [
+            "202.5%",
+            "181.7%",
+            "165.1%",
+            "80.0%",
+            "80.0%",
+            "80.0%"
+          ]
+        }
+      ]
+    },
+    "balanceSheet": {
+      "columns": [
+        "2023 A",
+        "2024 A",
+        "2025 A",
+        "2026 E",
+        "2027 E",
+        "2028 E"
+      ],
+      "rows": [
+        {
+          "label": "Tangible assets",
+          "values": [
+            "9,166",
+            "7,085",
+            "6,459",
+            "6,369",
+            "6,534",
+            "6,645"
+          ]
+        },
+        {
+          "label": "Intangibles",
+          "values": [
+            "715",
+            "580",
+            "554",
+            "542",
+            "556",
+            "565"
+          ]
+        },
+        {
+          "label": "Goodwill",
+          "values": [
+            "283",
+            "174",
+            "264",
+            "264",
+            "264",
+            "264"
+          ]
+        },
+        {
+          "label": "Other non-current assets",
+          "values": [
+            "3,319",
+            "5,697",
+            "5,650",
+            "4,872",
+            "4,872",
+            "4,872"
+          ]
+        },
+        {
+          "label": "Non-current assets",
+          "values": [
+            "13,483",
+            "13,536",
+            "12,927",
+            "12,047",
+            "12,226",
+            "12,346"
+          ]
+        },
+        {
+          "label": "Inventories",
+          "values": [
+            "1,949",
+            "2,104",
+            "1,886",
+            "1,871",
+            "1,919",
+            "1,952"
+          ]
+        },
+        {
+          "label": "Receivables",
+          "values": [
+            "1,873",
+            "2,038",
+            "1,594",
+            "1,671",
+            "1,712",
+            "1,740"
+          ]
+        },
+        {
+          "label": "Cash & equivalents",
+          "values": [
+            "632",
+            "892",
+            "715",
+            "739",
+            "759",
+            "772"
+          ]
+        },
+        {
+          "label": "Current assets",
+          "values": [
+            "4,454",
+            "5,034",
+            "4,195",
+            "4,281",
+            "4,390",
+            "4,463"
+          ]
+        },
+        {
+          "label": "Assets outside the model's subtotals",
+          "values": [
+            "536",
+            "526",
+            "410",
+            "413",
+            "413",
+            "413"
+          ]
+        },
+        {
+          "label": "Total Assets",
+          "values": [
+            "18,473",
+            "19,096",
+            "17,532",
+            "16,741",
+            "17,028",
+            "17,223"
+          ]
+        },
+        {
+          "label": "Equity",
+          "values": [
+            "11,531",
+            "11,540",
+            "10,334",
+            "10,212",
+            "10,649",
+            "10,944"
+          ]
+        },
+        {
+          "label": "Long-term debt",
+          "values": [
+            "2,444",
+            "3,747",
+            "3,638",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Short-term debt",
+          "values": [
+            "200",
+            "166",
+            "156",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Long-term liabilities",
+          "values": [
+            "3,179",
+            "4,401",
+            "4,167",
+            "2,118",
+            "2,020",
+            "1,954"
+          ]
+        },
+        {
+          "label": "Current liabilities",
+          "values": [
+            "2,441",
+            "2,230",
+            "2,057",
+            "3,439",
+            "3,387",
+            "3,353"
+          ]
+        },
+        {
+          "label": "Liabilities outside the model's subtotals",
+          "values": [
+            "1,322",
+            "925",
+            "973",
+            "972",
+            "972",
+            "972"
+          ]
+        },
+        {
+          "label": "Total liabilities & equity",
+          "values": [
+            "18,473",
+            "19,096",
+            "17,531",
+            "16,741",
+            "17,028",
+            "17,223"
+          ]
+        },
+        {
+          "label": "Other interest-bearing items in net debt",
+          "values": [
+            "706",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "Net debt",
+          "values": [
+            "2,718",
+            "3,021",
+            "3,079",
+            "2,438",
+            "2,223",
+            "2,078"
+          ]
+        },
+        {
+          "label": "Capital invested",
+          "values": [
+            "13,543",
+            "14,541",
+            "13,386",
+            "12,624",
+            "12,845",
+            "12,996"
+          ]
+        },
+        {
+          "label": "Equity ratio",
+          "values": [
+            "62.4%",
+            "60.4%",
+            "58.9%",
+            "61.0%",
+            "62.5%",
+            "63.5%"
+          ]
+        },
+        {
+          "label": "Gearing",
+          "values": [
+            "23.6%",
+            "26.2%",
+            "29.8%",
+            "23.9%",
+            "20.9%",
+            "19.0%"
+          ]
+        },
+        {
+          "label": "Net debt / EBITDA",
+          "values": [
+            "3.0x",
+            "1.7x",
+            "2.2x",
+            "1.8x",
+            "1.1x",
+            "0.9x"
+          ]
+        },
+        {
+          "label": "Current ratio",
+          "values": [
+            "1.8",
+            "2.3",
+            "2",
+            "1.2",
+            "1.3",
+            "1.3"
+          ]
+        }
+      ]
+    },
+    "cashFlow": {
+      "columns": [
+        "2023 A",
+        "2024 A",
+        "2025 A",
+        "2026 E",
+        "2027 E",
+        "2028 E"
+      ],
+      "rows": [
+        {
+          "label": "Cash from operations (Valuatum model)",
+          "values": [
+            "1,380",
+            "1,105",
+            "1,616",
+            "1,054",
+            "1,707",
+            "1,841"
+          ]
+        },
+        {
+          "label": "Operating cash flow (Valuatum calculation)",
+          "values": [
+            "1,558",
+            "1,163",
+            "1,789",
+            "1,057",
+            "1,773",
+            "1,898"
+          ]
+        },
+        {
+          "label": "Change in working capital",
+          "values": [
+            "-605",
+            "497",
+            "-499",
+            "113",
+            "43",
+            "29"
+          ]
+        },
+        {
+          "label": "Gross capex",
+          "values": [
+            "-703",
+            "325",
+            "78",
+            "395",
+            "938",
+            "899"
+          ]
+        },
+        {
+          "label": "Capex (ex. M&A)",
+          "values": [
+            "703",
+            "-325",
+            "-78",
+            "-395",
+            "-938",
+            "-899"
+          ]
+        },
+        {
+          "label": "Cash after capex (CFO - gross capex)",
+          "values": [
+            "677",
+            "780",
+            "1,538",
+            "659",
+            "770",
+            "942"
+          ]
+        },
+        {
+          "label": "Free operating cash flow (Valuatum def.)",
+          "values": [
+            "2,316",
+            "1,011",
+            "1,612",
+            "662",
+            "835",
+            "999"
+          ]
+        },
+        {
+          "label": "Free cash flow to firm",
+          "values": [
+            "2,317",
+            "1,011",
+            "1,613",
+            "662",
+            "835",
+            "999"
+          ]
+        },
+        {
+          "label": "CF from financing",
+          "values": [
+            "-3,371",
+            "309",
+            "-1,903",
+            "-1,407",
+            "-732",
+            "-910"
+          ]
+        },
+        {
+          "label": "Dividends paid",
+          "values": [
+            "-693",
+            "-800",
+            "-792",
+            "-791",
+            "-536",
+            "-778"
+          ]
+        },
+        {
+          "label": "Net change in cash",
+          "values": [
+            "-1,288",
+            "1,089",
+            "-365",
+            "-749",
+            "38",
+            "32"
+          ]
+        }
+      ]
+    },
+    "ratios": {
+      "columns": [
+        "2026E"
+      ],
+      "rows": [
+        {
+          "label": "EV/EBIT",
+          "values": [
+            "16x"
+          ]
+        },
+        {
+          "label": "P/E",
+          "values": [
+            "17x"
+          ]
+        },
+        {
+          "label": "Net debt / EBITDA",
+          "values": [
+            "1.8x"
+          ]
+        }
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "q": "What is UPM-Kymmene Oyj's share price made of?",
+      "a": "The 21.7 EUR share price corresponds to seven business components totalling EUR 27.0 per share before debt: Fibres contributes 8.64 EUR, Adhesive materials 4.11 EUR, Forests 4.02 EUR, Specialty papers 3.36 EUR, Energy 3.31 EUR, Graphic papers 2.65 EUR and Biofuels 0.92 EUR. Debt and other claims, less cash, subtract 5.4 EUR per share."
+    },
+    {
+      "q": "Why does UPM-Kymmene Oyj trade below several listed peers?",
+      "a": "The businesses other than Forests cost about 8.0x 2028 operating profit, versus listed peers at about 11.5x. The discounts reflect forecast margins that remain to be demonstrated, including Fibres moving from 9.7% in 2025 towards 15%, Adhesive materials from 7.5% towards 16% and Graphic papers from 7.4% towards 12%."
+    },
+    {
+      "q": "What do analysts forecast for UPM-Kymmene Oyj's sales and profit?",
+      "a": "Analysts forecast net sales of EUR 9,850m and operating profit of EUR 1,536m in 2028. Net earnings are forecast at EUR 1,073m, EPS at 2 EUR and DPS at 1.6 EUR. The business split assigns EUR 449m of operating profit to Fibres, EUR 321m to Graphic papers and EUR 276m to Adhesive materials."
+    },
+    {
+      "q": "What should UPM-Kymmene Oyj investors watch?",
+      "a": "The main indicators are annual business margins, the European Commission decision on the Sappi graphic-paper venture, the Forests valuation reference, the Gujarat label-material factory opening and Lappeenranta's progress towards full capacity in 2027. Quarterly European paper demand, label shipments, pulp curtailments and electricity prices provide earlier signals."
+    },
+    {
+      "q": "How does Valuatum's market report work?",
+      "a": "The approach keeps analysts' whole-company sales and operating-profit forecasts unchanged to 2028, splits forecast profit between businesses using reported segment results, compares each business with listed peers and reads today's share price into the resulting multiples. Forests are counted at 80% of the EUR 2.6bn reported value, based on Handelsbanken's like-for-like reading."
+    }
+  ],
+  "sources": [
+    "Primary data: Valuatum market report on UPM-Kymmene Oyj dated 25 November 2026 (21.7 EUR share price, businesses totalling EUR 27.0 per share before debt and other claims, less cash).",
+    "Competitor context: Stora Enso Oyj, Svenska Cellulosa Aktiebolaget SCA (publ), Suzano, Avery Dennison Corporation, CCL Industries Inc., LINTEC Corporation, Nitto Denko Corporation, Sappi, Mondi, Nippon Paper Industries, Fortum, Verbund AG, EDP - Energias de Portugal, S.A., Sylvamo Corporation, The Navigator Company, Oji Holdings Corporation, Neste and Darling Ingredients Inc.; business EV/EBIT readings range from 4.4x to 24.9x, with peer medians printed by business. Forests use Handelsbanken's 80% before-debt reading for SCA; other forest readings are after-debt or cover broader assets and are not like-for-like.",
+    "Market data: UPM.HE, 21.7 EUR on 25 November 2026; analysts' forecasts include 2028 sales of EUR 9,850m and operating profit of EUR 1,536m; consensus price data source MarketScreener, with the report warning that the split is an estimate and that figures should be independently verified."
+  ]
+}

@@ -1,0 +1,747 @@
+{
+  "id": "aspooyj-11122026",
+  "slug": "aspo-equity-report",
+  "reportKind": "market-first",
+  "companyName": "Aspo Oyj",
+  "ticker": "ASPO.HE",
+  "exchange": "NASDAQ Helsinki",
+  "country": "Finland",
+  "sector": "Conglomerates",
+  "currency": "EUR",
+  "reportDate": "2026-12-11",
+  "profile": "Owns ESL Shipping, which moves raw materials and other dry bulk cargo by sea for industrial customers, mainly in the Nordic countries. It also operates Telko, a distributor of plastics, chemicals and lubricants that provides related technical services to factories and other business customers.",
+  "headline": {
+    "currentPrice": "6.28 EUR",
+    "marketCap": "EUR 197m",
+    "enterpriseValue": "EUR 429m"
+  },
+  "otherClaims": {
+    "label": "Debt and other claims, less cash",
+    "value": "-7.41 EUR per share"
+  },
+  "consensusTarget": {
+    "value": "7.40 EUR",
+    "analysts": "2",
+    "range": "7.40-7.40 EUR",
+    "source": "MarketScreener"
+  },
+  "multiples": [
+    {
+      "label": "EV/EBIT 2026",
+      "value": "15x"
+    },
+    {
+      "label": "EV/EBIT 2028",
+      "value": "11x"
+    },
+    {
+      "label": "P/E 2026",
+      "value": "8.2x"
+    }
+  ],
+  "priceStats": {
+    "week52High": "8.00 EUR",
+    "week52Low": "5.68 EUR",
+    "oneYearChange": "-6.9%",
+    "threeYearChange": "+1.1%"
+  },
+  "summary": [
+    "Aspo Oyj (ASPO.HE, NASDAQ Helsinki) owns Telko, which distributes plastics, chemicals and lubricants with technical support, and ESL Shipping, which transports dry bulk cargo and raw materials for industrial customers. The share price was 6.28 EUR on 11 December 2026, while market capitalisation was EUR 197m and enterprise value was EUR 429m. In this Valuatum market report dated 11 December 2026, analysts' forecasts extend to 2028, when group sales are EUR 519m and operating profit is EUR 41m. The planned ESL Shipping separation on 31 December 2026 is central to how the two businesses will subsequently be assessed.",
+    "The 6.28 EUR share price is split between Telko at 7.94 EUR per share and Shipping at 5.75 EUR per share before debt and other claims. Telko represents 58% of the EUR 13.69 combined business value and is read at 10.1x 2028 operating profit of EUR 25m. Shipping represents 42% and is read at 11.3x 2028 operating profit of EUR 16m. Debt and other claims, less cash, subtract 7.41 EUR per share, or EUR 232m in total. Together, the businesses are priced at about 10.5x 2028 forecast operating profit, compared with industry medians of about 9x.",
+    "The above-median multiples reflect different operating characteristics rather than a single group-wide growth assumption. Shipping has long-term contracts covering 74% of sales in the first nine months of 2026 and an entirely ice-class fleet, while Telko retained 95% of customers over ten years and is expected to lift its margin from 6.3% in 2025 to about 8% in 2028. The reading will change with the demerger, four new ships entering service from the third quarter of 2027, Shipping cargo volumes, Telko sales of EUR 315m in 2028 and the planned EUR 1m reduction in group costs in 2027."
+  ],
+  "thesis": [
+    {
+      "num": "01",
+      "title": "Two forecast businesses",
+      "metric": "10.5x",
+      "text": "Telko and Shipping together account for the 6.28 EUR share price at about 10.5x 2028 forecast operating profit. Telko contributes 7.94 EUR per share on EUR 25m of forecast operating profit, while Shipping contributes 5.75 EUR per share on EUR 16m."
+    },
+    {
+      "num": "02",
+      "title": "Specific operating advantages",
+      "metric": "74%",
+      "text": "Shipping's long-term contracts covered 74% of sales in the first nine months of 2026 and its fleet is entirely ice-class. Telko retained 95% of customers over ten years and uses outsourced warehousing, supporting the distinct operating characteristics behind the above-median multiples."
+    },
+    {
+      "num": "03",
+      "title": "Separation and execution",
+      "metric": "31 Dec",
+      "text": "The ESL Shipping separation is planned for 31 December 2026, with four Green Handy ships entering service from the third quarter of 2027 through the first half of 2028. Telko's EUR 1m 2027 cost target and EUR 315m 2028 sales forecast are additional tests."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Telko",
+      "share": "7.94 EUR per share",
+      "economics": "10.1x 2028 operating profit · EUR 25m forecast operating profit · peers 8.7x median",
+      "text": "Telko distributes plastics, chemicals and lubricants to industrial manufacturers and other business customers, while also providing technical services. It had more than 8,000 customers in 18 countries on 24 November 2026, generated outside sales of EUR 285m in 2025 and reported net sales of EUR 300m for the twelve months to September 2026. The split assigns EUR 315m of 2028 sales and EUR 25m of operating profit, implying an 8% margin compared with a 6.3% adjusted operating margin on 2025 outside sales. The share price assigns Telko 7.94 EUR per share, or 58% of the EUR 13.69 combined value before debt and other claims, at 10.1x forecast operating profit. That is above the 8.7x industry median but below the 11.4x upper quartile. Customer retention, asset-light operations and a planned EUR 1m reduction in group costs support the premium, while the unproven margin increase limits the evidence."
+    },
+    {
+      "name": "Shipping",
+      "share": "5.75 EUR per share",
+      "economics": "11.3x 2028 operating profit · EUR 16m forecast operating profit · peers 9.5x median",
+      "text": "ESL Shipping carries dry bulk and other raw materials by sea for industrial customers, especially in the Nordic region. It carried 12.1 million tonnes and reported sales of EUR 184.6m in 2025; the split assigns EUR 204m of 2028 sales, 12.6 million tonnes and EUR 16m of operating profit. The 5.75 EUR per share allocation equals 42% of the EUR 13.69 combined business value before debt and other claims and implies 11.3x forecast operating profit. That is above the 9.5x industry median and below the 12.9x upper quartile. Long-term contracts represented 74% of sales in the first nine months of 2026, while the fleet is entirely ice-class and averages 13 years against a 19-year peer median. Four Green Handy ships costing EUR 186m are expected from the third quarter of 2027, making delivery and cargo volumes important to the multiple."
+    }
+  ],
+  "coreAnalysis": [
+    {
+      "heading": "What the price pays for",
+      "text": "The 6.28 EUR share price is not attributed to one operating engine. Telko accounts for 7.94 EUR per share and Shipping for 5.75 EUR per share, producing EUR 13.69 before EUR 7.41 per share of debt and other claims, less cash. The allocation assigns Telko EUR 25m of 2028 operating profit and Shipping EUR 16m, against group operating profit of EUR 41m. Telko therefore carries the larger share of the business value, at 58%, while Shipping contributes 42%. The combined reading is about 10.5x 2028 operating profit, compared with about 9x for the relevant industries. Telko's 10.1x multiple assumes an 8% operating margin on EUR 315m of 2028 sales, above its 6.3% adjusted margin on 2025 outside sales. Shipping's 11.3x multiple assumes an 8% margin on EUR 204m of sales, below its 8.9% comparable EBITA margin in 2025. The price therefore pays for different evidence: margin progress at Telko and contract-backed, better-protected utilisation at Shipping. The split is an explanation of the current share price, and its composition will change when the Shipping business is separately listed."
+    },
+    {
+      "heading": "Why the price is above peers",
+      "text": "Both business allocations sit above their industry medians, but the reasons differ. Shipping is read at 11.3x 2028 operating profit against a 9.5x marine-shipping median. Long-term contracts represented 74% of sales in the first nine months of 2026, reducing direct exposure to freight-rate swings, while the entirely ice-class fleet is distinctive among approximately ten Baltic Sea operators with large ice-class fleets. Its average fleet age is 13 years against a 19-year median for five leading competitors. Telko is read at 10.1x against an 8.7x chemicals-specialty median. It retained 95% of customers over ten years, operates in a fragmented market where the largest 25 chemical distributors hold only 23%, and uses outsourced warehousing. The premium also assumes Telko's operating margin rises from 6.3% in 2025 to about 8% in 2028. Evidence is incomplete: fewer than three listed peers are available for both businesses, so industry quartiles of 5.5x, 8.7x and 11.4x for Telko and 4.6x, 9.5x and 12.9x for Shipping substitute for a fuller peer set. Azelis's 51.2x EV/EBIT multiple is an unusual reference point rather than a clean median input."
+    },
+    {
+      "heading": "What to watch",
+      "text": "The first decisive event is the planned ESL Shipping demerger registration on 31 December 2026. A separately listed ESL Shipping Group Plc will be compared directly with shipping companies, while the remaining Aspo will be assessed mainly through Telko. The next operating test is Shipping's fleet expansion: four Green Handy ships represent a EUR 186m investment, with entry into service planned from the third quarter of 2027 through the first half of 2028. Delivery on time, cargo rising towards 13 million tonnes and sales reaching EUR 210m would support the higher operating outcome; delays or empty sailings would add cost before income. Cargo of 12.1 million tonnes would instead correspond to the lower outcome of EUR 196m sales and EUR 15m profit. Telko needs sales to move from EUR 300m for the twelve months to September 2026 towards EUR 315m in 2028, while its margin remains near 8%. Group costs of EUR 3.8m and a planned EUR 1m reduction in 2027 are another measurable test. Falling contract coverage, weak cargo, stalled Telko sales, or a margin returning towards 6.3% would weaken the operating evidence behind the current multiples."
+    }
+  ],
+  "risks": [
+    "Shipping utilisation and cargo shortfall (Shipping): weak demand or cargo remaining at 12.1 million tonnes would leave ships underused and could reduce the EUR 204m 2028 sales outcome, with annual tonnes carried as the early warning.",
+    "New-vessel delay (Shipping): late delivery of four Green Handy ships planned from the third quarter of 2027 could add costs before income and prevent cargo reaching 13 million tonnes, with delivery dates and utilisation as the early warning.",
+    "Telko margin reversal (Telko): a return from the forecast 8% 2028 operating margin towards the 6.3% 2025 margin would leave profit below the EUR 25m forecast, with comparable EBITA margin as the early warning.",
+    "Contract concentration (Shipping): the ten largest customers accounted for 77% of 2025 sales, so customer loss or lower contract coverage could weaken earnings protection, with the 74% long-term-contract share as the early warning.",
+    "Separation costs (Group): the ESL Shipping demerger may leave stand-alone costs in the remaining businesses and the listed shipping company, with reported 2027 overhead and post-separation profit as the early warning."
+  ],
+  "catalysts": [
+    "ESL Shipping demerger registration (near-term, Shipping): registration planned for 31 December 2026 would establish a separately listed company and reveal how a stand-alone shipping business is compared with peers.",
+    "Telko cost reduction (near-term, Telko): reducing group costs by about EUR 1m in 2027 from EUR 3.8m would show that management's stated efficiency target is being delivered.",
+    "Telko sales and margin progress (medium-term, Telko): sales moving from EUR 300m towards EUR 315m in 2028 while margin remains near 8% would support the forecast operating profit of EUR 25m.",
+    "Green Handy deliveries (medium-term, Shipping): four ships entering service from the third quarter of 2027 through the first half of 2028, with cargo approaching 13 million tonnes, would support EUR 210m sales and a 9% margin in the higher outcome.",
+    "Contract resilience (long-term, Shipping): a stable long-term-contract share after listing would show that earnings remain less exposed to freight-rate volatility than listed dry-bulk owners."
+  ],
+  "financials": {
+    "note": "All figures in EUR millions unless noted; per-share data in EUR.",
+    "incomeStatement": {
+      "columns": [
+        "2023 A",
+        "2024 A",
+        "2025 A",
+        "2026 E",
+        "2027 E",
+        "2028 E"
+      ],
+      "rows": [
+        {
+          "label": "Net Sales",
+          "values": [
+            "536",
+            "460",
+            "469",
+            "507",
+            "498",
+            "519"
+          ]
+        },
+        {
+          "label": "EBITDA",
+          "values": [
+            "59",
+            "51",
+            "59",
+            "49",
+            "57",
+            "61"
+          ]
+        },
+        {
+          "label": "EBITDA margin",
+          "values": [
+            "11.1%",
+            "11.1%",
+            "12.5%",
+            "9.7%",
+            "11.4%",
+            "11.8%"
+          ]
+        },
+        {
+          "label": "Depreciation",
+          "values": [
+            "-34",
+            "-37",
+            "-26",
+            "-21",
+            "-21",
+            "-21"
+          ]
+        },
+        {
+          "label": "Operating Profit (EBIT)",
+          "values": [
+            "26",
+            "14",
+            "33",
+            "29",
+            "35",
+            "41"
+          ]
+        },
+        {
+          "label": "EBIT margin",
+          "values": [
+            "4.8%",
+            "3.1%",
+            "7.0%",
+            "5.7%",
+            "7.1%",
+            "7.8%"
+          ]
+        },
+        {
+          "label": "Net financial items",
+          "values": [
+            "-9",
+            "-8",
+            "-7",
+            "10",
+            "-9",
+            "-5"
+          ]
+        },
+        {
+          "label": "Pre-tax Profit",
+          "values": [
+            "17",
+            "6",
+            "25",
+            "39",
+            "27",
+            "36"
+          ]
+        },
+        {
+          "label": "Net Earnings",
+          "values": [
+            "2",
+            "6",
+            "24",
+            "24",
+            "18",
+            "22"
+          ]
+        },
+        {
+          "label": "EPS",
+          "values": [
+            "0.1",
+            "0.2",
+            "0.8",
+            "0.8",
+            "0.6",
+            "0.7"
+          ]
+        },
+        {
+          "label": "DPS",
+          "values": [
+            "0.2",
+            "0.2",
+            "0.3",
+            "0.4",
+            "0.3",
+            "0.4"
+          ]
+        },
+        {
+          "label": "Payout ratio",
+          "values": [
+            "459.5%",
+            "93.8%",
+            "33.3%",
+            "57.5%",
+            "57.5%",
+            "57.5%"
+          ]
+        }
+      ]
+    },
+    "balanceSheet": {
+      "columns": [
+        "2023 A",
+        "2024 A",
+        "2025 A",
+        "2026 E",
+        "2027 E",
+        "2028 E"
+      ],
+      "rows": [
+        {
+          "label": "Tangible assets",
+          "values": [
+            "169",
+            "174",
+            "187",
+            "199",
+            "195",
+            "203"
+          ]
+        },
+        {
+          "label": "Intangibles",
+          "values": [
+            "13",
+            "39",
+            "31",
+            "34",
+            "33",
+            "35"
+          ]
+        },
+        {
+          "label": "Goodwill",
+          "values": [
+            "38",
+            "67",
+            "46",
+            "46",
+            "46",
+            "46"
+          ]
+        },
+        {
+          "label": "Other non-current assets",
+          "values": [
+            "24",
+            "21",
+            "15",
+            "2",
+            "2",
+            "2"
+          ]
+        },
+        {
+          "label": "Non-current assets",
+          "values": [
+            "245",
+            "301",
+            "280",
+            "281",
+            "277",
+            "287"
+          ]
+        },
+        {
+          "label": "Inventories",
+          "values": [
+            "59",
+            "84",
+            "61",
+            "76",
+            "74",
+            "77"
+          ]
+        },
+        {
+          "label": "Receivables",
+          "values": [
+            "74",
+            "90",
+            "121",
+            "137",
+            "136",
+            "139"
+          ]
+        },
+        {
+          "label": "Cash & equivalents",
+          "values": [
+            "31",
+            "36",
+            "50",
+            "49",
+            "49",
+            "51"
+          ]
+        },
+        {
+          "label": "Current assets",
+          "values": [
+            "164",
+            "210",
+            "233",
+            "262",
+            "259",
+            "267"
+          ]
+        },
+        {
+          "label": "Total Assets",
+          "values": [
+            "410",
+            "512",
+            "514",
+            "544",
+            "537",
+            "554"
+          ]
+        },
+        {
+          "label": "Equity",
+          "values": [
+            "140",
+            "189",
+            "164",
+            "180",
+            "184",
+            "195"
+          ]
+        },
+        {
+          "label": "Long-term debt",
+          "values": [
+            "139",
+            "192",
+            "194",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Short-term debt",
+          "values": [
+            "34",
+            "13",
+            "44",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Long-term liabilities",
+          "values": [
+            "140",
+            "202",
+            "194",
+            "122",
+            "117",
+            "119"
+          ]
+        },
+        {
+          "label": "Current liabilities",
+          "values": [
+            "100",
+            "88",
+            "131",
+            "218",
+            "212",
+            "216"
+          ]
+        },
+        {
+          "label": "Liabilities outside the model's subtotals",
+          "values": [
+            "30",
+            "34",
+            "25",
+            "24",
+            "24",
+            "24"
+          ]
+        },
+        {
+          "label": "Total liabilities & equity",
+          "values": [
+            "410",
+            "512",
+            "514",
+            "544",
+            "537",
+            "554"
+          ]
+        },
+        {
+          "label": "Other interest-bearing items in net debt",
+          "values": [
+            "23",
+            "20",
+            "13",
+            "12",
+            "12",
+            "12"
+          ]
+        },
+        {
+          "label": "Net debt",
+          "values": [
+            "165",
+            "188",
+            "201",
+            "207",
+            "198",
+            "199"
+          ]
+        },
+        {
+          "label": "Capital invested",
+          "values": [
+            "281",
+            "355",
+            "349",
+            "373",
+            "367",
+            "380"
+          ]
+        },
+        {
+          "label": "Equity ratio",
+          "values": [
+            "34.3%",
+            "36.9%",
+            "31.8%",
+            "33.0%",
+            "34.3%",
+            "35.2%"
+          ]
+        },
+        {
+          "label": "Gearing",
+          "values": [
+            "117.6%",
+            "99.6%",
+            "123.1%",
+            "115.5%",
+            "107.4%",
+            "101.9%"
+          ]
+        },
+        {
+          "label": "Net debt / EBITDA",
+          "values": [
+            "2.8x",
+            "3.7x",
+            "3.4x",
+            "4.2x",
+            "3.5x",
+            "3.2x"
+          ]
+        },
+        {
+          "label": "Current ratio",
+          "values": [
+            "1.6",
+            "2.4",
+            "1.8",
+            "1.2",
+            "1.2",
+            "1.2"
+          ]
+        }
+      ]
+    },
+    "cashFlow": {
+      "columns": [
+        "2023 A",
+        "2024 A",
+        "2025 A",
+        "2026 E",
+        "2027 E",
+        "2028 E"
+      ],
+      "rows": [
+        {
+          "label": "Cash from operations (Valuatum model)",
+          "values": [
+            "43",
+            "12",
+            "57",
+            "24",
+            "44",
+            "42"
+          ]
+        },
+        {
+          "label": "Operating cash flow (Valuatum calculation)",
+          "values": [
+            "65",
+            "23",
+            "56",
+            "17",
+            "50",
+            "46"
+          ]
+        },
+        {
+          "label": "Change in working capital",
+          "values": [
+            "-8",
+            "32",
+            "-3",
+            "21",
+            "-1",
+            "3"
+          ]
+        },
+        {
+          "label": "Gross capex",
+          "values": [
+            "15",
+            "83",
+            "1",
+            "35",
+            "17",
+            "30"
+          ]
+        },
+        {
+          "label": "Capex (ex. M&A)",
+          "values": [
+            "-15",
+            "-83",
+            "-1",
+            "-35",
+            "-17",
+            "-30"
+          ]
+        },
+        {
+          "label": "Cash after capex (CFO - gross capex)",
+          "values": [
+            "29",
+            "-71",
+            "56",
+            "-11",
+            "26",
+            "12"
+          ]
+        },
+        {
+          "label": "Free operating cash flow (Valuatum def.)",
+          "values": [
+            "52",
+            "-51",
+            "45",
+            "-17",
+            "33",
+            "16"
+          ]
+        },
+        {
+          "label": "Free cash flow to firm",
+          "values": [
+            "37",
+            "-48",
+            "50",
+            "-17",
+            "33",
+            "16"
+          ]
+        },
+        {
+          "label": "CF from financing",
+          "values": [
+            "4",
+            "79",
+            "-32",
+            "-3",
+            "-24",
+            "-7"
+          ]
+        },
+        {
+          "label": "Dividends paid",
+          "values": [
+            "-14",
+            "-8",
+            "-6",
+            "-8",
+            "-14",
+            "-10"
+          ]
+        },
+        {
+          "label": "Net change in cash",
+          "values": [
+            "32",
+            "8",
+            "24",
+            "-14",
+            "2",
+            "5"
+          ]
+        }
+      ]
+    },
+    "ratios": {
+      "columns": [
+        "2026E"
+      ],
+      "rows": [
+        {
+          "label": "P/E",
+          "values": [
+            "8.2x"
+          ]
+        },
+        {
+          "label": "EV/EBITDA",
+          "values": [
+            "8.7x"
+          ]
+        },
+        {
+          "label": "EV/EBIT",
+          "values": [
+            "15x"
+          ]
+        },
+        {
+          "label": "P/FCF",
+          "values": [
+            "—"
+          ]
+        },
+        {
+          "label": "P/BV",
+          "values": [
+            "1.2x"
+          ]
+        },
+        {
+          "label": "Dividend Yield",
+          "values": [
+            "7.0%"
+          ]
+        },
+        {
+          "label": "Net Debt / EBITDA",
+          "values": [
+            "4.2x"
+          ]
+        }
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "q": "What is Aspo Oyj's share price made of?",
+      "a": "The 6.28 EUR share price is allocated to Telko at 7.94 EUR per share and Shipping at 5.75 EUR per share before debt and other claims. The combined EUR 13.69 is reduced by 7.41 EUR per share for debt and other claims, less cash, leaving 6.28 EUR."
+    },
+    {
+      "q": "Why does Aspo Oyj trade above its industry peers?",
+      "a": "The split reads Telko at 10.1x and Shipping at 11.3x 2028 operating profit, against industry medians of 8.7x and 9.5x. Shipping has 74% long-term-contract coverage and an entirely ice-class fleet, while Telko retained 95% of customers over ten years and is expected to reach an 8% margin."
+    },
+    {
+      "q": "What do analysts forecast for Aspo Oyj's sales and profit?",
+      "a": "Analysts forecast group sales of EUR 519m and operating profit of EUR 41m in 2028, compared with EUR 469m of sales and EUR 33m of operating profit in 2025. The forecast includes Telko sales of EUR 315m and EUR 25m of operating profit, plus Shipping sales of EUR 204m and EUR 16m of operating profit."
+    },
+    {
+      "q": "What should Aspo Oyj investors watch?",
+      "a": "The main events are ESL Shipping's planned separation on 31 December 2026, delivery of four Green Handy ships from the third quarter of 2027, Telko's planned EUR 1m reduction in group costs in 2027, and progress towards Telko sales of EUR 315m and an 8% operating margin in 2028."
+    },
+    {
+      "q": "How does Valuatum's market report work?",
+      "a": "The method keeps analysts' forecasts to 2028, divides group forecasts between Telko and Shipping using reported segment results, compares each business with relevant peer multiples, and reads today's share price into one multiple for each business. Debt and other claims, less cash, are then deducted so the allocations add to 6.28 EUR per share."
+    }
+  ],
+  "sources": [
+    "Primary data: Valuatum market report on Aspo Oyj dated 11 December 2026 (6.28 EUR share price, Telko at 7.94 EUR per share and Shipping at 5.75 EUR per share before debt and other claims).",
+    "Competitor context: Telko is compared with Chemicals - Specialty industry quartiles of 5.5x, 8.7x and 11.4x, including Brenntag SE at 8.6x and Azelis Group N.V. at 51.2x; Shipping is compared with Marine Shipping industry quartiles of 4.6x, 9.5x and 12.9x, including Himalaya Shipping Ltd. at 14.2x. Fewer than three listed peers were available for each business, so industry quartiles substitute for a fuller peer set; Azelis's 51.2x multiple is an unusual qualified reference rather than a median input.",
+    "Market data: ASPO.HE at 6.28 EUR on 11 December 2026; analysts' 2028 forecasts of EUR 519m sales and EUR 41m operating profit, with Telko at EUR 315m sales and EUR 25m operating profit and Shipping at EUR 204m sales and EUR 16m operating profit; consensus price data from MarketScreener."
+  ]
+}
