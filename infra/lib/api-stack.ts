@@ -64,6 +64,9 @@ export class ApiStack extends Stack {
         SECRETS_SSM_PREFIX: config.secretsPrefix,
         SITE_URL: config.siteUrl,
         WORKER_FUNCTION_NAME: props.workerFunction.functionName,
+        // The fresh-report picker beyond Wisdom (server/global-search.js).
+        GLOBAL_SEARCH_ENABLED: this.node.tryGetContext('globalSearchEnabled') ?? String(config.globalSearchEnabled),
+        NEW_COMPANY_DAILY_CAP: String(config.newCompanyDailyCap),
         // The order page's text editor asks this API for the rendered report
         // (GET /api/orders/{id}/preview), which reads the job from the engine.
         // Rendering itself stays with the worker; this is a read.

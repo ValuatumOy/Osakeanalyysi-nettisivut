@@ -9,6 +9,13 @@
 // missing report periods into Trunk first (advanceGapFill). It replaced the
 // FMP import (FRESH_IMPORT_ENABLED), which is skipped while the gap fill is on.
 //
+// An order for a company Wisdom did not have (order.newCompany, from the global
+// search) takes the same path: the gap fill's request creates the company in
+// Trunk from order.isin, with five years of history, in as many rounds as the
+// collector needs (it says when positions remain). Such an order waits longer
+// (CREATE_MAX_WAIT_MS) and renders only once Wisdom has the company: then its
+// ticker becomes Trunk's, which is what the engine looks the company up by.
+//
 // A "+ Revisions" order also cycles DELIVERED ⇄ REVISING: a customer's
 // POST /revisions claims the order and stashes a free-text comment, the
 // worker submits it to the report engine's native revision endpoint
@@ -38,6 +45,7 @@ const engine = require('./engine-client');
 const email = require('./email');
 const fmp = require('./fmp-client');
 const collector = require('./collector-client');
+const paymentHold = require('./payment-hold');
 
 // Storage backends. In Lambda, CDK sets ORDERS_TABLE / REPORT_PDF_BUCKET →
 // DynamoDB orders + S3 catalog. The JSON-file orders module remains only for
@@ -97,6 +105,8 @@ const POLL_DELAY_MS = intEnv('RECONCILER_POLL_DELAY_MS', 20000);
 // Emit CloudWatch EMF metrics for failed/stuck orders; Lambda only.
 const EMIT_ORDER_METRICS = boolEnv('EMIT_ORDER_METRICS', false);
 const STUCK_AFTER_MINUTES = intEnv('ORDER_STUCK_AFTER_MINUTES', 30);
+// A new company's order is allowed its creation wait before it counts as stuck.
+const CREATE_STUCK_AFTER_MINUTES = intEnv('CREATE_STUCK_AFTER_MINUTES', Math.round(intEnv('CREATE_MAX_WAIT_MS', 3 * 60 * 60 * 1000) / 60000) + 30);
 const FRESH_IMPORT_ENABLED = boolEnv('FRESH_IMPORT_ENABLED', false);
 // Gap fill before rendering (server/collector-client.js): the collector imports
 // the company's missing report periods into Trunk and the render waits for it,
@@ -107,6 +117,13 @@ const FRESH_IMPORT_ENABLED = boolEnv('FRESH_IMPORT_ENABLED', false);
 const GAP_FILL_ENABLED = boolEnv('GAP_FILL_ENABLED', false);
 // Under the 30-minute OrdersStuck alarm (NEW/IMPORTING), with room for the render to start.
 const GAP_FILL_MAX_WAIT_MS = intEnv('GAP_FILL_MAX_WAIT_MS', 20 * 60 * 1000);
+// A new company's creation: the identity resolver may first have to verify its
+// ticker and industry (the collector waits for it, §17.18), and five years of
+// history arrive in more than one import group, so it gets longer than a gap fill.
+const CREATE_MAX_WAIT_MS = intEnv('CREATE_MAX_WAIT_MS', 3 * 60 * 60 * 1000);
+// Import groups one order may ask for: the collector caps a group's documents
+// and says when positions remain, and the order sends the request again.
+const GAP_FILL_MAX_ROUNDS = intEnv('GAP_FILL_MAX_ROUNDS', 4);
 // A deferred request (another import of the company is in flight) is sent again after this.
 const GAP_FILL_RESEND_MS = intEnv('GAP_FILL_RESEND_MS', 3 * 60 * 1000);
 // Trunk saves a delivered import asynchronously (the REST call answers 202);
@@ -201,6 +218,22 @@ async function fail(order, reason) {
   });
   console.warn('reconciler: order failed', { id: order.id, reason });
 
+  // An order charged on delivery is not charged at all: release the card hold.
+  let notCharged = false;
+  if (order.captureOnDelivery) {
+    try {
+      const outcome = await paymentHold.release(order.paymentIntentId);
+      await orders.update(order.id, { paymentHold: outcome, paymentHoldAt: new Date().toISOString() });
+      notCharged = outcome !== 'already_settled';
+    } catch (err) {
+      console.warn('reconciler: releasing the card hold failed:', err.message);
+      await email.reportError('reconciler: card hold not released', err, {
+        orderId: order.id, paymentIntentId: order.paymentIntentId, customer: order.email,
+        note: 'The order failed; release the authorization in the Stripe dashboard (it lapses by itself after 7 days).',
+      });
+    }
+  }
+
   let customerNotified = false;
   if (order.email) {
     try {
@@ -208,6 +241,7 @@ async function fail(order, reason) {
         company: order.companyName || order.ticker,
         ticker: order.ticker,
         orderUrl: (order.revisionsAllowed || 0) > 0 ? orderUrl(order) : null,
+        notCharged,
       });
       customerNotified = true;
     } catch (err) {
@@ -322,6 +356,23 @@ async function deliver(order, job) {
   await pdfStore.writeSidecar(pdfFileName, sidecar);
 
   const pdfUrl = `${PDF_BASE_URL}/${encodeURIComponent(pdfFileName)}`;
+
+  // Charged on delivery: capture the card hold now. The report goes out even
+  // if the capture fails (an expired authorization is the business's loss, not
+  // the buyer's); the admin is told to collect it.
+  if (order.captureOnDelivery && !order.paymentHold) {
+    try {
+      const outcome = await paymentHold.capture(order.paymentIntentId);
+      await orders.update(order.id, { paymentHold: outcome, paymentHoldAt: new Date().toISOString() });
+    } catch (err) {
+      console.warn('reconciler: capturing the card hold failed:', err.message);
+      await orders.update(order.id, { paymentHold: 'capture_failed', paymentHoldAt: new Date().toISOString() });
+      await email.reportError('reconciler: payment not captured', err, {
+        orderId: order.id, paymentIntentId: order.paymentIntentId, customer: order.email,
+        note: 'The report was delivered, but the card hold could not be captured. Collect the payment by hand.',
+      });
+    }
+  }
 
   if (!order.email) {
     console.warn('reconciler: delivered PDF but order has no email', { id: order.id, pdfFileName });
@@ -641,10 +692,12 @@ function pollWindowDeadline() {
 //   UNAVAILABLE      nothing could be imported (no documents found, the run failed, ...)
 //   TIMEOUT          still running after GAP_FILL_MAX_WAIT_MS
 //   NO_ISIN          Wisdom has no company with the order's ticker and an ISIN
+//                    (a new company's order carries its ISIN and never ends here)
 //   NOT_CONFIGURED   the COLLECTOR_* env vars are missing
-// order.gapFill keeps the working state: isin, name, startedAt (first request),
-// requestedAt (latest request, re-sent while deferred), state, detail, groups,
-// settleUntil, finishedAt.
+// order.gapFill keeps the working state: isin, name, ticker (a new company's
+// candidate), startedAt (first request), requestedAt (latest request, re-sent
+// while deferred or while positions remain), rounds, doneGroups (earlier
+// rounds'), state, detail, groups, settleUntil, finishedAt.
 const GAP_FILL_OK = new Set(['IMPORTED', 'NOTHING_MISSING']);
 
 // Advances the gap fill of a NEW/IMPORTING order. Returns true once it has an
@@ -677,7 +730,9 @@ async function advanceGapFill(order) {
         company: order.companyName,
         ticker: order.ticker,
         isin: gap.isin,
-        note: 'The report is rendered anyway, from the model as it is in Trunk; it may be built on old figures.',
+        note: order.newCompany
+          ? 'A company Wisdom did not have: the order renders only if Wisdom has the company now, else it fails.'
+          : 'The report is rendered anyway, from the model as it is in Trunk; it may be built on old figures.',
       });
     }
     return true;
@@ -685,12 +740,21 @@ async function advanceGapFill(order) {
 
   if (!collector.isConfigured()) return finish('NOT_CONFIGURED', 'COLLECTOR_* env vars are not set');
 
+  // Groups of earlier rounds (doneGroups) stay listed beside the current request's.
+  const allGroups = result => [...(gap.doneGroups || []), ...(result.groups || [])];
+  const entry = () => ({ isin: gap.isin, name: gap.name, ...(gap.ticker ? { ticker: gap.ticker } : {}) });
   if (!gap.startedAt) {
-    const company = await collector.resolveCompany(order.ticker);
+    // A new company's order brings its ISIN (and the listing as a candidate
+    // ticker); any other order finds its ISIN in Wisdom by the ticker.
+    const company = order.newCompany && order.isin
+      ? { isin: order.isin, name: order.companyName || '', ticker: order.ticker || '' }
+      : await collector.resolveCompany(order.ticker);
     if (!company) return finish('NO_ISIN', `Wisdom has no company with ticker ${order.ticker} and a valid ISIN`);
-    const requestedAt = await collector.requestGapFill(company);
-    await save({ isin: company.isin, name: company.name, startedAt: requestedAt, requestedAt, state: 'waiting', resends: 0 });
+    Object.assign(gap, { isin: company.isin, name: company.name, ...(company.ticker ? { ticker: company.ticker } : {}) });
+    const requestedAt = await collector.requestGapFill(entry());
+    await save({ startedAt: requestedAt, requestedAt, state: 'waiting', resends: 0, rounds: 1 });
   }
+  const maxWaitMs = order.newCompany ? CREATE_MAX_WAIT_MS : GAP_FILL_MAX_WAIT_MS;
 
   const windowDeadline = pollWindowDeadline();
   for (;;) {
@@ -699,9 +763,17 @@ async function advanceGapFill(order) {
       if (now >= Date.parse(gap.settleUntil)) return finish(gap.partial ? 'PARTIAL' : 'IMPORTED', gap.detail);
     } else {
       const result = await collector.checkGapFill(gap.isin, gap.requestedAt, now);
+      if (result.state === 'imported' && result.more && (gap.rounds || 1) < GAP_FILL_MAX_ROUNDS) {
+        // The group is in Trunk but the collector has more positions than one
+        // group carries (a new company's history): ask for the next group.
+        const requestedAt = await collector.requestGapFill(entry());
+        const doneGroups = [...(gap.doneGroups || []), ...(result.groups || [])];
+        await save({ requestedAt, state: 'running', detail: result.detail, rounds: (gap.rounds || 1) + 1, doneGroups, groups: doneGroups });
+        continue;
+      }
       if (result.state === 'imported') {
         await save({
-          state: result.state, detail: result.detail, groups: result.groups,
+          state: result.state, detail: result.detail, groups: allGroups(result),
           ...(result.partial ? { partial: true, notImported: result.notImported || [] } : {}),
           settleUntil: new Date(now + GAP_FILL_SETTLE_MS).toISOString(),
         });
@@ -713,13 +785,13 @@ async function advanceGapFill(order) {
         // Another import of this company (often the collector's own import of a
         // just-published report) is in flight; ask again so that our request
         // plans against what it delivered.
-        const requestedAt = await collector.requestGapFill({ isin: gap.isin, name: gap.name });
+        const requestedAt = await collector.requestGapFill(entry());
         await save({ requestedAt, state: 'deferred', detail: result.detail, resends: (gap.resends || 0) + 1 });
       } else if (result.state !== gap.state || result.detail !== gap.detail) {
-        await save({ state: result.state, detail: result.detail || '', groups: result.groups });
+        await save({ state: result.state, detail: result.detail || '', groups: allGroups(result) });
       }
-      if (now - Date.parse(gap.startedAt) >= GAP_FILL_MAX_WAIT_MS) {
-        return finish('TIMEOUT', `still ${gap.state} after ${Math.round(GAP_FILL_MAX_WAIT_MS / 60000)} min: ${gap.detail}`);
+      if (now - Date.parse(gap.startedAt) >= maxWaitMs) {
+        return finish('TIMEOUT', `still ${gap.state} after ${Math.round(maxWaitMs / 60000)} min: ${gap.detail}`);
       }
     }
 
@@ -729,6 +801,28 @@ async function advanceGapFill(order) {
     if (Date.now() + delay >= windowDeadline) return false;
     await new Promise(resolve => setTimeout(resolve, delay));
   }
+}
+
+// After a new company's gap fill: the company Trunk now holds under the order's
+// ISIN, whose ticker the engine looks it up by (the collector may have verified
+// another listing than the one the buyer picked). No company means the creation
+// did not happen, and there is nothing to render: the order fails (and, charged
+// on delivery, is not charged). Returns the updated order, or null after fail().
+// A Wisdom error throws: transient, retried on the next sweep.
+async function adoptCreatedCompany(order) {
+  const company = await collector.resolveByIsin(order.isin);
+  if (!company) {
+    const gap = order.gapFill || {};
+    await fail(order, `the company was not created in Wisdom from ISIN ${order.isin} `
+      + `(gap fill ${order.gapFillStatus || 'not run'}${gap.detail ? `: ${gap.detail}` : ''})`);
+    return null;
+  }
+  if (company.ticker !== order.ticker) {
+    await orders.update(order.id, { ticker: company.ticker, requestedTicker: order.ticker });
+    console.log('reconciler: new company created', { id: order.id, isin: order.isin, ticker: company.ticker, requested: order.ticker });
+    return { ...order, ticker: company.ticker, requestedTicker: order.ticker };
+  }
+  return order;
 }
 
 // Advance one order by one step. Throwing signals a TRANSIENT error (network,
@@ -747,12 +841,13 @@ async function advance(order) {
   }
 
   if (order.status === orders.STATUS.NEW || order.status === orders.STATUS.IMPORTING) {
-    if (!order.ticker) return fail(order, 'no ticker resolved for this order');
+    if (!order.ticker && !(order.newCompany && order.isin)) return fail(order, 'no ticker resolved for this order');
 
     // Gap fill before rendering (flag-gated); returns false while it is still running.
     if (GAP_FILL_ENABLED && order.gapFillStatus == null) {
       const finished = await advanceGapFill(order);
       if (!finished) return;
+      order = (await orders.get(order.id)) || order;
     } else if (FRESH_IMPORT_ENABLED && !GAP_FILL_ENABLED && order.importStatus == null) {
       // Optional fresh FMP import before rendering (Task E, flag-gated).
       await orders.update(order.id, { status: orders.STATUS.IMPORTING });
@@ -767,6 +862,12 @@ async function advance(order) {
         return;
       }
       await orders.update(order.id, { importStatus: outcome.status }); // SUCCESS | SKIPPED
+    }
+
+    // A new company renders only once Wisdom has it, under Trunk's ticker.
+    if (order.newCompany) {
+      order = await adoptCreatedCompany(order);
+      if (!order) return;
     }
 
     const fid = ENGINE_FID_BY_TICKER[order.ticker];
@@ -877,9 +978,10 @@ function emitOrderMetrics(allOrders, now = new Date()) {
     order.status === orders.STATUS.FAILED &&
     (Date.parse(order.updatedAt) || 0) >= dayAgo,
   ).length;
+  const createStuckCutoff = now.getTime() - CREATE_STUCK_AFTER_MINUTES * 60 * 1000;
   const stuck = allOrders.filter(order =>
     (order.status === orders.STATUS.NEW || order.status === orders.STATUS.IMPORTING) &&
-    (Date.parse(order.createdAt) || 0) <= stuckCutoff,
+    (Date.parse(order.createdAt) || 0) <= (order.newCompany ? createStuckCutoff : stuckCutoff),
   ).length;
 
   console.log(JSON.stringify({
@@ -994,7 +1096,7 @@ function start() {
 }
 
 module.exports = {
-  start, tick, advance,
+  start, tick, advance, emitOrderMetrics,
   deliver, fail,
   deliverRevision, failRevision,
   companyToken, deriveExchange, deriveCountry,

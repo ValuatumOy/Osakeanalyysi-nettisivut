@@ -25,8 +25,20 @@
 //     pdf-dataimport-equity-import-groups-<env> says when it has been
 //     processed and delivered to Trunk.
 //
-// The ticker is not sent: a gap fill needs only the ISIN, and the collector
-// refuses an entry whose ticker is not in Yahoo form (e.g. BRK.B).
+// The ticker is not sent for a company Trunk has: a gap fill needs only the
+// ISIN, and the collector refuses an entry whose ticker is not in Yahoo form
+// (e.g. BRK.B). For a company Trunk does not have yet (an order from the global
+// search, server/global-search.js) the same request creates it (§17.7: the
+// collector routes an ISIN with no Trunk company to creation), and the chosen
+// listing goes along as a candidate ticker, which the collector's identity
+// resolver checks against the ISIN before using (§17.15, "Requested identity").
+//
+// A creation can wait for the identity resolver (request_status "waiting",
+// §17.18): the collector resumes it by itself and writes a new REQ# row for the
+// resumed run, so checkGapFill follows a waiting row to the rows after it. A
+// creation is also bigger than one import group (five years plus quarters): a
+// submitted request says when positions remain, and the caller sends it again
+// once the group is delivered (`more`).
 
 // The AWS SDK is required lazily, as in server/aws/clients.js, so loading this
 // module never needs it (the local Express server runs without the SDK).
@@ -81,9 +93,40 @@ async function resolveCompany(ticker) {
   };
 }
 
-function payloadFor({ isin, name }) {
-  const entry = name ? { isin, name } : { isin };
+// A ticker the collector accepts as a candidate: STEM[.SUFFIX] in Yahoo form.
+const YAHOO_TICKER_RE = /^[A-Z0-9][A-Z0-9-]*(\.[A-Z]{1,4})?$/;
+
+function payloadFor({ isin, name, ticker }) {
+  const entry = { isin };
+  if (name) entry.name = name;
+  const candidate = String(ticker || '').trim().toUpperCase();
+  // A suffix on a US ISIN is refused by the collector, so a US listing goes bare.
+  if (candidate && YAHOO_TICKER_RE.test(candidate) && !(isin.startsWith('US') && candidate.includes('.'))) {
+    entry.ticker = candidate;
+  }
   return { backfill: { companies: [entry] }, scope: { enable: [isin] } };
+}
+
+// Trunk's company for an ISIN, once the gap fill has created it: { ticker, name }
+// of the company the engine will render (a `ValuatumData` model wins, as in
+// resolveCompany), or null while Wisdom has none.
+async function resolveByIsin(isin) {
+  const wanted = String(isin || '').trim().toUpperCase();
+  if (!ISIN_RE.test(wanted)) return null;
+  // The Trunk the stage's collector lane writes to: Wisdom unless TRUNK_REST_BASE
+  // names another (the test stage: trunkdev, with its own TRUNK_API_TOKEN).
+  const target = process.env.TRUNK_REST_BASE
+    ? { base: process.env.TRUNK_REST_BASE, token: process.env.TRUNK_API_TOKEN }
+    : {};
+  const rows = (await fetchWisdom('code', wanted, target))
+    .filter(row => String(row.companyCode || '').trim().toUpperCase() === wanted)
+    .filter(row => String(row.ticker || '').trim());
+  if (rows.length === 0) return null;
+  const preferred = rows.find(row => (row.models || []).some(m => m.analystName === 'ValuatumData')) || rows[0];
+  return {
+    ticker: String(preferred.ticker).trim().toUpperCase(),
+    name: String(preferred.companyName || '').trim(),
+  };
 }
 
 // Starts a gap fill. Returns the ISO time taken just before the invoke; the
@@ -105,7 +148,9 @@ async function requestGapFill(company) {
 
 // This request's REQ# row: the earliest execute-mode row that started no more
 // than CLOCK_SKEW_MS before the invoke. Null until the importer has picked the
-// request up (it may be busy with a scheduled run first).
+// request up (it may be busy with a scheduled run first). A row that ended
+// `waiting` is followed to the next one: the collector resumes the request in a
+// run of its own, which writes a new row (§17.18).
 async function readRequest(isin, requestedAt) {
   const { QueryCommand } = require('@aws-sdk/lib-dynamodb');
   const { dynamo } = require('./aws/clients');
@@ -118,7 +163,9 @@ async function readRequest(isin, requestedAt) {
   const rows = (res.Items || [])
     .filter(row => (row.run_mode || 'execute') === 'execute')
     .sort((a, b) => String(a.sk).localeCompare(String(b.sk)));
-  return rows[0] || null;
+  let at = 0;
+  while (rows[at] && rows[at].request_status === 'waiting' && rows[at + 1]) at += 1;
+  return rows[at] || null;
 }
 
 async function readGroup(importGroupId) {
@@ -171,10 +218,13 @@ function groupOutcome(group) {
 
 // The state of the gap fill started at `requestedAt`:
 //   waiting         no request row yet (the importer has not started it)
+//   resolving       the collector waits for its identity resolver (a new company's
+//                   verified ticker, industry or fiscal year end) and resumes by itself
 //   running         the importer is planning or fetching
 //   importing       groups submitted, not all finished
 //   imported        every group finished and at least one was delivered to Trunk;
-//                   `partial: true` (+ `notImported` periods) when not everything planned got in
+//                   `partial: true` (+ `notImported` periods) when not everything planned got in;
+//                   `more: true` when positions remain beyond this group (send the request again)
 //   nothing_missing Trunk already has every period the planner targets
 //   deferred        another import of the company is in flight; re-send later
 //   unavailable     nothing could be imported (no documents, skipped, failed, ...)
@@ -192,6 +242,7 @@ async function checkGapFill(isin, requestedAt, now = Date.now()) {
     }
     return { state: 'running', detail };
   }
+  if (status === 'waiting') return { state: 'resolving', detail };
   if (NOTHING_MISSING.has(status)) return { state: 'nothing_missing', detail };
   if (status === 'deferred') return { state: 'deferred', detail };
   if (status === 'submitted') {
@@ -204,8 +255,9 @@ async function checkGapFill(isin, requestedAt, now = Date.now()) {
     // not submit (e.g. it rejected the PDF it found), or a group failed.
     const planned = Number(request.documents_planned);
     const submitted = Number(request.documents_submitted);
+    const more = Number(request.documents_left) > 0 || /more positions remain/i.test(detail);
     const partial = (planned > submitted) || outcomes.includes('failed');
-    if (!partial) return { state: 'imported', detail, groups };
+    if (!partial) return { state: 'imported', detail, groups, ...(more ? { more: true } : {}) };
     let notImported = [];
     try {
       notImported = await readNotImported(isin, request.started_at);
@@ -213,7 +265,7 @@ async function checkGapFill(isin, requestedAt, now = Date.now()) {
       // Still partial; the alert only goes without the list of periods.
       console.warn('collector-client: could not list the periods not imported:', err.message);
     }
-    return { state: 'imported', detail, groups, partial: true, notImported };
+    return { state: 'imported', detail, groups, partial: true, notImported, ...(more ? { more: true } : {}) };
   }
   if (NOT_FILLABLE.has(status)) return { state: 'unavailable', detail: `${status}: ${detail}` };
   // A status this client does not know (a newer collector): do not wait on it.
@@ -221,7 +273,7 @@ async function checkGapFill(isin, requestedAt, now = Date.now()) {
 }
 
 module.exports = {
-  isConfigured, resolveCompany, requestGapFill, checkGapFill,
+  isConfigured, resolveCompany, resolveByIsin, requestGapFill, checkGapFill,
   // for tests
   payloadFor, groupOutcome, positionLabel,
 };

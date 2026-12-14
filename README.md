@@ -165,6 +165,9 @@ The ones worth knowing:
 | `WISDOM_API_TOKEN` | Server-side token for company search and the page generator. |
 | `PDF_ENGINE_URL` + `AWS_INVOKER_*` | pdf-report-engine Function URL and the keys used to SigV4-sign calls to it. |
 | `GAP_FILL_ENABLED`, `FRESH_IMPORT_ENABLED`, `RESALE_ENABLED`, `REAPER_DRY_RUN` | Feature flags for the gap fill before rendering (`COLLECTOR_*` name the collector lane), the old FMP import step (off in prod; skipped when the gap fill is on), resale of generated reports, and the reaper's safety mode. |
+| `GLOBAL_SEARCH_ENABLED` + `FMP_API_KEY` (SSM `fmp-api-key`), `NEW_COMPANY_DAILY_CAP` | API Lambda: the fresh-report picker also offers listed companies Wisdom does not have (`server/global-search.js`), at most this many new-company orders per 24 h. CDK default: on in test, off in prod. |
+| `NEW_COMPANY_MANUAL_CAPTURE` | Vercel: charge a new-company order only on delivery (Stripe manual capture; no invoice, Stripe refuses one with manual capture). Off by default. |
+| `CREATE_MAX_WAIT_MS`, `GAP_FILL_MAX_ROUNDS`, `TRUNK_REST_BASE` (+ SSM `trunk-api-token`) | Worker: how long a new company's creation may take (3 h), how many import groups one order asks for (4), and the Trunk a created company is read back from (trunkdev on test; Wisdom when unset). |
 | `REPORT_VISIBLE_AFTER_DAYS`, `REPORT_FREE_*` | Catalog visibility and free-rotation rules. |
 
 In AWS, secrets come from SSM Parameter Store (`/aiequityreports/<stage>/…`),
@@ -213,9 +216,15 @@ the week's selection with a conditional put for the repeat-cooldown history.
 
 ### Fresh report (generated on demand)
 
-1. The company picker calls `/api/search-companies` (Wisdom proxy).
-2. `api/create-fresh-checkout.js` creates a Checkout Session carrying the
-   company, ticker and email in metadata.
+1. The company picker calls `/api/search-companies`: Wisdom's companies, and
+   with `GLOBAL_SEARCH_ENABLED` any other listed company, found through FMP and
+   offered on its home-market ordinary share (`server/global-search.js`). The
+   buyer sees one list; the ISIN and whether Wisdom has the company stay
+   server-side.
+2. `api/create-fresh-checkout.js` re-runs the search for the chosen ticker and
+   creates a Checkout Session carrying the company, ticker and email in
+   metadata, plus `newCompany` + `isin` for a company Wisdom does not have
+   (and `captureOnDelivery` with `NEW_COMPANY_MANUAL_CAPTURE`).
 3. The webhook posts the order to the backend, which enqueues it and
    async-invokes the worker.
 4. The reconciler walks the state machine:
@@ -234,7 +243,18 @@ the week's selection with a conditional put for the repeat-cooldown history.
    were imported but the collector left planned ones out (e.g. it rejected the
    PDF it found), and the email lists them. Before 29 October 2026 this step was
    the FMP import (`FRESH_IMPORT_ENABLED`), which now would duplicate models in
-   Wisdom. `RENDERING`
+   Wisdom.
+
+   A **new company** (`order.newCompany`) goes through the same step: the
+   request carries its ISIN and the chosen listing as a candidate ticker, and
+   the collector creates the company in Trunk with five years of history
+   (wisdom-data-collector `docs/report-import.md` §17.7, §17.15). It may wait
+   for the collector's identity resolver (`resolving`), and its history comes in
+   more than one import group, so the order sends the request again while the
+   collector says positions remain (`GAP_FILL_MAX_ROUNDS`), within
+   `CREATE_MAX_WAIT_MS` (3 h). It renders only once Wisdom has the company under
+   the ISIN, under Trunk's ticker; otherwise it fails (and a held card is
+   released, never charged). `RENDERING`
    submits the job to pdf-report-engine and polls it (~20 s inside one
    invocation, then across sweeps, bounded by `RECONCILER_MAX_POLLS`).
 5. Delivery uploads the PDF and a sidecar to S3 and emails the buyer. The new

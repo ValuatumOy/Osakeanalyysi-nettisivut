@@ -1,5 +1,5 @@
 const { reportError } = require('../server/email');
-const { searchCompaniesUpstream } = require('../server/company-search-upstream');
+const { searchCompaniesUpstream, toBrowserCompany } = require('../server/company-search-upstream');
 
 module.exports = async (req, res) => {
   if (req.method !== 'GET') return res.status(405).end();
@@ -10,7 +10,7 @@ module.exports = async (req, res) => {
   }
 
   try {
-    const results = await searchCompaniesUpstream(query);
+    const results = (await searchCompaniesUpstream(query)).map(toBrowserCompany);
     res.setHeader('Cache-Control', 's-maxage=60, stale-while-revalidate=300');
     return res.status(200).json({ query, results });
   } catch (error) {

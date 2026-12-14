@@ -76,10 +76,22 @@ function siteUrl() {
 }
 
 // A checkout session counts as done when it was paid, or when a promotion
-// code brought the total to zero.
+// code brought the total to zero. A session charged only on delivery
+// (captureOnDelivery, manual capture) is done once the card is authorized:
+// Stripe completes it with payment_status "unpaid" and the reconciler captures
+// the PaymentIntent when the report goes out.
 function isCompletedCheckout(session) {
   return session?.payment_status === 'paid'
-    || (session?.status === 'complete' && session?.payment_status === 'no_payment_required' && session?.amount_total === 0);
+    || (session?.status === 'complete' && session?.payment_status === 'no_payment_required' && session?.amount_total === 0)
+    || (session?.status === 'complete' && session?.payment_status === 'unpaid' && session?.metadata?.captureOnDelivery === 'true');
+}
+
+// NEW_COMPANY_MANUAL_CAPTURE: charge an order for a company Wisdom does not
+// have yet only when its report is delivered. Off by default because Stripe
+// refuses invoice_creation with manual capture, so such an order gets a
+// receipt but no invoice with the VAT breakdown.
+function manualCaptureForNewCompanies() {
+  return /^(1|true|yes|on)$/i.test(process.env.NEW_COMPANY_MANUAL_CAPTURE || '');
 }
 
 // The durable, emailable page for an order that carries revisions. The
@@ -209,9 +221,8 @@ async function createFreshReportCheckout(stripe, order = {}) {
   if (!requestedCompany) throw new CheckoutError(400, 'Company name required');
   const ticker = String(order.ticker || '').trim().toUpperCase();
   if (!ticker) throw new CheckoutError(400, 'Select a company from the search results before ordering.');
-  if (!isCoveredTicker(ticker)) {
-    throw new CheckoutError(400, 'Fresh reports are not available for this listing yet. You can request coverage on the reports page.');
-  }
+  // The search decides what can be ordered: with global search on (the API
+  // marks its rows `orderable`) any listed company, otherwise the covered venues.
   let match;
   try {
     const results = await searchCompaniesUpstream(ticker);
@@ -225,8 +236,14 @@ async function createFreshReportCheckout(stripe, order = {}) {
   } catch {
     throw new CheckoutError(503, 'Company lookup is temporarily unavailable. Please try again shortly.');
   }
-  if (!match) throw new CheckoutError(400, 'This listing is not covered for fresh reports. Select a company from the search results or request coverage.');
+  if (!match || !(match.orderable || isCoveredTicker(ticker))) {
+    throw new CheckoutError(400, 'This listing is not covered for fresh reports. Select a company from the search results or request coverage.');
+  }
   const company = match.companyName;
+  // A company Wisdom does not have yet: the order's gap fill creates it in
+  // Trunk from this ISIN, which the server-side search supplied (never the browser).
+  const newCompany = Boolean(match.newCompany && match.isin);
+  const captureOnDelivery = newCompany && manualCaptureForNewCompanies();
   const withRevisions = Boolean(order.withRevisions);
   const pricing = await getStripePricing(stripe, withRevisions ? 'fresh-revisions' : 'fresh', { bypassCache: true });
   const included = withRevisions ? includedRevisions(pricing) : 0;
@@ -236,19 +253,23 @@ async function createFreshReportCheckout(stripe, order = {}) {
     line_items: [lineItem(pricing, freshReportCopy(company, ticker, withRevisions, included))],
     mode: 'payment',
     allow_promotion_codes: true,
-    ...taxParams(),
+    // Stripe refuses invoice_creation together with manual capture.
+    ...taxParams({ invoice: !captureOnDelivery }),
+    ...(captureOnDelivery ? { payment_intent_data: { capture_method: 'manual' } } : {}),
     customer_email: order.email || undefined,
     metadata: {
       site: SITE_TAG,
       isFresh: 'true',
       company,
       ticker,
-      exchange: order.exchange || '',
+      exchange: order.exchange || match.exchange || '',
       customerEmail: order.email || '',
       purpose: order.purpose || '',
       source: order.source || '',
       withRevisions: withRevisions ? 'true' : 'false',
       revisionsAllowed: String(included),
+      ...(newCompany ? { newCompany: 'true', isin: match.isin } : {}),
+      ...(captureOnDelivery ? { captureOnDelivery: 'true' } : {}),
     },
     success_url: `${siteUrl()}/checkout/success.html?session_id={CHECKOUT_SESSION_ID}&type=fresh`,
     // Abandoning the checkout returns to the page the order was started from —
