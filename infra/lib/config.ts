@@ -81,8 +81,8 @@ export interface StageConfig {
   /**
    * GLOBAL_SEARCH_ENABLED default for the API (context `globalSearchEnabled`
    * overrides): the fresh-report picker also offers listed companies Wisdom
-   * does not have, found through FMP (server/global-search.js, SSM
-   * `fmp-api-key`), which the order's gap fill creates in Trunk.
+   * does not have, found through the collector's `company-lookup` Lambda
+   * (server/global-search.js), which the order's gap fill creates in Trunk.
    */
   globalSearchEnabled: boolean;
   /** NEW_COMPANY_DAILY_CAP for the API: new-company orders per rolling 24 h. */

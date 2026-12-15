@@ -11,7 +11,7 @@
 
 const { getStripePricing, includedRevisions } = require('./stripe-pricing');
 const { isCoveredTicker } = require('./search');
-const { searchCompaniesUpstream } = require('./company-search-upstream');
+const { searchCompaniesUpstream, resolveForOrder } = require('./company-search-upstream');
 
 const MAX_EXTRA_ROUNDS = 10;
 
@@ -216,10 +216,14 @@ function freshReportCopy(company, ticker, withRevisions, included) {
 }
 
 // A report generated on demand for a company, with or without revisions.
+// How long the checkout waits for a new company's ISIN. The order form asks for
+// it as soon as a company is picked, so this is rarely used.
+const ISIN_WAIT_MS = Number.parseInt(process.env.ISIN_WAIT_MS || '25000', 10);
+
 async function createFreshReportCheckout(stripe, order = {}) {
   const requestedCompany = String(order.company || '').trim();
   if (!requestedCompany) throw new CheckoutError(400, 'Company name required');
-  const ticker = String(order.ticker || '').trim().toUpperCase();
+  let ticker = String(order.ticker || '').trim().toUpperCase();
   if (!ticker) throw new CheckoutError(400, 'Select a company from the search results before ordering.');
   // The search decides what can be ordered: with global search on (the API
   // marks its rows `orderable`) any listed company, otherwise the covered venues.
@@ -239,9 +243,26 @@ async function createFreshReportCheckout(stripe, order = {}) {
   if (!match || !(match.orderable || isCoveredTicker(ticker))) {
     throw new CheckoutError(400, 'This listing is not covered for fresh reports. Select a company from the search results or request coverage.');
   }
-  const company = match.companyName;
   // A company Wisdom does not have yet: the order's gap fill creates it in
-  // Trunk from this ISIN, which the server-side search supplied (never the browser).
+  // Trunk from its ISIN, which the API looks up (never the browser). No ISIN,
+  // no sale: the order could not be delivered.
+  if (match.newCompany) {
+    let answer;
+    try {
+      answer = await resolveForOrder(ticker, match.companyName, { waitMs: ISIN_WAIT_MS });
+    } catch {
+      answer = { status: 'pending' };
+    }
+    if (answer.status === 'pending') {
+      throw new CheckoutError(503, 'We are still looking this company up. Please try again in a minute.');
+    }
+    if (answer.status !== 'ready' || !answer.company) {
+      throw new CheckoutError(400, 'We cannot offer a report on this company yet. Please request coverage instead.');
+    }
+    match = answer.company;
+    ticker = match.ticker.toUpperCase();
+  }
+  const company = match.companyName;
   const newCompany = Boolean(match.newCompany && match.isin);
   const captureOnDelivery = newCompany && manualCaptureForNewCompanies();
   const withRevisions = Boolean(order.withRevisions);

@@ -19,9 +19,17 @@ function fakeStripe() {
   };
 }
 
-function upstreamReturns(rows, t) {
+// The API: /api/search-companies returns `rows` without ISINs, and
+// /api/company-order answers for a picked company (by default: ready, as listed).
+function upstreamReturns(rows, t, order) {
   const originalFetch = global.fetch;
-  global.fetch = async () => ({ ok: true, status: 200, async json() { return { results: rows }; } });
+  const listed = rows.map(({ isin, ...row }) => row);
+  global.fetch = async (url) => ({
+    ok: true, status: 200,
+    async json() {
+      return String(url).includes('/api/company-order') ? (order || { status: 'ready', company: rows[0] }) : { results: listed };
+    },
+  });
   t.after(() => { global.fetch = originalFetch; });
 }
 
@@ -106,4 +114,23 @@ test('the browser sees neither the ISIN nor whether Wisdom has the company', () 
   assert.deepEqual(toBrowserCompany({ ...TOYOTA, industry: 'Auto' }), {
     companyName: 'Toyota Motor Corp.', ticker: '7203.T', exchange: 'Tokyo Stock Exchange', industry: 'Auto',
   });
+});
+
+test('no confirmed ISIN, no sale', async (t) => {
+  upstreamReturns([TOYOTA], t, { status: 'unavailable' });
+  const stripe = fakeStripe();
+  await assert.rejects(
+    () => createFreshReportCheckout(stripe, { company: 'Toyota', ticker: '7203.T' }),
+    (err) => err instanceof CheckoutError && err.status === 400 && /request coverage/.test(err.message),
+  );
+  assert.equal(stripe.created.length, 0);
+});
+
+test('a company Wisdom has under the ISIN is ordered as Wisdom\'s, not created', async (t) => {
+  upstreamReturns([TOYOTA], t, { status: 'ready', company: { companyName: 'Toyota Motor', ticker: 'TM', orderable: true } });
+  const stripe = fakeStripe();
+  await createFreshReportCheckout(stripe, { company: 'Toyota', ticker: '7203.T' });
+  assert.equal(stripe.created[0].metadata.ticker, 'TM');
+  assert.equal(stripe.created[0].metadata.newCompany, undefined);
+  assert.equal(stripe.created[0].metadata.isin, undefined);
 });

@@ -31,6 +31,10 @@ export interface ApiStackProps extends StackProps {
  * api.aiequityreports.com. Provisioned concurrency 1 in prod (the company
  * search picker is interactive). Admin routes are throttled.
  */
+// wisdom-data-collector's company search and ISIN lookup (stack
+// WisdomCompanyLookup). Read-only and the same for both stages.
+const COMPANY_LOOKUP_FUNCTION = 'company-lookup';
+
 export class ApiStack extends Stack {
   constructor(scope: Construct, id: string, props: ApiStackProps) {
     super(scope, id, props);
@@ -66,6 +70,7 @@ export class ApiStack extends Stack {
         WORKER_FUNCTION_NAME: props.workerFunction.functionName,
         // The fresh-report picker beyond Wisdom (server/global-search.js).
         GLOBAL_SEARCH_ENABLED: this.node.tryGetContext('globalSearchEnabled') ?? String(config.globalSearchEnabled),
+        COMPANY_LOOKUP_FUNCTION,
         NEW_COMPANY_DAILY_CAP: String(config.newCompanyDailyCap),
         // The order page's text editor asks this API for the rendered report
         // (GET /api/orders/{id}/preview), which reads the job from the engine.
@@ -87,6 +92,10 @@ export class ApiStack extends Stack {
     props.catalogStateTable.grantReadWriteData(apiFunction);
     props.pdfBucket.grantReadWrite(apiFunction);
     props.workerFunction.grantInvoke(apiFunction);
+    apiFunction.addToRolePolicy(new iam.PolicyStatement({
+      actions: ['lambda:InvokeFunction'],
+      resources: [`arn:aws:lambda:${this.region}:${this.account}:function:${COMPANY_LOOKUP_FUNCTION}`],
+    }));
     // Admin alert emails from the API's error paths (server/email.js).
     apiFunction.addToRolePolicy(new iam.PolicyStatement({
       actions: ['ses:SendEmail'],
@@ -131,6 +140,7 @@ export class ApiStack extends Stack {
       [apigwv2.HttpMethod.GET, '/api/reports/{id}'],
       [apigwv2.HttpMethod.GET, '/api/pricing'],
       [apigwv2.HttpMethod.GET, '/api/search-companies'],
+      [apigwv2.HttpMethod.GET, '/api/company-order'],
       [apigwv2.HttpMethod.POST, '/api/report-purchases'],
       [apigwv2.HttpMethod.POST, '/api/report-download'],
       [apigwv2.HttpMethod.GET, '/api/orders/{id}'],

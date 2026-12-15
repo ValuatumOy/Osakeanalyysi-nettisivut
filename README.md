@@ -165,7 +165,7 @@ The ones worth knowing:
 | `WISDOM_API_TOKEN` | Server-side token for company search and the page generator. |
 | `PDF_ENGINE_URL` + `AWS_INVOKER_*` | pdf-report-engine Function URL and the keys used to SigV4-sign calls to it. |
 | `GAP_FILL_ENABLED`, `FRESH_IMPORT_ENABLED`, `RESALE_ENABLED`, `REAPER_DRY_RUN` | Feature flags for the gap fill before rendering (`COLLECTOR_*` name the collector lane), the old FMP import step (off in prod; skipped when the gap fill is on), resale of generated reports, and the reaper's safety mode. |
-| `GLOBAL_SEARCH_ENABLED` + `FMP_API_KEY` (SSM `fmp-api-key`), `NEW_COMPANY_DAILY_CAP` | API Lambda: the fresh-report picker also offers listed companies Wisdom does not have (`server/global-search.js`), at most this many new-company orders per 24 h. CDK default: on in test, off in prod. |
+| `GLOBAL_SEARCH_ENABLED` + `COMPANY_LOOKUP_FUNCTION`, `NEW_COMPANY_DAILY_CAP` | API Lambda: the fresh-report picker also offers listed companies Wisdom does not have (`server/global-search.js`), at most this many new-company orders per 24 h. CDK default: on in test, off in prod. |
 | `NEW_COMPANY_MANUAL_CAPTURE` | Vercel: charge a new-company order only on delivery (Stripe manual capture; no invoice, Stripe refuses one with manual capture). Off by default. |
 | `CREATE_MAX_WAIT_MS`, `GAP_FILL_MAX_ROUNDS`, `TRUNK_REST_BASE` (+ SSM `trunk-api-token`) | Worker: how long a new company's creation may take (3 h), how many import groups one order asks for (4), and the Trunk a created company is read back from (trunkdev on test; Wisdom when unset). |
 | `REPORT_VISIBLE_AFTER_DAYS`, `REPORT_FREE_*` | Catalog visibility and free-rotation rules. |
@@ -217,13 +217,16 @@ the week's selection with a conditional put for the repeat-cooldown history.
 ### Fresh report (generated on demand)
 
 1. The company picker calls `/api/search-companies`: Wisdom's companies, and
-   with `GLOBAL_SEARCH_ENABLED` any other listed company, found through FMP and
+   with `GLOBAL_SEARCH_ENABLED` any other listed company, found through the collector's `company-lookup` Lambda and
    offered on its home-market ordinary share (`server/global-search.js`). The
    buyer sees one list; the ISIN and whether Wisdom has the company stay
    server-side.
 2. `api/create-fresh-checkout.js` re-runs the search for the chosen ticker and
    creates a Checkout Session carrying the company, ticker and email in
-   metadata, plus `newCompany` + `isin` for a company Wisdom does not have
+   metadata. For a company Wisdom does not have it first gets the confirmed ISIN
+   from `GET /api/company-order` (the form already asks when a company is
+   picked, so the answer is normally cached) and refuses the order without one;
+   the session then carries `newCompany` + `isin` for a company Wisdom does not have
    (and `captureOnDelivery` with `NEW_COMPANY_MANUAL_CAPTURE`).
 3. The webhook posts the order to the backend, which enqueues it and
    async-invokes the worker.
