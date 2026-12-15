@@ -143,6 +143,19 @@ window.addEventListener('pageshow', function (event) {
   };
 })();
 
+// The last row of a company search menu: still looking, failed, or nothing found.
+// `state`: 'searching' | 'done' | 'error'; `shown`: how many results are above it.
+// The worldwide part of the search can take seconds, so silence reads as "no results".
+function companySearchStatusHtml(state, shown) {
+  if (state === 'searching') {
+    return '<div class="search-status" role="status"><span class="search-spinner" aria-hidden="true"></span>'
+      + (shown ? 'Searching for more companies…' : 'Searching listed companies…') + '</div>';
+  }
+  if (state === 'error') return '<div class="search-status" role="status">Company search is temporarily unavailable. Please try again.</div>';
+  if (state === 'done' && !shown) return '<div class="search-status" role="status">No listed company found. Check the spelling, or try the ticker.</div>';
+  return '';
+}
+
 (function initSearch() {
   const inputs = document.querySelectorAll('.search-input');
   inputs.forEach(input => {
@@ -156,6 +169,7 @@ window.addEventListener('pageshow', function (event) {
       input.addEventListener('input', () => {
         const q = input.value.trim().toLowerCase();
         const sequence = ++requestSequence;
+        clearTimeout(debounceTimer);
         wisdomMatches = [];
         if (q.length < 1) {
           autocomplete.innerHTML = '';
@@ -166,10 +180,10 @@ window.addEventListener('pageshow', function (event) {
           c.ticker.toLowerCase().includes(q) ||
           c.name.toLowerCase().includes(q)
         ).slice(0, 6);
-        renderAutocomplete(autocomplete, localMatches, wisdomMatches);
+        renderAutocomplete(autocomplete, localMatches, wisdomMatches, 'searching');
 
-        clearTimeout(debounceTimer);
         debounceTimer = setTimeout(async () => {
+          let state = 'done';
           try {
             const results = await window.searchWisdomCompanies(input.value);
             if (sequence !== requestSequence) return;
@@ -177,13 +191,14 @@ window.addEventListener('pageshow', function (event) {
           } catch {
             if (sequence !== requestSequence) return;
             wisdomMatches = [];
+            state = 'error';
           }
           const currentQuery = input.value.trim().toLowerCase();
           const currentLocalMatches = searchableCompanyPages().filter(c =>
             c.ticker.toLowerCase().includes(currentQuery) ||
             c.name.toLowerCase().includes(currentQuery)
           ).slice(0, 6);
-          renderAutocomplete(autocomplete, currentLocalMatches, wisdomMatches);
+          renderAutocomplete(autocomplete, currentLocalMatches, wisdomMatches, state);
         }, 250);
       });
 
@@ -227,7 +242,7 @@ window.addEventListener('pageshow', function (event) {
   });
 })();
 
-function renderAutocomplete(container, companies, wisdomCompanies = []) {
+function renderAutocomplete(container, companies, wisdomCompanies = [], state = 'done') {
   const localTickers = new Set(companies.map(c => String(c.ticker || '').toLowerCase()));
   const freshCompanies = wisdomCompanies
     .filter(c => !localTickers.has(String(c.ticker || '').toLowerCase()))
@@ -246,8 +261,9 @@ function renderAutocomplete(container, companies, wisdomCompanies = []) {
       <span class="autocomplete-exchange">Generate fresh report</span>
     </button>
   `).join('');
-  container.innerHTML = localHtml + freshHtml;
-  container.classList.toggle('open', companies.length + freshCompanies.length > 0);
+  container.innerHTML = localHtml + freshHtml
+    + companySearchStatusHtml(state, companies.length + freshCompanies.length);
+  container.classList.toggle('open', container.innerHTML !== '');
 }
 
 function searchableCompanyPages() {

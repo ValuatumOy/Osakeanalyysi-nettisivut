@@ -121,7 +121,7 @@ test('no confirmed ISIN, no sale', async (t) => {
   const stripe = fakeStripe();
   await assert.rejects(
     () => createFreshReportCheckout(stripe, { company: 'Toyota', ticker: '7203.T' }),
-    (err) => err instanceof CheckoutError && err.status === 400 && /request coverage/.test(err.message),
+    (err) => err instanceof CheckoutError && err.status === 400 && /cannot offer a report on this company/.test(err.message),
   );
   assert.equal(stripe.created.length, 0);
 });

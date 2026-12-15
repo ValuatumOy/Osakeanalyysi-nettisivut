@@ -240,7 +240,7 @@ test('fresh checkout refuses unsupported listings before a Stripe session even i
     const stripe = fakeStripe();
     await assert.rejects(
       () => createFreshReportCheckout(stripe, { company: 'Example', ticker }),
-      err => err instanceof CheckoutError && err.status === 400 && /request coverage/.test(err.message),
+      err => err instanceof CheckoutError && err.status === 400 && /not covered for fresh reports/.test(err.message),
     );
     assert.equal(stripe.created.length, 0);
   }

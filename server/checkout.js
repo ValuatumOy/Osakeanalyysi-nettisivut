@@ -216,7 +216,7 @@ function freshReportCopy(company, ticker, withRevisions, included) {
 }
 
 // A report generated on demand for a company, with or without revisions.
-// How long the checkout waits for a new company's ISIN. The order form asks for
+// How long the checkout waits for a new company's ISIN. The reports page asks for
 // it as soon as a company is picked, so this is rarely used.
 const ISIN_WAIT_MS = Number.parseInt(process.env.ISIN_WAIT_MS || '25000', 10);
 
@@ -241,7 +241,7 @@ async function createFreshReportCheckout(stripe, order = {}) {
     throw new CheckoutError(503, 'Company lookup is temporarily unavailable. Please try again shortly.');
   }
   if (!match || !(match.orderable || isCoveredTicker(ticker))) {
-    throw new CheckoutError(400, 'This listing is not covered for fresh reports. Select a company from the search results or request coverage.');
+    throw new CheckoutError(400, 'This listing is not covered for fresh reports. Select a company from the search results.');
   }
   // A company Wisdom does not have yet: the order's gap fill creates it in
   // Trunk from its ISIN, which the API looks up (never the browser). No ISIN,
@@ -257,7 +257,7 @@ async function createFreshReportCheckout(stripe, order = {}) {
       throw new CheckoutError(503, 'We are still looking this company up. Please try again in a minute.');
     }
     if (answer.status !== 'ready' || !answer.company) {
-      throw new CheckoutError(400, 'We cannot offer a report on this company yet. Please request coverage instead.');
+      throw new CheckoutError(400, 'We cannot offer a report on this company at the moment.');
     }
     match = answer.company;
     ticker = match.ticker.toUpperCase();

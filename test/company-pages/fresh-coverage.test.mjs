@@ -9,13 +9,13 @@ const company = {
   currency: 'EUR', financialYear: 2025, metrics: {}, profile: 'Example company.',
 };
 
-test('an unsupported listing offers coverage instead of selling a fresh report', () => {
+test('an unsupported listing leads to the company search instead of selling a fresh report', () => {
   const html = renderCompanyPage(company);
   assert.doesNotMatch(html, /data-generate-report/);
-  assert.match(html, /href="#generate" class="btn btn-gold">Request coverage<\/a>/);
-  assert.match(html, /href="\/reports\.html\?search=Example%2C%20EXAMPLE\.MI#coverage-request"/);
+  assert.match(html, /href="#generate" class="btn btn-gold">Order fresh report<\/a>/);
+  assert.match(html, /href="\/reports\.html\?search=Example#order-fresh"/);
   const generate = html.match(/<section class="report-full-section" id="generate">([\s\S]*?)<\/section>/)[1];
-  assert.match(generate, /Fresh report generation is not currently available for this listing/);
+  assert.match(generate, /Find Example in the company search/);
   assert.doesNotMatch(generate, /Delivered by email|&euro;|Order one now/);
   const overview = html.match(/<section class="report-full-section" id="overview">([\s\S]*?)<\/section>/)[1];
   assert.doesNotMatch(overview, /Generate a fresh report to get|is covered by Valuatum/);
@@ -60,7 +60,7 @@ test('reviewed ticker aliases order the matching current Wisdom instrument', asy
   }
 });
 
-test('unresolved instrument identities offer coverage without a checkout promise', async () => {
+test('unresolved instrument identities lead to the company search without a checkout promise', async () => {
   for (const slug of [
     'ossur-hf', 'as-tallink-grupp', 'active-biotech', 'besqab',
     'byggmastare-anders-j-ahlstrom-holding', 'hexagon-purus', 'jondetech-sensors',
@@ -68,9 +68,9 @@ test('unresolved instrument identities offer coverage without a checkout promise
   ]) {
     const html = await fs.readFile(new URL(`../../reports/${slug}-equity-report.html`, import.meta.url), 'utf8');
     assert.doesNotMatch(html, /data-generate-report/, slug);
-    assert.match(html, /href="#generate" class="btn btn-gold">Request coverage<\/a>/, slug);
+    assert.match(html, /href="#generate" class="btn btn-gold">Order fresh report<\/a>/, slug);
     const generate = html.match(/<section class="report-full-section" id="generate">([\s\S]*?)<\/section>/)[1];
-    assert.match(generate, /href="\/reports\.html\?search=[^"]+#coverage-request"/, slug);
+    assert.match(generate, /href="\/reports\.html\?search=[^"]+#order-fresh"/, slug);
     assert.doesNotMatch(generate, /Delivered by email|&euro;|Order one now/, slug);
   }
 });
