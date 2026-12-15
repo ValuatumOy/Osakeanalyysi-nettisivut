@@ -14,7 +14,7 @@
   "url": "https://www.aiequityreports.com/reports.html",
   "name": "AI Equity Research Reports — Buy or Order Fresh | Valuatum",
   "description": "Ready AI equity research reports for 1,100+ Nordic, European and US listed companies. Free samples, ready reports from &euro;20, or a fresh report written on demand for &euro;50.",
-  "dateModified": "2026-12-11",
+  "dateModified": "2026-12-15",
   "inLanguage": "en",
   "isPartOf": {
     "@type": "WebSite",
@@ -29,7 +29,7 @@
 }
   </script>
   <meta property="og:title" content="Ready AI Equity Reports">
-  <meta property="og:description" content="Ready AI equity reports for listed companies. Download free reports, buy paid reports for €20, generate fresh reports for €50, or request coverage.">
+  <meta property="og:description" content="Ready AI equity reports for listed companies. Download free reports, buy paid reports for €20, or generate a fresh report on any listed company for €50.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.aiequityreports.com/reports.html">
   <meta property="og:image" content="https://www.aiequityreports.com/images/og-image.png">
@@ -342,17 +342,17 @@
         <div class="reports-hero-inner">
           <div class="reports-hero-text">
             <span class="section-eyebrow section-eyebrow--light">Valuatum reports</span>
-            <h1 class="section-headline section-headline--light reports-hero-headline">Buy a report, or have one written.</h1>
+            <h1 class="section-headline section-headline--light reports-hero-headline">Equity reports on any listed company.</h1>
             <p class="ws-hero-lede"><strong style="font-weight:500; color:rgba(255,255,255,0.92);">Ready reports</strong> are already written and download instantly: a few are always free, more rotate free each week, and the rest cost €20. <strong style="font-weight:500; color:rgba(255,255,255,0.92);">Fresh reports</strong> are written on demand for any listed company, for €50. Prices include VAT where applicable.</p>
           </div>
-          <div class="reports-hero-search">
+          <div class="reports-hero-search" id="order-fresh">
             <div class="rp-search-field">
               <svg class="rp-search-icon" width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="7.5" cy="7.5" r="5.5" stroke="currentColor" stroke-width="1.5"/><path d="M13 13L16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-              <input type="text" id="rpSearchInput" class="rp-search-input" placeholder="Search company or ticker..." autocomplete="off" aria-label="Search reports">
+              <input type="text" id="rpSearchInput" class="rp-search-input" placeholder="Search company or ticker..." autocomplete="off" aria-label="Search reports" role="combobox" aria-autocomplete="list" aria-controls="rpSearchAutocomplete" aria-expanded="false">
               <button class="rp-search-clear" id="rpSearchClear" style="display:none;" aria-label="Clear search"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
               <div class="rp-search-autocomplete" id="rpSearchAutocomplete" role="listbox"></div>
             </div>
-            <p class="reports-hero-note">Find a ready report, or order a fresh one for any listed company.</p>
+            <p class="reports-hero-note">Search any listed company in the world by name or ticker.</p>
           </div>
         </div>
       </div>
@@ -365,12 +365,12 @@
       <div class="container">
         <div class="catalog-header">
           <div>
-            <h2 class="catalog-title">Ready reports</h2>
-            <p class="catalog-sub">Already written by the Valuatum engine and ready to download. Open a company page to read the analysis first, or order a fresh report further down if the company you want is not here yet. Every company with a page here is listed in the <a href="/companies.html">company index</a>.</p>
+            <h2 class="catalog-title" id="catalogTitle">Ready reports</h2>
+            <p class="catalog-sub" id="catalogSub">Already written by the Valuatum engine and ready to download. Open a company page to read the analysis first, or search for any other listed company to order a fresh report. Every company with a page here is listed in the <a href="/companies.html">company index</a>.</p>
           </div>
           <span class="catalog-count" id="catalogCount"></span>
         </div>
-        <div class="catalog-controls">
+        <div class="catalog-controls" id="catalogControls">
           <div class="catalog-filters">
             <div class="catalog-select" data-select="access">
               <button type="button" class="catalog-select-button" aria-haspopup="listbox" aria-expanded="false">
@@ -410,6 +410,8 @@
             </div>
           </div>
         </div>
+        <!-- Companies from the search without a ready report, as cards like the ones below. -->
+        <div class="catalog-grid" id="orderCards" role="list"></div>
         <div class="catalog-grid" id="catalogGrid" role="list">
         <!-- BEGIN report-cards — auto-generated by scripts/report-pages/sync.mjs; do not edit by hand -->
         <article class="report-card" role="listitem" id="report-aspooyj-11122026" data-page-url="/reports/aspo-equity-report.html" data-name="Aspo" data-ticker="ASPO.HE" data-exchange="Helsinki" data-sector="Conglomerates" data-date="2026-12-11" data-free="" tabindex="0" aria-label="Open Aspo report page">
@@ -1006,87 +1008,10 @@
           <button type="button" class="btn btn-outline-dark" id="catalogPrevious">Previous</button>
           <span class="catalog-page-status" id="catalogPageStatus" aria-live="polite"></span>
           <button type="button" class="btn btn-outline-dark" id="catalogNext">Next</button>
-        </div>
-        <div class="catalog-empty" id="catalogEmpty">
+        </nav>
+        <div class="catalog-empty" id="catalogEmpty" role="status" aria-live="polite">
           <p class="catalog-empty-title" id="catalogEmptyTitle">No ready report matches your search.</p>
-          <p class="catalog-empty-sub" id="catalogEmptySub">You can generate a fresh report for any listed company below.</p>
-          <a href="#order-fresh" class="btn btn-primary" id="catalogEmptyAction">Generate fresh report</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="fresh-order-section" id="order-fresh">
-      <div class="container">
-        <div class="fresh-order-grid">
-          <div>
-            <span class="section-eyebrow">Fresh report</span>
-            <h2 class="fresh-order-title">Not in the list? Have it written.</h2>
-            <p class="fresh-order-sub">A fresh report is written when you order it, from today's data, for any listed company in the world — including companies with no ready report yet. Delivered as a PDF by email. Members pay €40 and can order from the <a href="members.html">member area</a> instead.</p>
-            <div class="fresh-order-benefits">
-              <span>Latest available data</span>
-              <span>Complete downloadable PDF</span>
-              <span>Delivered by email, usually within an hour</span>
-            </div>
-          </div>
-          <div class="fresh-order-form-card">
-            <div class="fresh-order-price"><span id="freshOrderPrice">€50</span> <small>per fresh report</small></div>
-            <form class="fresh-order-form" id="freshOrderFormMain" novalidate>
-              <div class="company-picker">
-                <label class="fresh-order-label" for="freshCompany">Company or ticker</label>
-                <input type="text" class="fresh-order-input" id="freshCompany" placeholder="Search e.g. Neste, AAPL or NOVO-B.CO" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="freshMainPickerMenu" aria-expanded="false" required>
-                <div class="company-picker-menu" id="freshMainPickerMenu" role="listbox"></div>
-                <div class="company-picker-chip" id="freshMainSelected" hidden></div>
-                <p class="company-picker-hint" id="freshMainHint" role="status" aria-live="polite"></p>
-              </div>
-              <label class="fresh-order-label" for="freshEmail">Your email</label>
-              <input type="email" class="fresh-order-input" id="freshEmail" placeholder="you@company.com" autocomplete="email" required>
-              <label class="fresh-order-label" for="freshPurpose">Purpose <span>(optional)</span></label>
-              <select class="fresh-order-input fresh-order-select" id="freshPurpose">
-                <option value="">Select purpose</option>
-                <option value="personal">Personal investing</option>
-                <option value="professional">Professional research</option>
-                <option value="client">Client work</option>
-                <option value="other">Other</option>
-              </select>
-              <label class="fresh-order-checkbox" id="freshRevisionsOption" hidden>
-                <input type="checkbox" id="freshRevisions">
-                <span>Add <span id="freshRevisionsCount">3</span> forecast revisions for <span id="freshRevisionsPrice"></span> extra. After delivery, describe a change in plain language (e.g. "assume faster margin recovery") and we'll update the forecast and regenerate the report.</span>
-              </label>
-              <button type="submit" class="btn btn-primary btn-lg" id="freshOrderSubmit" style="justify-content:center;">
-                Generate fresh report — <span id="freshOrderButtonPrice">€50</span>
-              </button>
-              <p class="fresh-order-status" id="freshOrderStatus" role="status" aria-live="polite"></p>
-            </form>
-            <p class="fresh-order-note">Secure payment by Stripe. Companies not found in the search can be requested below.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="coverage-request-section" id="coverage-request">
-      <div class="container">
-        <div class="coverage-request-grid">
-          <div>
-            <span class="section-eyebrow section-eyebrow--light">Missing Companies?</span>
-            <h2 class="coverage-request-title">Companies not in the search?</h2>
-            <p class="coverage-request-sub">Use this form for any listed company the fresh report search does not find. Send one or a whole list — a line per company, with the ticker if you have it. We check them and tell you which can be added.</p>
-            <div class="coverage-list">
-              <span>Listed companies only, up to 200 per request</span>
-              <span>Coverage checked by Valuatum</span>
-              <span>We will contact you about the next step</span>
-            </div>
-          </div>
-          <div class="coverage-form-card">
-            <form class="coverage-form" id="coverageRequestForm">
-              <textarea class="coverage-input coverage-companies" id="coverageCompany" name="companies" placeholder="Companies, one per line *&#10;Nokia, NOKIA.HE&#10;Novo Nordisk, NOVO-B.CO&#10;Apple, AAPL" required></textarea>
-              <input class="coverage-input" id="coverageEmail" name="email" type="email" placeholder="Your email *" autocomplete="email" required>
-              <textarea class="coverage-input" id="coverageNotes" name="notes" placeholder="Optional notes: company website, market, urgency, report purpose"></textarea>
-              <input class="coverage-honeypot" id="coverageWebsite" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
-              <button type="submit" class="btn btn-primary btn-lg" id="coverageSubmit" style="justify-content:center;">Send coverage request</button>
-              <p class="coverage-form-status" id="coverageFormStatus" role="status" aria-live="polite"></p>
-            </form>
-            <p class="coverage-note">This form is only for companies the search above does not find. A ticker is optional but makes a company faster to place.</p>
-          </div>
+          <p class="catalog-empty-sub" id="catalogEmptySub"></p>
         </div>
       </div>
     </section>
@@ -1111,7 +1036,6 @@
           <div class="footer-links">
             <a href="/reports.html" class="footer-link">Browse reports</a>
             <a href="/companies.html" class="footer-link">Company index</a>
-            <a href="/reports.html#coverage-request" class="footer-link">Request coverage</a>
             <a href="/pricing.html" class="footer-link">Pricing</a>
             <a href="/methodology.html" class="footer-link">Methodology</a>
           </div>
@@ -1163,8 +1087,12 @@
     let filterSector = '';
     let sortMode = 'newest';
     let isRestoringUrlState = false;
-    let freshCompanyPicker = null;
+    let freshPriceLabel = '€50';
+    // A company picked in the search: the catalog then shows only its card.
+    let pickedCompany = null;
+    const unavailableTickers = new Set();
     let wisdomSearchResults = [];
+    let wisdomSearchState = 'idle'; // idle | searching | done | error
     let wisdomSearchTimer = null;
     let wisdomSearchSequence = 0;
 
@@ -1315,10 +1243,14 @@
     }
     function filteredReports() {
       let list = readyReports.slice();
-      if (searchQuery) {
+      if (pickedCompany) {
+        list = list.filter(function(r) { return normalize(r.displayTicker) === normalize(pickedCompany.ticker); });
+      } else if (searchQuery) {
         const q = searchQuery.toLowerCase();
+        // The company search also knows spellings the card does not ("neste oyj").
+        const found = new Set(wisdomSearchResults.map(function(c) { return normalize(c.ticker); }));
         list = list.filter(function(r) {
-          return [r.displayName, r.displayTicker, r.displayExchange, r.sector].some(function(v) {
+          return found.has(normalize(r.displayTicker)) || [r.displayName, r.displayTicker, r.displayExchange, r.sector].some(function(v) {
             return String(v || '').toLowerCase().includes(q);
           });
         });
@@ -1343,6 +1275,7 @@
       const source = new URLSearchParams(window.location.search).get('source');
       if (source) params.set('source', source);
       if (searchQuery) params.set('search', searchQuery);
+      if (pickedCompany) params.set('freshTicker', pickedCompany.ticker);
       if (filterAccess) params.set('access', filterAccess);
       if (filterMarket) params.set('market', filterMarket);
       if (filterSector) params.set('sector', filterSector);
@@ -1361,12 +1294,47 @@
         });
       });
     }
+    // Companies to show as order cards: the picked one, or everything the search
+    // found, when no ready report answers the search.
+    function orderCompanies() {
+      const ready = new Set(readyReports.map(function(r) { return normalize(r.displayTicker); }));
+      const companies = pickedCompany ? [pickedCompany] : (searchQuery && !visibleReports.length ? wisdomSearchResults : []);
+      return companies.filter(function(c) { return !ready.has(normalize(c.ticker)); }).slice(0, PAGE_SIZE);
+    }
+    // Same card as a ready report's, for a company whose report is written on order.
+    function orderCardHtml(company) {
+      const page = searchableCompanies.find(function(c) { return normalize(c.ticker) === normalize(company.ticker); });
+      const name = company.companyName;
+      const meta = [company.exchange || (page && page.exchange), company.industry].filter(Boolean);
+      const unavailable = unavailableTickers.has(normalize(company.ticker));
+      return '<article class="report-card report-card-order" role="listitem">'
+        + '<div><div class="rc-eyebrow"><span class="rc-badge">Fresh report</span><span class="rc-date">Latest available data</span></div>'
+        + '<h3 class="rc-company-name">' + (page ? '<a href="/' + escapeHTML(normalizeUrl(page.url)) + '">' + escapeHTML(name) + '</a>' : escapeHTML(name)) + '</h3>'
+        + '<div class="rc-company-meta"><span class="rc-ticker">' + escapeHTML(company.ticker) + '</span>'
+        + meta.map(function(v) { return '<span>·</span><span>' + escapeHTML(v) + '</span>'; }).join('') + '</div>'
+        + '<p class="rc-desc">' + escapeHTML((page && page.description) || 'Company value map, reverse valuation, risk and catalyst analysis, financial statements and estimates for ' + name.replace(/\.$/, '') + '.') + '</p>'
+        + '<div class="rc-tags"><span class="rc-tag">AI Equity Report</span><span class="rc-tag">PDF</span></div></div>'
+        + '<div class="rc-actions">'
+        + (unavailable
+          ? '<div class="rc-price-note">We cannot offer a report on this company at the moment.</div>'
+          : '<div><div class="rc-price">' + escapeHTML(freshPriceLabel) + '</div><div class="rc-price-note">PDF by email, usually within an hour</div></div>'
+            + '<button class="btn btn-primary" data-generate-company="' + escapeHTML(name) + '" data-generate-ticker="' + escapeHTML(company.ticker) + '">Generate fresh report — ' + escapeHTML(freshPriceLabel) + '</button>')
+        + (page ? '<a class="btn btn-ghost" style="justify-content:center;color:var(--gray-steel);" href="/' + escapeHTML(normalizeUrl(page.url)) + '">Open company page</a>' : '')
+        + '</div></article>';
+    }
+    let orderCardsHtml = '';
+    function renderOrderCards(companies) {
+      const html = companies.map(orderCardHtml).join('');
+      // Left alone when unchanged: a button on it may be opening the checkout.
+      if (html === orderCardsHtml) return;
+      orderCardsHtml = html;
+      document.getElementById('orderCards').innerHTML = html;
+    }
     function render() {
       const grid = document.getElementById('catalogGrid');
       const empty = document.getElementById('catalogEmpty');
       const emptyTitle = document.getElementById('catalogEmptyTitle');
       const emptySub = document.getElementById('catalogEmptySub');
-      const emptyAction = document.getElementById('catalogEmptyAction');
       const count = document.getElementById('catalogCount');
       const pagination = document.getElementById('catalogPagination');
       visibleReports = filteredReports();
@@ -1374,7 +1342,14 @@
       currentPage = Math.min(Math.max(1, currentPage), pages);
       const pageStart = (currentPage - 1) * PAGE_SIZE;
       const pageReports = visibleReports.slice(pageStart, pageStart + PAGE_SIZE);
-      count.textContent = visibleReports.length + ' ready report' + (visibleReports.length === 1 ? '' : 's');
+      const orders = orderCompanies();
+      renderOrderCards(orders);
+      document.getElementById('catalogTitle').textContent = searchQuery ? 'Search results' : 'Ready reports';
+      // The intro and the filters are about ready reports: gone when the search found none.
+      const onlySearch = Boolean(searchQuery) && !visibleReports.length && !(filterAccess || filterMarket || filterSector);
+      document.getElementById('catalogSub').hidden = Boolean(searchQuery);
+      document.getElementById('catalogControls').hidden = onlySearch;
+      count.textContent = searchQuery && !visibleReports.length ? '' : visibleReports.length + ' ready report' + (visibleReports.length === 1 ? '' : 's');
       // The cards are static DOM baked at build time: showing a page means re-appending the
       // visible cards in order (appendChild moves them) and hiding the rest.
       readyReports.forEach(function(report) { report.el.style.display = 'none'; });
@@ -1388,28 +1363,30 @@
         document.getElementById('catalogNext').disabled = currentPage >= pages;
         document.getElementById('catalogPageStatus').textContent = 'Page ' + currentPage + ' of ' + pages;
       }
-      if (visibleReports.length) {
+      if (visibleReports.length || orders.length) {
         empty.style.display = 'none';
+        return;
+      }
+      empty.style.display = 'block';
+      if (!searchQuery) {
+        emptyTitle.textContent = 'No ready report matches these filters.';
+        emptySub.textContent = 'Search above to order a fresh report on any listed company.';
+      } else if (wisdomSearchState === 'searching') {
+        emptyTitle.innerHTML = '<span class="search-spinner" aria-hidden="true"></span> Searching listed companies…';
+        emptySub.textContent = 'This can take a few seconds.';
+      } else if (wisdomSearchState === 'error') {
+        emptyTitle.textContent = 'Company search is temporarily unavailable.';
+        emptySub.textContent = 'Please try again in a moment.';
       } else {
-        const companyMatches = matchingCompanies(searchQuery);
-        empty.style.display = 'block';
-        if (searchQuery && companyMatches.length) {
-          emptyTitle.textContent = 'Company page found.';
-          emptySub.textContent = 'Select ' + (companyMatches[0].name || 'the company') + ' from the search dropdown or press Enter to open the company page.';
-          emptyAction.style.display = 'none';
-        } else {
-          emptyTitle.textContent = 'No company page or ready report matches your search.';
-          emptySub.textContent = 'Search below and generate a fresh report for any listed company.';
-          emptyAction.textContent = 'Generate fresh report';
-          emptyAction.setAttribute('href', '#order-fresh');
-          emptyAction.style.display = 'inline-flex';
-        }
+        emptyTitle.textContent = 'No listed company found.';
+        emptySub.textContent = 'Check the spelling, or search by ticker instead.';
       }
     }
     function renderAutocomplete() {
       const menu = document.getElementById('rpSearchAutocomplete');
       const q = searchQuery.toLowerCase();
-      if (!q) { menu.classList.remove('open'); menu.innerHTML = ''; return; }
+      const input = document.getElementById('rpSearchInput');
+      if (!q || pickedCompany) { menu.innerHTML = ''; closeAutocomplete(); return; }
       const matches = matchingCompanies(searchQuery).slice(0, 8);
       const localTickers = new Set(matches.map(function(company) { return normalize(company.ticker); }));
       const wisdomMatches = wisdomSearchResults.filter(function(company) {
@@ -1423,218 +1400,85 @@
         '</button>';
       }).join('');
       const freshResults = wisdomMatches.map(function(company) {
-        return '<button class="rp-autocomplete-item rp-autocomplete-item-fresh" type="button" data-fresh-name="' + escapeHTML(company.companyName) + '" data-fresh-ticker="' + escapeHTML(company.ticker) + '" data-fresh-industry="' + escapeHTML(company.industry || '') + '">' +
+        return '<button class="rp-autocomplete-item rp-autocomplete-item-fresh" type="button" data-fresh-name="' + escapeHTML(company.companyName) + '" data-fresh-ticker="' + escapeHTML(company.ticker) + '" data-fresh-industry="' + escapeHTML(company.industry || '') + '" data-fresh-exchange="' + escapeHTML(company.exchange || '') + '">' +
           '<span class="rp-autocomplete-ticker">' + escapeHTML(company.ticker) + '</span>' +
           '<span class="rp-autocomplete-name">' + escapeHTML(company.companyName) + '</span>' +
           '<span class="rp-autocomplete-exchange">Generate fresh report</span>' +
         '</button>';
       }).join('');
-      menu.innerHTML = pageResults + freshResults;
-      menu.classList.toggle('open', matches.length + wisdomMatches.length > 0);
+      menu.innerHTML = pageResults + freshResults
+        + companySearchStatusHtml(wisdomSearchState, matches.length + wisdomMatches.length);
+      const open = Boolean(menu.innerHTML) && document.activeElement === input;
+      menu.classList.toggle('open', open);
+      input.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    function closeAutocomplete() {
+      document.getElementById('rpSearchAutocomplete').classList.remove('open');
+      document.getElementById('rpSearchInput').setAttribute('aria-expanded', 'false');
     }
     async function searchWisdomForHero(rawQuery) {
       const query = String(rawQuery || '').trim();
       const sequence = ++wisdomSearchSequence;
       wisdomSearchResults = [];
+      wisdomSearchState = query ? 'searching' : 'idle';
       renderAutocomplete();
-      if (!query || typeof window.searchWisdomCompanies !== 'function') return;
+      render();
+      if (!query) return;
       try {
         const results = await window.searchWisdomCompanies(query);
-        if (sequence !== wisdomSearchSequence || normalize(query) !== normalize(searchQuery)) return;
+        if (sequence !== wisdomSearchSequence) return;
         wisdomSearchResults = results;
+        wisdomSearchState = 'done';
       } catch (error) {
         if (sequence !== wisdomSearchSequence) return;
-        wisdomSearchResults = [];
+        wisdomSearchState = 'error';
       }
       renderAutocomplete();
+      render();
     }
-    function createFreshCompanyPicker() {
-      const input = document.getElementById('freshCompany');
-      const menu = document.getElementById('freshMainPickerMenu');
-      const chip = document.getElementById('freshMainSelected');
-      const hint = document.getElementById('freshMainHint');
-      if (!input || !menu) {
-        return { getSelected: function() { return null; }, search: function() {}, reset: function() {} };
-      }
-
-      let selected = null;
-      let results = [];
-      let activeIndex = -1;
-      let debounceTimer = null;
-      let requestSequence = 0;
-
-      function setHint(message) {
-        if (hint) hint.innerHTML = message || '';
-      }
-      function goToCoverageRequest() {
-        const target = document.getElementById('coverage-request');
-        const coverageCompany = document.getElementById('coverageCompany');
-        if (coverageCompany && input.value) coverageCompany.value = input.value;
-        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        window.setTimeout(function() {
-          const focusTarget = coverageCompany && coverageCompany.value ? document.getElementById('coverageEmail') : coverageCompany;
-          if (focusTarget) focusTarget.focus();
-        }, 350);
-      }
-      if (hint) {
-        hint.addEventListener('click', function(event) {
-          if (event.target.closest('[data-go-to-coverage]')) {
-            event.preventDefault();
-            goToCoverageRequest();
-          }
-        });
-      }
-      function closeMenu() {
-        menu.classList.remove('open');
-        input.setAttribute('aria-expanded', 'false');
-        activeIndex = -1;
-      }
-      function clearSelection() {
-        selected = null;
-        if (chip) {
-          chip.hidden = true;
-          chip.textContent = '';
-        }
-      }
-      function chooseCompany(company) {
-        if (!company) return;
-        selected = company;
-        input.value = company.companyName;
-        if (chip) {
-          chip.hidden = false;
-          chip.textContent = 'Selected: ' + company.ticker;
-        }
-        setHint('');
-        closeMenu();
-        checkOrderable(company, 0);
-      }
-      // A company we can list but not yet report on is said so here, before the
-      // form is filled in. Anything unclear is left to the checkout.
-      async function checkOrderable(company, attempt) {
-        try {
-          const response = await fetch('/api/search-companies?check=' + encodeURIComponent(company.ticker) + '&name=' + encodeURIComponent(company.companyName));
-          const status = response.ok ? (await response.json()).status : '';
-          if (selected !== company) return;
-          if (status === 'pending' && attempt < 8) {
-            setTimeout(function() { if (selected === company) checkOrderable(company, attempt + 1); }, 4000);
-          } else if (status === 'unavailable') {
-            clearSelection();
-            setHint('We cannot offer a report on this company yet. <a href="#coverage-request" data-go-to-coverage>Request coverage for this company</a> instead.');
-          }
-        } catch (error) { /* the checkout decides */ }
-      }
-      function renderCompanies(companies) {
-        results = companies;
-        activeIndex = -1;
-        menu.innerHTML = companies.map(function(company, index) {
-          return '<button class="company-picker-item" type="button" role="option" data-company-index="' + index + '">' +
-            '<span class="company-picker-ticker">' + escapeHTML(company.ticker) + '</span>' +
-            '<span class="company-picker-name">' + escapeHTML(company.companyName) + '</span>' +
-            (company.industry ? '<span class="company-picker-industry">' + escapeHTML(company.industry) + '</span>' : '') +
-          '</button>';
-        }).join('');
-        menu.classList.toggle('open', companies.length > 0);
-        input.setAttribute('aria-expanded', companies.length > 0 ? 'true' : 'false');
-      }
-      function updateActiveOption(nextIndex) {
-        const options = Array.from(menu.querySelectorAll('[data-company-index]'));
-        if (!options.length) return;
-        activeIndex = (nextIndex + options.length) % options.length;
-        options.forEach(function(option, index) {
-          option.classList.toggle('active', index === activeIndex);
-          option.setAttribute('aria-selected', index === activeIndex ? 'true' : 'false');
-        });
-        options[activeIndex].scrollIntoView({ block: 'nearest' });
-      }
-      async function runSearch(rawQuery, preferredTicker) {
-        const query = String(rawQuery || '').trim();
-        input.value = query;
-        clearSelection();
-        if (!query) {
-          results = [];
-          menu.innerHTML = '';
-          closeMenu();
-          setHint('');
-          return;
-        }
-
-        const sequence = ++requestSequence;
-        setHint('Searching...');
-        try {
-          const companies = await window.searchWisdomCompanies(query);
-          if (sequence !== requestSequence) return;
-          const preferred = companies.find(function(company) {
-            return normalize(company.ticker) === normalize(preferredTicker);
-          });
-          if (preferred) {
-            chooseCompany(preferred);
-            setHint('Selected from our covered companies.');
-            return;
-          }
-          renderCompanies(companies);
-          setHint(companies.length ? 'Select the correct company from the list.' : 'That company is not covered yet. <a href="#coverage-request" data-go-to-coverage>Request coverage for this company</a> instead.');
-        } catch (error) {
-          if (sequence !== requestSequence) return;
-          results = [];
-          menu.innerHTML = '';
-          closeMenu();
-          setHint('Company search is temporarily unavailable. Please try again.');
-        }
-      }
-
-      input.addEventListener('input', function() {
-        if (!selected || input.value !== selected.companyName) clearSelection();
-        clearTimeout(debounceTimer);
-        debounceTimer = setTimeout(function() { runSearch(input.value); }, 250);
-      });
-      input.addEventListener('keydown', function(event) {
-        if (event.key === 'ArrowDown') {
-          event.preventDefault();
-          updateActiveOption(activeIndex + 1);
-        } else if (event.key === 'ArrowUp') {
-          event.preventDefault();
-          updateActiveOption(activeIndex - 1);
-        } else if (event.key === 'Enter' && results.length) {
-          event.preventDefault();
-          chooseCompany(results[activeIndex >= 0 ? activeIndex : 0]);
-        } else if (event.key === 'Escape') {
-          closeMenu();
-        }
-      });
-      menu.addEventListener('pointerdown', function(event) {
-        const option = event.target.closest('[data-company-index]');
-        if (!option) return;
-        event.preventDefault();
-        chooseCompany(results[Number(option.getAttribute('data-company-index'))]);
-      });
-      document.addEventListener('click', function(event) {
-        if (!event.target.closest('.company-picker')) closeMenu();
-      });
-
-      return {
-        getSelected: function() { return selected; },
-        search: runSearch,
-        select: chooseCompany,
-        reset: function() {
-          input.value = '';
-          clearSelection();
-          setHint('');
-          closeMenu();
-        },
-      };
+    // Stops a running or scheduled search from writing over what is shown now.
+    function cancelSearch() {
+      wisdomSearchSequence += 1;
+      clearTimeout(wisdomSearchTimer);
+      wisdomSearchResults = [];
+      wisdomSearchState = 'idle';
     }
-    function openFreshOrder(query, ticker) {
-      const section = document.getElementById('order-fresh');
-      if (query && freshCompanyPicker) freshCompanyPicker.search(query, ticker);
-      if (window.history && window.history.replaceState) {
-        const nextUrl = window.location.pathname + window.location.search + '#order-fresh';
-        window.history.replaceState({}, '', nextUrl);
-      }
-      if (section) section.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      window.setTimeout(function() {
-        const input = document.getElementById('freshCompany');
-        if (input) input.focus();
-      }, 350);
+    function showCatalog() {
+      document.getElementById('catalog').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    // A company from the search: its card, with the same order button as any other.
+    function pickCompany(company) {
+      cancelSearch();
+      pickedCompany = company;
+      searchQuery = company.companyName;
+      // The picked company must show whatever the filters were set to.
+      filterAccess = filterMarket = filterSector = '';
+      setSelectValue('access', '', 'All reports');
+      setSelectValue('market', '', 'All markets');
+      setSelectValue('sector', '', 'All sectors');
+      currentPage = 1;
+      document.getElementById('rpSearchInput').value = searchQuery;
+      document.getElementById('rpSearchClear').style.display = 'inline-flex';
+      renderAutocomplete();
+      render();
+      syncUrlState('push');
+      showCatalog();
+      checkOrderable(company, 0);
+    }
+    // A company we can list but not yet report on says so on its card, before the
+    // buyer clicks. Anything unclear is left to the checkout.
+    async function checkOrderable(company, attempt) {
+      try {
+        const response = await fetch('/api/search-companies?check=' + encodeURIComponent(company.ticker) + '&name=' + encodeURIComponent(company.companyName));
+        const status = response.ok ? (await response.json()).status : '';
+        if (pickedCompany !== company) return;
+        if (status === 'pending' && attempt < 8) {
+          setTimeout(function() { if (pickedCompany === company) checkOrderable(company, attempt + 1); }, 4000);
+        } else if (status === 'unavailable') {
+          unavailableTickers.add(normalize(company.ticker));
+          render();
+        }
+      } catch (error) { /* the checkout decides */ }
     }
     async function buyReadyReport(reportId, button, withRevisions) {
       if (button && button.dataset.loading === '1') return;
@@ -1657,7 +1501,7 @@
       if (button && button.dataset.loading === '1') return;
       options = options || {};
       const old = button ? button.textContent : '';
-      if (button) { button.dataset.loading = '1'; button.dataset.originalLabel = old; button.textContent = 'Redirecting...'; button.disabled = true; }
+      if (button) { button.dataset.loading = '1'; button.dataset.originalLabel = old; button.innerHTML = '<span class="search-spinner" aria-hidden="true"></span> Opening checkout…'; button.disabled = true; }
       try {
         const res = await fetch('/api/create-fresh-checkout', {
           method: 'POST',
@@ -1706,21 +1550,24 @@
           }
         });
       });
-      document.querySelectorAll('[data-generate-company]').forEach(function(btn) {
-        btn.addEventListener('click', function() {
-          const company = btn.getAttribute('data-generate-company');
-          const ticker = btn.getAttribute('data-generate-ticker');
-          const choice = getRevisionsChoice('fresh');
-          choice.company = company;
-          if (choice.available) {
-            openRevisionsModal(choice, function(withRevisions) {
-              generateNewReport(company, ticker, btn, { withRevisions: withRevisions });
-            });
-          } else {
-            generateNewReport(company, ticker, btn);
-          }
+      ['catalogGrid', 'orderCards'].forEach(function(id) {
+        document.getElementById(id).addEventListener('click', function(e) {
+          const btn = e.target.closest('[data-generate-company]');
+          if (btn) orderFreshReport(btn);
         });
       });
+    }
+    function orderFreshReport(btn) {
+      const company = btn.getAttribute('data-generate-company');
+      const ticker = btn.getAttribute('data-generate-ticker');
+      const start = function(withRevisions) {
+        if (typeof gtag === 'function') gtag('event', 'fresh_report_order_started', { company: company, ticker: ticker, source: 'reports' });
+        generateNewReport(company, ticker, btn, { source: 'reports', withRevisions: withRevisions });
+      };
+      const choice = getRevisionsChoice('fresh');
+      choice.company = company;
+      if (choice.available) openRevisionsModal(choice, start);
+      else start(false);
     }
     function showToast(message) {
       const toast = document.getElementById('rpToast');
@@ -1734,11 +1581,13 @@
       const clear = document.getElementById('rpSearchClear');
       const menu = document.getElementById('rpSearchAutocomplete');
       input.addEventListener('input', function() {
+        cancelSearch();
+        pickedCompany = null;
         searchQuery = input.value.trim();
+        // Shown from the first keystroke, not only once the request leaves.
+        if (searchQuery) wisdomSearchState = 'searching';
         currentPage = 1;
         clear.style.display = searchQuery ? 'inline-flex' : 'none';
-        clearTimeout(wisdomSearchTimer);
-        wisdomSearchResults = [];
         renderAutocomplete();
         render();
         syncUrlState('replace');
@@ -1746,38 +1595,30 @@
           wisdomSearchTimer = setTimeout(function() {
             searchWisdomForHero(searchQuery);
           }, 250);
-        } else {
-          wisdomSearchSequence += 1;
         }
       });
+      input.addEventListener('focus', renderAutocomplete);
       input.addEventListener('keydown', function(e) {
-        if (e.key !== 'Enter') return;
+        if (e.key === 'Escape') { closeAutocomplete(); return; }
+        if (e.key !== 'Enter' || !searchQuery) return;
+        e.preventDefault();
         const first = menu.querySelector('[data-url], [data-fresh-ticker]');
-        if (first && first.hasAttribute('data-url')) {
-          window.location.href = first.getAttribute('data-url');
-        } else if (first && first.hasAttribute('data-fresh-ticker')) {
-          e.preventDefault();
-          const company = {
-            companyName: first.getAttribute('data-fresh-name'),
-            ticker: first.getAttribute('data-fresh-ticker'),
-            industry: first.getAttribute('data-fresh-industry') || '',
-          };
-          if (freshCompanyPicker) freshCompanyPicker.select(company);
-          openFreshOrder();
-        } else if (searchQuery) {
-          e.preventDefault();
-          openFreshOrder(searchQuery);
+        if (first) {
+          openResult(first);
+        } else {
+          // Still searching, or nothing found: the catalog below says which.
+          closeAutocomplete();
+          showCatalog();
         }
       });
       clear.addEventListener('click', function() {
         input.value = '';
         searchQuery = '';
-        wisdomSearchResults = [];
-        wisdomSearchSequence += 1;
-        clearTimeout(wisdomSearchTimer);
+        pickedCompany = null;
+        cancelSearch();
         currentPage = 1;
         clear.style.display = 'none';
-        menu.classList.remove('open');
+        renderAutocomplete();
         render();
         syncUrlState('push');
         input.focus();
@@ -1786,20 +1627,22 @@
         const item = e.target.closest('[data-url], [data-fresh-ticker]');
         if (!item) return;
         e.preventDefault();
-        if (item.hasAttribute('data-url')) {
-          window.location.href = item.getAttribute('data-url');
-          return;
-        }
-        const company = {
-          companyName: item.getAttribute('data-fresh-name'),
-          ticker: item.getAttribute('data-fresh-ticker'),
-          industry: item.getAttribute('data-fresh-industry') || '',
-        };
-        if (freshCompanyPicker) freshCompanyPicker.select(company);
-        openFreshOrder();
+        openResult(item);
       });
       document.addEventListener('click', function(e) {
-        if (!e.target.closest('.reports-hero-search')) menu.classList.remove('open');
+        if (!e.target.closest('.reports-hero-search')) closeAutocomplete();
+      });
+    }
+    function openResult(item) {
+      if (item.hasAttribute('data-url')) {
+        window.location.href = item.getAttribute('data-url');
+        return;
+      }
+      pickCompany({
+        companyName: item.getAttribute('data-fresh-name'),
+        ticker: item.getAttribute('data-fresh-ticker'),
+        industry: item.getAttribute('data-fresh-industry') || '',
+        exchange: item.getAttribute('data-fresh-exchange') || '',
       });
     }
     function setSelectValue(type, value, label) {
@@ -1865,102 +1708,15 @@
         syncUrlState('push');
         document.getElementById('catalog').scrollIntoView({ behavior: 'smooth', block: 'start' });
       });
-      document.getElementById('catalogEmptyAction').addEventListener('click', function(e) {
-        e.preventDefault();
-        openFreshOrder(searchQuery);
-      });
-      document.getElementById('freshOrderFormMain').addEventListener('submit', async function(e) {
-        e.preventDefault();
-        const selectedCompany = freshCompanyPicker && freshCompanyPicker.getSelected();
-        const email = document.getElementById('freshEmail').value.trim();
-        const purpose = document.getElementById('freshPurpose').value;
-        const submit = document.getElementById('freshOrderSubmit');
-        const status = document.getElementById('freshOrderStatus');
-        status.textContent = '';
-        status.classList.remove('is-error');
-
-        if (!selectedCompany) {
-          status.textContent = 'Select a company from the search results.';
-          status.classList.add('is-error');
-          document.getElementById('freshCompany').focus();
-          return;
-        }
-        if (!email || !email.includes('@')) {
-          status.textContent = 'Enter a valid email address.';
-          status.classList.add('is-error');
-          document.getElementById('freshEmail').focus();
-          return;
-        }
-
-        if (typeof gtag === 'function') {
-          gtag('event', 'fresh_report_order_started', {
-            company: selectedCompany.companyName,
-            ticker: selectedCompany.ticker,
-            source: 'wisdom_picker',
-          });
-        }
-        const revisionsCheckbox = document.getElementById('freshRevisions');
-        const started = await generateNewReport(selectedCompany.companyName, selectedCompany.ticker, submit, {
-          email: email,
-          purpose: purpose,
-          source: 'wisdom_picker',
-          withRevisions: revisionsCheckbox && revisionsCheckbox.checked,
-        });
-        if (started === false) {
-          status.textContent = 'Checkout could not be started. Please try again.';
-          status.classList.add('is-error');
-        }
-      });
-      document.getElementById('coverageRequestForm').addEventListener('submit', async function(e) {
-        e.preventDefault();
-        const form = e.currentTarget;
-        const submit = document.getElementById('coverageSubmit');
-        const status = document.getElementById('coverageFormStatus');
-        const companies = document.getElementById('coverageCompany').value
-          .split('\n').map(function (line) { return line.trim(); }).filter(Boolean);
-        const email = document.getElementById('coverageEmail').value.trim();
-        const notes = document.getElementById('coverageNotes').value.trim();
-        if (!companies.length || !email) { showToast('Please list at least one company and your email.'); return; }
-        if (companies.length > 200) { showToast('Please send at most 200 companies per request.'); return; }
-        submit.disabled = true;
-        submit.textContent = 'Sending...';
-        status.textContent = '';
-        try {
-          const response = await fetch('/api/request-coverage', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              companies: companies,
-              email: email,
-              notes: notes,
-              website: document.getElementById('coverageWebsite').value,
-              source: new URLSearchParams(window.location.search).get('source') || 'reports',
-              pageUrl: window.location.href,
-            }),
-          });
-          const data = await response.json().catch(function() { return {}; });
-          if (!response.ok) throw new Error(data.error || 'Request could not be sent');
-          status.textContent = companies.length === 1
-            ? 'Thank you. Your coverage request has been sent to Valuatum.'
-            : 'Thank you. Your request for ' + companies.length + ' companies has been sent to Valuatum.';
-          status.classList.remove('is-error');
-          status.classList.add('is-success');
-          if (typeof gtag === 'function') gtag('event', 'coverage_request_submitted', { company: companies[0], company_count: companies.length, source: 'reports' });
-          form.reset();
-        } catch (error) {
-          status.textContent = 'The request could not be sent. Please email contact26@valuatum.com.';
-          status.classList.remove('is-success');
-          status.classList.add('is-error');
-        } finally {
-          submit.disabled = false;
-          submit.textContent = 'Send coverage request';
-        }
-      });
     }
     function restoreUrlState() {
       isRestoringUrlState = true;
       const params = new URLSearchParams(window.location.search);
       searchQuery = (params.get('search') || '').trim();
+      const ticker = (params.get('freshTicker') || '').trim();
+      if (!ticker) pickedCompany = null;
+      else if (!pickedCompany || pickedCompany.ticker !== ticker) pickedCompany = { companyName: searchQuery || ticker, ticker: ticker };
+      if (pickedCompany) searchQuery = pickedCompany.companyName;
       filterAccess = ['free', 'paid'].includes(params.get('access')) ? params.get('access') : '';
       filterMarket = params.get('market') || '';
       filterSector = params.get('sector') || '';
@@ -1994,42 +1750,36 @@
     document.addEventListener('DOMContentLoaded', function() {
       loadTestCatalogCards().then(start);
     });
+    function runRestoredSearch() {
+      if (pickedCompany) checkOrderable(pickedCompany, 0);
+      else if (searchQuery) searchWisdomForHero(searchQuery);
+    }
     function start() {
-      freshCompanyPicker = createFreshCompanyPicker();
-      // Read the URL state up front so the search box and the fresh-report
-      // picker are correct immediately; it is re-applied below once the
-      // market/sector menus exist.
+      // Read the URL state up front so the search box is correct immediately; it
+      // is re-applied below once the market/sector menus exist.
       restoreUrlState();
       const initialSearch = searchQuery;
-      const initialFreshTicker = new URLSearchParams(window.location.search).get('freshTicker') || '';
-      if (initialSearch) {
-        const coverageCompany = document.getElementById('coverageCompany');
-        if (coverageCompany && window.location.hash === '#coverage-request') coverageCompany.value = initialSearch;
-        if (window.location.hash === '#order-fresh' && freshCompanyPicker) freshCompanyPicker.search(initialSearch, initialFreshTicker);
-      }
       bindSearch();
-      if (initialSearch) searchWisdomForHero(initialSearch);
       bindControls();
       readyReports = readBakedReports();
       populateFilters();
       restoreUrlState();
       bindCardActions();
       render();
+      runRestoredSearch();
       showHashCard();
       window.addEventListener('popstate', function() {
+        cancelSearch();
         restoreUrlState();
         render();
+        runRestoredSearch();
       });
-      if (window.location.hash === '#coverage-request') {
-        setTimeout(function() {
-          const target = document.getElementById('coverage-request');
-          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        }, 50);
-      }
+      // "Generate fresh report" links across the site come to #order-fresh, the
+      // search box: straight to the result when they carry a company, else ready to type.
       if (window.location.hash === '#order-fresh') {
         setTimeout(function() {
-          const target = document.getElementById('order-fresh');
-          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          if (initialSearch) showCatalog();
+          else document.getElementById('rpSearchInput').focus();
         }, 50);
       }
       if (window.SITE_PUBLIC_PRICING_PROMISE) {
@@ -2042,27 +1792,8 @@
             if (price) price.textContent = readyPriceLabel;
           });
           if (pricing.fresh) {
-            const freshLabel = pricing.fresh.shortLabel || pricing.fresh.label || '€50';
-            document.getElementById('freshOrderPrice').textContent = freshLabel;
-            const revisionsOption = document.getElementById('freshRevisionsOption');
-            const revisionsCheckbox = document.getElementById('freshRevisions');
-            const buttonPriceEl = document.getElementById('freshOrderButtonPrice');
-            const updateButtonPrice = function() {
-              const withRevisions = revisionsCheckbox && revisionsCheckbox.checked && pricing.freshRevisions;
-              buttonPriceEl.textContent = withRevisions
-                ? (pricing.freshRevisions.shortLabel || pricing.freshRevisions.label || freshLabel)
-                : freshLabel;
-            };
-            buttonPriceEl.textContent = freshLabel;
-            if (pricing.revisionsEnabled && pricing.freshRevisions && revisionsOption) {
-              document.getElementById('freshRevisionsCount').textContent = (pricing.freshRevisions && pricing.freshRevisions.included) || pricing.revisionsIncluded || 2;
-              const delta = Math.max(0, pricing.freshRevisions.unitAmount - pricing.fresh.unitAmount);
-              document.getElementById('freshRevisionsPrice').textContent =
-                (pricing.freshRevisions.currency === 'eur' ? '€' : pricing.freshRevisions.currency + ' ') +
-                (delta / 100).toFixed(Number.isInteger(delta / 100) ? 0 : 2);
-              revisionsOption.hidden = false;
-              if (revisionsCheckbox) revisionsCheckbox.addEventListener('change', updateButtonPrice);
-            }
+            freshPriceLabel = pricing.fresh.shortLabel || pricing.fresh.label || freshPriceLabel;
+            render();
           }
           if (window.applyStripeBackedPricing) window.applyStripeBackedPricing(pricing);
         });

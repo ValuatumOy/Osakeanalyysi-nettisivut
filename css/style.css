@@ -745,6 +745,31 @@ input, textarea { font: inherit; }
   color: var(--gray-steel);
 }
 
+/* Company search in progress, failed or empty (js/script.js companySearchStatusHtml) */
+.search-status {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.9rem 1.25rem;
+  font-size: var(--text-sm);
+  color: var(--gray-steel);
+  text-align: left;
+}
+.search-spinner {
+  display: inline-block;
+  flex: 0 0 auto;
+  width: 1em;
+  height: 1em;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  vertical-align: -0.12em;
+  animation: search-spin 0.8s linear infinite;
+}
+@keyframes search-spin { to { transform: rotate(360deg); } }
+/* Still moving, only calmer: without it nothing says the search is running. */
+@media (prefers-reduced-motion: reduce) { .search-spinner { animation-duration: 2.4s !important; animation-iteration-count: infinite !important; } }
+
 /* Hero Now vs Coming Soon cards */
 .hero-modes {
   display: grid;
