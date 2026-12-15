@@ -1506,6 +1506,22 @@
         }
         setHint('');
         closeMenu();
+        checkOrderable(company, 0);
+      }
+      // A company we can list but not yet report on is said so here, before the
+      // form is filled in. Anything unclear is left to the checkout.
+      async function checkOrderable(company, attempt) {
+        try {
+          const response = await fetch('/api/search-companies?check=' + encodeURIComponent(company.ticker) + '&name=' + encodeURIComponent(company.companyName));
+          const status = response.ok ? (await response.json()).status : '';
+          if (selected !== company) return;
+          if (status === 'pending' && attempt < 8) {
+            setTimeout(function() { if (selected === company) checkOrderable(company, attempt + 1); }, 4000);
+          } else if (status === 'unavailable') {
+            clearSelection();
+            setHint('We cannot offer a report on this company yet. <a href="#coverage-request" data-go-to-coverage>Request coverage for this company</a> instead.');
+          }
+        } catch (error) { /* the checkout decides */ }
       }
       function renderCompanies(companies) {
         results = companies;

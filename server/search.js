@@ -130,12 +130,12 @@ function dedupe(rows) {
 // Public API: resolve a user query to a list of companies a fresh report can be
 // ordered for. Returns [] for "not covered" (empty upstream) — never throws for that case.
 //
-// options.global (the shop's picker; GLOBAL_SEARCH_ENABLED + FMP_API_KEY on):
+// options.global (the shop's picker; GLOBAL_SEARCH_ENABLED on):
 // any listed company, not only the ones in Wisdom. Wisdom's rows come first and
 // are no longer limited to the venues above, because the order's gap fill now
 // fetches a company's missing reports wherever it is listed; after them come
 // companies Wisdom does not have (server/global-search.js), each marked
-// `newCompany` with its `isin`, which the order's gap fill creates in Trunk.
+// `newCompany`, which the order's gap fill creates in Trunk.
 // Every row is then marked `orderable`, which the Vercel side trusts in place
 // of its own venue list. options.allowNew === false leaves the new companies
 // out (the daily cap on creations, server/lambda/api.js).
@@ -178,47 +178,56 @@ async function searchCompanies(rawQuery, options = {}) {
   return result;
 }
 
-// Companies for the query that Wisdom does not have under the same ISIN or
-// ticker (Wisdom keys a few companies by a depositary ISIN, e.g. Toyota, so
-// the ticker is checked too). An FMP failure leaves the Wisdom rows alone.
+// Companies for the query that Wisdom does not have, as far as a name and a
+// ticker can tell; the ISIN settles it when the buyer picks one
+// (resolveCompany). A lookup failure leaves the Wisdom rows alone.
 async function newCompanies(query, wisdomRows) {
-  const knownIsins = new Set(wisdomRows.map((row) => String(row.companyCode || '').trim().toUpperCase()).filter(Boolean));
   const knownTickers = new Set(wisdomRows.map((row) => String(row.ticker || '').trim().toUpperCase()).filter(Boolean));
   let found = [];
   try {
     found = await globalSearch.searchGlobal(query);
-    // A ticker the search did not return (FMP's symbol search ranks loosely).
-    if (!looksLikeName(query) && !found.some((c) => c.ticker === query.toUpperCase())) {
-      const exact = await globalSearch.lookupTicker(query);
-      if (exact) found = [exact, ...found];
-    }
   } catch (err) {
     console.warn('search: global company search failed:', err.message);
     return [];
   }
   // The same company under another line (ASML's New York shares in Wisdom vs
-  // ASML.AS, Samsung's preference share beside 005930.KS) is Wisdom's, not new:
-  // the collector would refuse to create it (`in_trunk_other_isin`).
+  // ASML.AS) is Wisdom's, not new: the collector would refuse to create it.
   const knownNames = new Set(wisdomRows.map((row) => nameKey(row.companyName)).filter(Boolean));
-  const candidates = found.filter((c) => !knownIsins.has(c.isin) && !knownTickers.has(c.ticker)
-    && !knownNames.has(nameKey(c.companyName)));
+  const candidates = found.filter((c) => !knownTickers.has(c.ticker) && !knownNames.has(nameKey(c.companyName)));
   // Wisdom's name search misses companies under another spelling ("neste oyj"
-  // found no Neste), so each candidate is looked up by its ISIN too: one Wisdom
-  // has is offered as Wisdom's row, not as a company to create.
+  // found no Neste), so each candidate's ticker is looked up too.
   const rows = await Promise.all(candidates.map(async (c) => {
-    let inWisdom = [];
     try {
-      inWisdom = await wisdomByIsin(c.isin);
+      const known = (await wisdomExact('ticker', 'ticker', c.ticker))[0];
+      return { ...(known ? toPublic(known) : c), orderable: true };
     } catch (err) {
-      console.warn('search: Wisdom ISIN check failed, candidate left out:', c.isin, err.message);
+      console.warn('search: Wisdom ticker check failed, candidate left out:', c.ticker, err.message);
       return null;
     }
-    const known = inWisdom.find((row) => String(row.ticker || '').trim());
-    if (!known) return { ...c, orderable: true };
-    const pub = toPublic(known);
-    return pub && !knownTickers.has(pub.ticker.toUpperCase()) ? { ...pub, orderable: true } : null;
   }));
   return dedupe(rows.filter(Boolean));
+}
+
+// The company behind a picked row, ready to be ordered:
+//   { status: 'ready', company }  company.isin when Wisdom does not have it
+//   { status: 'pending' }         the ISIN is still being looked up; ask again
+//   { status: 'unavailable' }     a new company without a confirmed ISIN
+//   { status: 'unknown' }         not a row the search offers
+// A company Wisdom turns out to have under the ISIN (Toyota under another
+// ticker) comes back as Wisdom's row.
+async function resolveCompany(rawTicker, companyName, options = {}) {
+  const ticker = String(rawTicker || '').trim().toUpperCase();
+  const pick = (rows) => rows.find((row) => row.ticker.toUpperCase() === ticker);
+  let match = pick(await searchCompanies(ticker, { ...options, global: true }));
+  if (!match && companyName) match = pick(await searchCompanies(companyName, { ...options, global: true }));
+  if (!match || !(match.orderable || isCoveredTicker(match.ticker))) return { status: 'unknown' };
+  if (!match.newCompany) return { status: 'ready', company: match };
+
+  const answer = await globalSearch.findIsin(match.ticker, match.companyName);
+  if (answer.status === 'pending') return { status: 'pending' };
+  if (answer.status !== 'found') return { status: 'unavailable' };
+  const known = (await wisdomExact('code', 'companyCode', answer.isin)).map(toPublic).find(Boolean);
+  return { status: 'ready', company: known ? { ...known, orderable: true } : { ...match, isin: answer.isin } };
 }
 
 // A company name without case, accents, punctuation or legal form, for telling
@@ -233,17 +242,17 @@ function nameKey(name) {
     .split(' ').filter((word) => word && !LEGAL_FORMS.has(word)).join(' ');
 }
 
-// Wisdom's companies with exactly this ISIN (the `code` filter prefix-matches),
-// remembered as long as a search result.
-function wisdomByIsin(isin) {
-  const key = `isin:${isin}`;
+// Wisdom's companies with exactly this ticker or ISIN (its filters
+// prefix-match), remembered as long as a search result.
+function wisdomExact(param, field, wanted) {
+  const key = `${param}=${wanted}`;
   const hit = cacheGet(key);
   if (hit) return hit;
-  const value = fetchWisdom('code', isin)
-    .then((rows) => rows.filter((row) => String(row.companyCode || '').trim().toUpperCase() === isin));
+  const value = fetchWisdom(param, wanted)
+    .then((rows) => rows.filter((row) => String(row[field] || '').trim().toUpperCase() === wanted));
   cacheSet(key, value);
   value.catch(() => cache.delete(key));
   return value;
 }
 
-module.exports = { searchCompanies, venueOf, isCoveredTicker, fetchWisdom };
+module.exports = { searchCompanies, resolveCompany, venueOf, isCoveredTicker, fetchWisdom };

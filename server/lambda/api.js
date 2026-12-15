@@ -15,7 +15,7 @@ const membersStore = require('../members/store');
 const engineJobs = require('../aws/engine-jobs');
 const pdfStore = require('../aws/pdf-store');
 const { ensureSecrets } = require('../aws/secrets');
-const { searchCompanies } = require('../search');
+const { searchCompanies, resolveCompany } = require('../search');
 const { getPublicPricing } = require('../stripe-pricing');
 const { companyToken } = require('../reconciler');
 const { sendAdminAlert, reportError } = require('../email');
@@ -225,6 +225,22 @@ async function getSearchCompanies(event) {
   } catch (err) {
     console.error('search-companies:', err.message);
     return json(502, { error: 'Company search is unavailable' });
+  }
+}
+
+// GET /api/company-order?ticker=&name= — can this picked company be ordered, and
+// as what (server/search.js resolveCompany). The order form asks when a company
+// is picked, so a slow ISIN lookup is done before checkout asks again.
+async function getCompanyOrder(event) {
+  const ticker = String(event.queryStringParameters?.ticker || '').trim();
+  const name = String(event.queryStringParameters?.name || '').trim();
+  if (!ticker || ticker.length > 20 || name.length > 200) return json(400, { error: 'A ticker is required' });
+  try {
+    const result = await resolveCompany(ticker, name, { allowNew: await newCompanyOrdersOpen() });
+    return json(200, result, { 'cache-control': 'no-store' });
+  } catch (err) {
+    console.error('company-order:', ticker, err.message);
+    return json(502, { error: 'Company lookup is unavailable' });
   }
 }
 
@@ -967,6 +983,7 @@ const PUBLIC_ROUTES = {
   'GET /api/reports/{id}': getReportById,
   'GET /api/pricing': getPricing,
   'GET /api/search-companies': getSearchCompanies,
+  'GET /api/company-order': getCompanyOrder,
   'POST /api/report-purchases': postReportPurchases,
   'POST /api/report-download': postReportDownload,
   'GET /api/orders/{id}': getOrder,

@@ -35,10 +35,29 @@ function toPublicCompany(company) {
     industry: String(company?.industry || '').trim() || undefined,
     ...(company?.exchange ? { exchange: String(company.exchange).trim() } : {}),
     ...(company?.orderable === true ? { orderable: true } : {}),
-    // Only for a company Wisdom does not have yet, and only server-side: the
-    // checkout needs its ISIN; api/search-companies.js strips it for the browser.
-    ...(company?.newCompany === true && isin ? { newCompany: true, isin } : {}),
+    // Only for a company Wisdom does not have yet, and only server-side
+    // (api/search-companies.js strips both). The ISIN comes with resolveForOrder.
+    ...(company?.newCompany === true ? { newCompany: true, ...(isin ? { isin } : {}) } : {}),
   };
+}
+
+// The API's word on one picked company: { status: 'ready', company } |
+// { status: 'pending' | 'unavailable' | 'unknown' } (server/search.js
+// resolveCompany). `waitMs` keeps asking while the ISIN is being looked up.
+async function resolveForOrder(ticker, name, { waitMs = 0 } = {}) {
+  const url = new URL(UPSTREAM.replace(/search-companies$/, 'company-order'));
+  url.searchParams.set('ticker', ticker);
+  url.searchParams.set('name', name || '');
+  const deadline = Date.now() + waitMs;
+  for (;;) {
+    const response = await fetch(url, { headers: { accept: 'application/json' }, signal: AbortSignal.timeout(28000) });
+    if (!response.ok) throw new Error(`upstream returned ${response.status}`);
+    const answer = await response.json();
+    if (answer.status !== 'pending' || Date.now() + 3000 > deadline) {
+      return answer.status === 'ready' ? { status: 'ready', company: toPublicCompany(answer.company) } : answer;
+    }
+    await new Promise((resolve) => setTimeout(resolve, 3000));
+  }
 }
 
 // What the browser sees of a row: no ISIN, and no word on whether Wisdom has
@@ -48,4 +67,4 @@ function toBrowserCompany(company) {
   return rest;
 }
 
-module.exports = { searchCompaniesUpstream, toBrowserCompany };
+module.exports = { searchCompaniesUpstream, resolveForOrder, toBrowserCompany };
