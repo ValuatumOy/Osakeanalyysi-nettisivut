@@ -1,0 +1,769 @@
+{
+  "id": "postigroupoyj-16122026",
+  "slug": "posti-group-equity-report",
+  "reportKind": "market-first",
+  "companyName": "Posti Group Oyj",
+  "ticker": "POSTI.HE",
+  "exchange": "NASDAQ Helsinki",
+  "country": "Finland",
+  "sector": "Specialty Business Services",
+  "currency": "EUR",
+  "reportDate": "2026-12-16",
+  "profile": "Delivers letters, parcels and freight for people, companies and public bodies. It also stores goods, runs warehouse and in-house logistics, and provides digital messaging and other postal services across Finland, the Baltic countries, Sweden and Norway.",
+  "headline": {
+    "currentPrice": "10.7 EUR",
+    "marketCap": "431 EURm",
+    "enterpriseValue": "589 EURm"
+  },
+  "otherClaims": {
+    "label": "Debt and other claims, less cash",
+    "value": "-3.9 EUR per share"
+  },
+  "consensusTarget": {
+    "value": "13.0 EUR",
+    "analysts": "4",
+    "range": "12.0-13.5 EUR",
+    "source": "StockAnalysis.com, citing S&P Global"
+  },
+  "multiples": [
+    {
+      "label": "EV/EBIT 2026",
+      "value": "8x"
+    },
+    {
+      "label": "EV/EBIT 2028",
+      "value": "7x"
+    },
+    {
+      "label": "P/E 2026",
+      "value": "10x"
+    }
+  ],
+  "priceStats": {
+    "week52High": "13.8 EUR",
+    "week52Low": "8.0 EUR",
+    "oneYearChange": "+29%",
+    "threeYearChange": "+32%"
+  },
+  "summary": [
+    "Posti Group Oyj (POSTI.HE, NASDAQ Helsinki) delivers letters, parcels, freight, warehousing and digital messaging across Finland and neighbouring Nordic and Baltic markets. Its share price was 10.7 EUR, market capitalisation was 431 EURm and enterprise value was 589 EURm on 16 December 2026 in this Valuatum market report dated 16 December 2026. Analysts forecast operating profit of 73 EURm for 2026 and 84 EURm for 2028, while net sales are forecast at 1,464 EURm and 1,521 EURm respectively. The share had risen 29% over one year and 32% over three years, despite a 22.2% fall from September to December 2026.",
+    "The price split assigns 13.5 EUR per share to Postal services, based on 66 EURm of forecast 2028 operating profit and an 8.2x multiple. Parcels and freight contributes 3.3 EUR per share, reflecting 23 EURm of forecast operating profit at 5.9x. Contract logistics subtracts 2.2 EUR per share because its forecast operating loss is 5 EURm, with 17.5x peer profit used only as a reference. The businesses therefore add to 14.6 EUR per share before debt and other claims, less cash, which subtract 3.9 EUR per share and leave the observed price of 10.7 EUR.",
+    "The whole company trades at 7x forecast 2028 operating profit, against listed-industry references of about 9x for the profitable businesses. Postal services faces falling letters, with postal sales down 12.1% and addressed-letter volumes down 18.0% in 2025. Parcels and freight has a 3% forecast margin and faces expanding rival networks, while Contract logistics remains loss-making. The key evidence is whether 2026 operating profit reaches about 73 EURm, Postal sales approach 552 EURm by 2028, parcel sales reach 671 EURm and Astra savings improve utilisation and costs."
+  ],
+  "thesis": [
+    {
+      "num": "01",
+      "title": "What you pay for",
+      "metric": "13.5 EUR",
+      "text": "Postal services accounts for 13.5 EUR per share, or 92% of the 14.6 EUR contributed by the businesses before debt. Parcels and freight adds 3.3 EUR, while Contract logistics subtracts 2.2 EUR because its forecast 2028 operating loss is 5 EURm."
+    },
+    {
+      "num": "02",
+      "title": "Why below peers",
+      "metric": "12.1%",
+      "text": "The profitable businesses are priced at about 7.5x 2028 operating profit, below listed-industry references of about 9x. Postal sales fell 12.1% in 2025, addressed-letter volumes fell 18.0%, and parcel rivals are expanding networks that could pressure prices or market share."
+    },
+    {
+      "num": "03",
+      "title": "What to watch",
+      "metric": "73 EURm",
+      "text": "Full-year 2026 operating profit near 73 EURm would match analysts' forecast and provide a step towards 84 EURm in 2028. Postal sales near 552 EURm, parcel sales near 671 EURm and progress towards 40 EURm of Astra savings are the main business tests."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Postal services",
+      "share": "13.5 EUR per share",
+      "economics": "8.2x 2028 operating profit · 66 EURm forecast operating profit · industry median 9.7x",
+      "text": "Postal services delivers letters, newspapers, magazines, direct marketing and physical and digital messaging in Finland. It sold 525 EURm to outside customers in 2025 and generated adjusted operating profit of 66 EURm, while the split assigns 66 EURm of 2028 operating profit on sales of 552 EURm and a 12% margin. The market price allocates 13.5 EUR per share to the business, equivalent to 8.2x forecast 2028 operating profit. That sits below the industry median of 9.7x but within the 6.6x to 12.9x quartile range. The lower multiple reflects the structural decline in mail: postal sales fell 12.1% and addressed-letter volumes fell 18.0% in 2025. Fixed network, property, staff and vehicle costs mean lost letters can reduce margin faster than costs fall. The proposed 83.3 EURm competition penalty is an additional source of uncertainty."
+    },
+    {
+      "name": "Parcels and freight",
+      "share": "3.3 EUR per share",
+      "economics": "5.9x 2028 operating profit · 23 EURm forecast operating profit · industry median 7.3x",
+      "text": "Parcels and freight delivers parcels and groupage freight in Finland and the Baltic countries. It sold 639 EURm to outside customers in 2025, earned adjusted operating profit of 22 EURm and delivered 71.5 million parcels. The split assigns 3.3 EUR per share to the business, based on 23 EURm of forecast 2028 operating profit, 671 EURm of sales and a 3% margin. The implied 5.9x multiple is below the industry median of 7.3x and sits between the 4.6x lower quartile and 10.1x upper quartile. The low valuation reflects a thin margin, intense competition and the risk that expanding rival networks pressure prices or market share. Forecast sales growth does not require a margin recovery, so the evidence needed is higher volumes alongside stable or improving profitability. Astra's shared delivery network could reduce cost per delivery, but the 40 EURm efficiency target is not yet a reported result."
+    },
+    {
+      "name": "Contract logistics",
+      "share": "-2.2 EUR per share",
+      "economics": "17.5x peer 2028 operating profit reference · -5 EURm forecast operating profit · peers 15.6x-18.2x",
+      "text": "Contract logistics stores and handles goods and runs in-house logistics for business customers, mainly in Finland and Sweden. It sold 284 EURm to outside customers in 2025 and made an adjusted operating loss of 5.4 EURm, with warehouse fill rates having fallen 17% between 2022 and 2024. The split forecasts sales of 299 EURm and an operating loss of 5 EURm in 2028, producing a negative allocation of 2.2 EUR per share. A 17.5x peer multiple is only a reference because a loss has no usable profit multiple; the selected peers cost 15.6x to 18.2x forecast operating profit. The negative contribution reflects underused warehouses, lost customers and a -2% forecast margin rather than a price the market pays for losses. Higher utilisation at Järvenpää, lower cost per pallet place and replacement of the lost customer would reduce the drag."
+    }
+  ],
+  "coreAnalysis": [
+    {
+      "heading": "What the price pays for",
+      "text": "The observed price is built from three operating businesses and the forecast claims against them. Postal services contributes 13.5 EUR per share, representing 92% of the 14.6 EUR generated by the businesses before debt and other claims. Its 66 EURm of forecast 2028 operating profit is priced at 8.2x. Parcels and freight contributes 3.3 EUR per share from 23 EURm of forecast operating profit at 5.9x. Contract logistics subtracts 2.2 EUR per share because its forecast operating loss is 5 EURm; the 17.5x peer reference is a mechanical allocation, not a conventional profit valuation. Debt and other claims, less cash, subtract 3.9 EUR per share, equivalent to 159 EURm at the end of 2026 forecast. The resulting 10.7 EUR per share corresponds to 431 EURm of equity value and 589 EURm of enterprise value. The composition therefore depends primarily on mail profit holding near 66 EURm, parcels producing 23 EURm and the warehouse loss not widening. The price is less a claim on one uniform earnings stream than a combination of a large declining postal franchise, a low-margin delivery operation and a loss-making logistics business."
+    },
+    {
+      "heading": "Why the price is below peers",
+      "text": "The two profitable businesses are priced at about 7.5x 2028 operating profit, below the relevant listed-industry reference of about 9x. Postal services is priced at 8.2x against a 9.7x industry median, while Parcels and freight is priced at 5.9x against a 7.3x median. The lower postal multiple is consistent with structural volume pressure: postal sales fell 12.1% in 2025 and addressed-letter volumes fell 18.0%. The 2028 split assumes outside postal sales recover to 552 EURm, only modestly above 525 EURm in 2025, while the margin slips from 12.5% adjusted in 2025 to 12%. Parcels and freight has a 3% forecast margin against 3.4% in 2025, leaving little protection against price competition. Posti warned that rivals expanding networks could pressure prices or market share. Contract logistics is weaker still: its forecast -2% margin contrasts with 4.4% at ID Logistics and 1.9% at GXO in 2025. The proposed 83.3 EURm competition penalty also creates a business-specific legal overhang. The evidence points to declining mail, thin parcel economics and underutilised warehouses as the reasons for the discount."
+    },
+    {
+      "heading": "What to watch",
+      "text": "The first test is 2026 group execution. Adjusted operating profit was about 39 EURm for the first nine months, and the full-year forecast is 73 EURm against guidance of 63 EURm to 79 EURm. Reaching 73 EURm would be a step towards the 84 EURm forecast for 2028, but it would not by itself demonstrate that each business is improving. Postal services needs outside sales near 552 EURm in 2028, with addressed-letter volumes read alongside sales to distinguish pricing from volume decline. Parcels and freight needs sales near 671 EURm while preserving or improving its 3% margin; sales near 639 EURm would show little growth, while 739 EURm would match a faster 5% annual-growth path. Contract logistics needs a narrower loss, higher warehouse fill and evidence that Järvenpää's expected 40% lower cost per pallet place is being achieved. Astra is the common operational lever: merging Finnish postal and parcel networks targets 40 EURm of cost efficiency by the end of 2029. The Market Court's handling of the proposed 83.3 EURm penalty is the principal legal event. Better network utilisation, digital messaging growth or renewed logistics customers would change the mix; persistent letter decline, parcel price pressure or further customer losses would reinforce it."
+    }
+  ],
+  "risks": [
+    "Structural mail decline (Postal services): falling addressed-letter volumes reduce revenue against a largely fixed nationwide cost base, with outside sales near 485 EURm as the early warning.",
+    "Competition and price pressure (Parcels and freight): expanding rival networks could reduce prices or market share, with sales remaining near 639 EURm and the margin near 3% as early warnings.",
+    "Competition penalty (Postal services): the proposed 83.3 EURm penalty could weigh on the shares if the Market Court rules against Posti, with the court's handling of the case as the early warning.",
+    "Warehouse underutilisation (Contract logistics): further customer losses could leave capacity empty and prolong the operating loss, with a loss wider than 5.4 EURm and falling fill rates as early warnings.",
+    "Execution shortfall (Group): 2026 operating profit below the 63 EURm to 79 EURm guidance range would weaken the earnings path, with full-year adjusted operating profit as the early warning."
+  ],
+  "catalysts": [
+    "2026 full-year results (near-term, group): operating profit near 73 EURm would match analysts' forecast and establish progress towards 84 EURm in 2028.",
+    "Market Court decision (near-term, Postal services): a decision in Posti's favour would remove uncertainty around the proposed 83.3 EURm penalty.",
+    "Astra network integration (medium-term, Postal services and Parcels and freight): shared routes and the targeted 40 EURm efficiency improvement would show that fixed costs are being spread across more deliveries.",
+    "Parcel growth and margin improvement (medium-term, Parcels and freight): sales reaching 671 EURm with a margin above 3% would demonstrate profitable growth despite network competition.",
+    "Customer wins and fuller warehouses (medium-term, Contract logistics): sales approaching 299 EURm, higher fill rates and confirmation of Järvenpää's expected 40% lower cost per pallet place would narrow the loss."
+  ],
+  "financials": {
+    "note": "All figures in EUR millions unless noted; per-share data in EUR.",
+    "incomeStatement": {
+      "columns": [
+        "2023 A",
+        "2024 A",
+        "2025 A",
+        "2026 E",
+        "2027 E",
+        "2028 E"
+      ],
+      "rows": [
+        {
+          "label": "Net Sales",
+          "values": [
+            "1,586",
+            "1,521",
+            "1,448",
+            "1,464",
+            "1,492",
+            "1,521"
+          ]
+        },
+        {
+          "label": "EBITDA",
+          "values": [
+            "189",
+            "197",
+            "180",
+            "199",
+            "206",
+            "212"
+          ]
+        },
+        {
+          "label": "EBITDA margin",
+          "values": [
+            "11.9%",
+            "12.9%",
+            "12.5%",
+            "13.6%",
+            "13.8%",
+            "13.9%"
+          ]
+        },
+        {
+          "label": "Depreciation",
+          "values": [
+            "-195",
+            "-129",
+            "-128",
+            "-126",
+            "-127",
+            "-128"
+          ]
+        },
+        {
+          "label": "Operating Profit (EBIT)",
+          "values": [
+            "-7",
+            "68",
+            "52",
+            "73",
+            "79",
+            "84"
+          ]
+        },
+        {
+          "label": "EBIT margin",
+          "values": [
+            "-0.4%",
+            "4.5%",
+            "3.6%",
+            "5.0%",
+            "5.3%",
+            "5.5%"
+          ]
+        },
+        {
+          "label": "Net financial items",
+          "values": [
+            "-7",
+            "-9",
+            "-17",
+            "-13",
+            "-20",
+            "-19"
+          ]
+        },
+        {
+          "label": "Pre-tax Profit",
+          "values": [
+            "-14",
+            "59",
+            "36",
+            "60",
+            "59",
+            "65"
+          ]
+        },
+        {
+          "label": "Net Earnings",
+          "values": [
+            "-25",
+            "44",
+            "24",
+            "42",
+            "44",
+            "48"
+          ]
+        },
+        {
+          "label": "EPS",
+          "values": [
+            "—",
+            "1.1",
+            "0.6",
+            "1.1",
+            "1.1",
+            "1.2"
+          ]
+        },
+        {
+          "label": "DPS",
+          "values": [
+            "—",
+            "0.8",
+            "0.8",
+            "0.8",
+            "0.9",
+            "1"
+          ]
+        },
+        {
+          "label": "Payout ratio",
+          "values": [
+            "—",
+            "75.3%",
+            "144.8%",
+            "80.0%",
+            "80.0%",
+            "80.0%"
+          ]
+        }
+      ]
+    },
+    "balanceSheet": {
+      "columns": [
+        "2023 A",
+        "2024 A",
+        "2025 A",
+        "2026 E",
+        "2027 E",
+        "2028 E"
+      ],
+      "rows": [
+        {
+          "label": "Tangible assets",
+          "values": [
+            "251",
+            "304",
+            "332",
+            "321",
+            "327",
+            "333"
+          ]
+        },
+        {
+          "label": "Intangibles",
+          "values": [
+            "70",
+            "63",
+            "61",
+            "62",
+            "63",
+            "64"
+          ]
+        },
+        {
+          "label": "Goodwill",
+          "values": [
+            "169",
+            "170",
+            "170",
+            "170",
+            "170",
+            "170"
+          ]
+        },
+        {
+          "label": "Other non-current assets",
+          "values": [
+            "283",
+            "262",
+            "287",
+            "3",
+            "3",
+            "3"
+          ]
+        },
+        {
+          "label": "Non-current assets",
+          "values": [
+            "773",
+            "800",
+            "850",
+            "556",
+            "563",
+            "570"
+          ]
+        },
+        {
+          "label": "Inventories",
+          "values": [
+            "4",
+            "4",
+            "4",
+            "4",
+            "4",
+            "4"
+          ]
+        },
+        {
+          "label": "Receivables",
+          "values": [
+            "299",
+            "267",
+            "240",
+            "236",
+            "241",
+            "245"
+          ]
+        },
+        {
+          "label": "Cash & equivalents",
+          "values": [
+            "65",
+            "62",
+            "41",
+            "48",
+            "49",
+            "50"
+          ]
+        },
+        {
+          "label": "Other current assets",
+          "values": [
+            "0",
+            "0",
+            "0",
+            "77",
+            "73",
+            "80"
+          ]
+        },
+        {
+          "label": "Current assets",
+          "values": [
+            "368",
+            "333",
+            "286",
+            "365",
+            "367",
+            "379"
+          ]
+        },
+        {
+          "label": "Assets outside the model's subtotals",
+          "values": [
+            "5",
+            "6",
+            "5",
+            "4",
+            "4",
+            "4"
+          ]
+        },
+        {
+          "label": "Total Assets",
+          "values": [
+            "1,146",
+            "1,138",
+            "1,140",
+            "925",
+            "934",
+            "954"
+          ]
+        },
+        {
+          "label": "Equity",
+          "values": [
+            "421",
+            "282",
+            "277",
+            "285",
+            "295",
+            "308"
+          ]
+        },
+        {
+          "label": "Long-term debt",
+          "values": [
+            "—",
+            "90",
+            "180",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Short-term debt",
+          "values": [
+            "60",
+            "—",
+            "90",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Long-term liabilities",
+          "values": [
+            "27",
+            "113",
+            "195",
+            "15",
+            "15",
+            "15"
+          ]
+        },
+        {
+          "label": "Current liabilities",
+          "values": [
+            "386",
+            "443",
+            "349",
+            "319",
+            "325",
+            "332"
+          ]
+        },
+        {
+          "label": "Liabilities outside the model's subtotals",
+          "values": [
+            "313",
+            "300",
+            "319",
+            "306",
+            "299",
+            "300"
+          ]
+        },
+        {
+          "label": "Total liabilities & equity",
+          "values": [
+            "1,146",
+            "1,138",
+            "1,140",
+            "925",
+            "934",
+            "954"
+          ]
+        },
+        {
+          "label": "Other interest-bearing items in net debt",
+          "values": [
+            "—",
+            "—",
+            "297",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Net debt",
+          "values": [
+            "286",
+            "299",
+            "525",
+            "159",
+            "155",
+            "148"
+          ]
+        },
+        {
+          "label": "Capital invested",
+          "values": [
+            "416",
+            "310",
+            "505",
+            "160",
+            "173",
+            "178"
+          ]
+        },
+        {
+          "label": "Equity ratio",
+          "values": [
+            "36.7%",
+            "24.8%",
+            "24.3%",
+            "30.8%",
+            "31.6%",
+            "32.3%"
+          ]
+        },
+        {
+          "label": "Gearing",
+          "values": [
+            "68.0%",
+            "106.0%",
+            "189.6%",
+            "55.7%",
+            "52.4%",
+            "47.9%"
+          ]
+        },
+        {
+          "label": "Net debt / EBITDA",
+          "values": [
+            "1.5x",
+            "1.5x",
+            "2.9x",
+            "0.8x",
+            "0.8x",
+            "0.7x"
+          ]
+        },
+        {
+          "label": "Current ratio",
+          "values": [
+            "1",
+            "0.8",
+            "0.8",
+            "1.1",
+            "1.1",
+            "1.1"
+          ]
+        }
+      ]
+    },
+    "cashFlow": {
+      "columns": [
+        "2023 A",
+        "2024 A",
+        "2025 A",
+        "2026 E",
+        "2027 E",
+        "2028 E"
+      ],
+      "rows": [
+        {
+          "label": "Cash from operations (Valuatum model)",
+          "values": [
+            "132",
+            "322",
+            "-5",
+            "231",
+            "172",
+            "177"
+          ]
+        },
+        {
+          "label": "Operating cash flow (Valuatum calculation)",
+          "values": [
+            "143",
+            "329",
+            "10",
+            "240",
+            "187",
+            "191"
+          ]
+        },
+        {
+          "label": "Change in working capital",
+          "values": [
+            "39",
+            "-150",
+            "157",
+            "-63",
+            "-2",
+            "-2"
+          ]
+        },
+        {
+          "label": "Gross capex",
+          "values": [
+            "135",
+            "177",
+            "153",
+            "115",
+            "134",
+            "135"
+          ]
+        },
+        {
+          "label": "Capex (ex. M&A)",
+          "values": [
+            "-135",
+            "-177",
+            "-153",
+            "-115",
+            "-134",
+            "-135"
+          ]
+        },
+        {
+          "label": "Cash after capex (CFO - gross capex)",
+          "values": [
+            "-3",
+            "145",
+            "-158",
+            "116",
+            "38",
+            "42"
+          ]
+        },
+        {
+          "label": "Free operating cash flow (Valuatum def.)",
+          "values": [
+            "21",
+            "154",
+            "-161",
+            "125",
+            "52",
+            "56"
+          ]
+        },
+        {
+          "label": "Free cash flow to firm",
+          "values": [
+            "21",
+            "154",
+            "-161",
+            "125",
+            "52",
+            "56"
+          ]
+        },
+        {
+          "label": "CF from financing",
+          "values": [
+            "5",
+            "-170",
+            "159",
+            "-317",
+            "-41",
+            "-34"
+          ]
+        },
+        {
+          "label": "Dividends paid",
+          "values": [
+            "-32",
+            "—",
+            "-33",
+            "-34",
+            "-34",
+            "-35"
+          ]
+        },
+        {
+          "label": "Net change in cash",
+          "values": [
+            "2",
+            "-25",
+            "1",
+            "-200",
+            "-3",
+            "8"
+          ]
+        }
+      ]
+    },
+    "ratios": {
+      "columns": [
+        "2026E"
+      ],
+      "rows": [
+        {
+          "label": "P/E",
+          "values": [
+            "10.2x"
+          ]
+        },
+        {
+          "label": "EV/EBITDA",
+          "values": [
+            "3.0x"
+          ]
+        },
+        {
+          "label": "EV/EBIT",
+          "values": [
+            "8x"
+          ]
+        },
+        {
+          "label": "P/BV",
+          "values": [
+            "1.5x"
+          ]
+        },
+        {
+          "label": "Dividend Yield",
+          "values": [
+            "7.9%"
+          ]
+        },
+        {
+          "label": "Net Debt / EBITDA",
+          "values": [
+            "0.8x"
+          ]
+        }
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "q": "What is Posti Group Oyj's share price made of?",
+      "a": "The 10.7 EUR share price is split into 13.5 EUR for Postal services, 3.3 EUR for Parcels and freight, and -2.2 EUR for Contract logistics. The businesses add to 14.6 EUR per share before debt and other claims, less cash, which subtract 3.9 EUR per share."
+    },
+    {
+      "q": "Why does Posti Group Oyj trade below its listed peers?",
+      "a": "Postal services is priced at 8.2x forecast 2028 operating profit against a 9.7x industry median, while Parcels and freight is priced at 5.9x against a 7.3x median. Falling mail volumes, parcel-network competition and a 3% parcel margin explain the weaker operating profile."
+    },
+    {
+      "q": "What do analysts forecast for Posti Group Oyj's sales and profit?",
+      "a": "Analysts forecast net sales of 1,464 EURm and operating profit of 73 EURm in 2026, rising to net sales of 1,521 EURm and operating profit of 84 EURm in 2028. Forecast 2028 net earnings are 48 EURm and EPS is 1.2 EUR."
+    },
+    {
+      "q": "What should Posti Group Oyj investors watch?",
+      "a": "The main indicators are 2026 operating profit near 73 EURm, Postal sales near 552 EURm in 2028, Parcels and freight sales near 671 EURm, Contract logistics losses narrowing from 5.4 EURm in 2025, Astra's 40 EURm efficiency target and the proposed 83.3 EURm competition penalty."
+    },
+    {
+      "q": "How does Valuatum's market report work?",
+      "a": "The method takes analysts' forecasts through 2028, splits group profit between Postal services, Parcels and freight and Contract logistics using segment results, compares each business with peer EV/EBIT measures and reads today's 10.7 EUR price back into the businesses. It does not provide a target price or recommendation."
+    }
+  ],
+  "sources": [
+    "Primary data: Valuatum market report on Posti Group Oyj dated 16 December 2026 (10.7 EUR share price, 13.5 EUR Postal services, 3.3 EUR Parcels and freight, -2.2 EUR Contract logistics and -3.9 EUR debt and other claims, less cash).",
+    "Competitor context: Österreichische Post AG at 10.1x 2028 EV/EBIT for Postal services; Deutsche Post AG at 11.8x and InPost S.A. at 10.5x for Parcels and freight; GXO Logistics, Inc. at 18.2x, Kuehne + Nagel International AG at 17.5x and ID Logistics Group SA at 15.6x for Contract logistics. The report qualifies the broader comparison because too few named peers support industry quartiles for Postal services and Parcels and freight, and the 2025/2026 UPS, FedEx and DHL multiples are not like-for-like with 2028 EV/EBIT.",
+    "Market data: POSTI.HE, 10.7 EUR on 16 December 2026; analysts forecast net sales of 1,464 EURm and operating profit of 73 EURm in 2026, rising to net sales of 1,521 EURm and operating profit of 84 EURm in 2028; consensus price data from StockAnalysis.com citing S&P Global."
+  ]
+}
