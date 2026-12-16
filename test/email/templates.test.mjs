@@ -89,6 +89,15 @@ test('the generation-failed email tells the customer what happens next and escap
   assert.match(html, /background:#1B3028/);
 });
 
+test('an order charged on delivery is told its card was not charged, not about a refund', async (t) => {
+  cleanup(t);
+  const { email, sent } = loadEmail();
+  await email.sendGenerationFailedEmail('buyer@example.com', { company: 'Toyota', ticker: '7203.T', notCharged: true });
+  const html = htmlOf(sent[0]);
+  assert.match(html, /Your card has not been charged/);
+  assert.doesNotMatch(html, /refund/);
+});
+
 test('the revision-failed email says the report is unchanged and the allowance untouched', async (t) => {
   cleanup(t);
   const { email, sent } = loadEmail();

@@ -1545,7 +1545,7 @@ async function postBillingCheckout(event) {
       const resolvedTicker = resolveTicker(catalog, one);
       if (!resolvedTicker) {
         return json(400, {
-          error: `We don't cover "${one}" yet — pick a company from the reports page or request coverage.`,
+          error: `We don't cover "${one}" yet — pick a company from the search on the reports page.`,
         });
       }
       if (!coverage.includes(resolvedTicker)) coverage.push(resolvedTicker);

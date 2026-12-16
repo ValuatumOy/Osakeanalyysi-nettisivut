@@ -22,6 +22,8 @@
 // `.IS` is Istanbul, not Iceland (`.IC`). SEARCH_TICKER_VENUES overrides the
 // list (comma-separated suffixes without the dot; US for no suffix).
 
+const globalSearch = require('./global-search');
+
 const REST_BASE = (process.env.WISDOM_REST_BASE || 'https://wisdom.valuatum.com').replace(/\/$/, '');
 const TOKEN = () => process.env.WISDOM_API_TOKEN;
 const TIMEOUT_MS = Number.parseInt(process.env.WISDOM_TIMEOUT_MS || '6000', 10);
@@ -70,15 +72,20 @@ function looksLikeName(query) {
   return /\s/.test(query);
 }
 
-async function fetchWisdom(param, query) {
-  const url = `${REST_BASE}/rest/company?${param}=${encodeURIComponent(query)}`;
+// `target` points the call at another Trunk than Wisdom ({ base, token }): the
+// test worker reads trunkdev, where the test collector lane creates companies.
+async function getJson(path, target = {}, timeoutMs = TIMEOUT_MS) {
+  const base = (target.base || REST_BASE).replace(/\/$/, '');
+  const token = target.base ? target.token : TOKEN();
+  if (!token) throw new Error(target.base ? `no API token for ${base}` : 'WISDOM_API_TOKEN is not set');
+  const url = `${base}/rest/${path}`;
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
   let res;
   try {
     res = await fetch(url, {
       method: 'GET',
-      headers: { authorization: `Bearer ${TOKEN()}`, accept: 'application/json' },
+      headers: { authorization: `Bearer ${token}`, accept: 'application/json' },
       signal: controller.signal,
     });
   } catch (err) {
@@ -90,11 +97,21 @@ async function fetchWisdom(param, query) {
   if (res.status === 401 || res.status === 403) throw new Error(`wisdom auth rejected (${res.status}) — check WISDOM_API_TOKEN`);
   if (!res.ok) throw new Error(`wisdom search ${res.status}: ${res.statusText}`);
 
-  const data = await res.json().catch(() => null);
+  return res.json().catch(() => null);
+}
+
+async function fetchWisdom(param, query, target = {}) {
+  const data = await getJson(`company?${param}=${encodeURIComponent(query)}`, target);
   // The endpoint returns a JSON array; tolerate a {companies:[...]} envelope too.
   if (Array.isArray(data)) return data;
   if (data && Array.isArray(data.companies)) return data.companies;
   return [];
+}
+
+// A model's saved figures: { dataMap: { <period>: { <variable>: value } }, currentYear, ... }.
+// Far bigger than a search answer, so it gets longer.
+async function fetchModelData(fid, target = {}) {
+  return getJson(`modeldata/${encodeURIComponent(fid)}`, target, Math.max(TIMEOUT_MS, 30000));
 }
 
 // Trim an upstream row to what the browser is allowed to see. Drops rows with no
@@ -120,14 +137,27 @@ function dedupe(rows) {
   return out;
 }
 
-// Public API: resolve a user query to a list of covered companies.
-// Returns [] for "not covered" (empty upstream) — never throws for that case.
-async function searchCompanies(rawQuery) {
+// Public API: resolve a user query to a list of companies a fresh report can be
+// ordered for. Returns [] for "not covered" (empty upstream) — never throws for that case.
+//
+// options.global (the shop's picker; GLOBAL_SEARCH_ENABLED on):
+// any listed company, not only the ones in Wisdom. Wisdom's rows come first and
+// are no longer limited to the venues above, because the order's gap fill now
+// fetches a company's missing reports wherever it is listed; after them come
+// companies Wisdom does not have (server/global-search.js), each marked
+// `newCompany`, which the order's gap fill creates in Trunk.
+// Every row is then marked `orderable`, which the Vercel side trusts in place
+// of its own venue list. options.allowNew === false leaves the new companies
+// out (the daily cap on creations, server/lambda/api.js).
+// Callers without options.global (the members area) get exactly the old list.
+async function searchCompanies(rawQuery, options = {}) {
   const query = String(rawQuery || '').trim();
   if (query.length < 1) return [];
   if (!TOKEN()) throw new Error('WISDOM_API_TOKEN is not set');
 
-  const key = query.toLowerCase();
+  const withGlobal = Boolean(options.global) && globalSearch.isEnabled();
+  const allowNew = withGlobal && options.allowNew !== false;
+  const key = `${withGlobal ? (allowNew ? 'g+' : 'g-') : 'w'}:${query.toLowerCase()}`;
   const cached = cacheGet(key);
   if (cached) return cached;
 
@@ -142,12 +172,97 @@ async function searchCompanies(rawQuery) {
     if (rows.length === 0) rows = await fetchWisdom('name', query);
   }
 
-  const result = dedupe(rows.map(toPublic).filter(Boolean))
-    .filter((r) => isCoveredTicker(r.ticker))
-    .sort((a, b) => Number(b.ticker.toUpperCase() === query.toUpperCase()) - Number(a.ticker.toUpperCase() === query.toUpperCase()))
+  const exactFirst = (a, b) => Number(b.ticker.toUpperCase() === query.toUpperCase()) - Number(a.ticker.toUpperCase() === query.toUpperCase());
+  let result = dedupe(rows.map(toPublic).filter(Boolean))
+    .filter((r) => withGlobal || isCoveredTicker(r.ticker))
+    .sort(exactFirst)
     .slice(0, MAX_RESULTS);
+
+  if (withGlobal) {
+    result = result.map((r) => ({ ...r, orderable: true }));
+    if (allowNew && result.length < MAX_RESULTS) {
+      result = [...result, ...(await newCompanies(query, rows))].sort(exactFirst).slice(0, MAX_RESULTS);
+    }
+  }
   cacheSet(key, result);
   return result;
 }
 
-module.exports = { searchCompanies, venueOf, isCoveredTicker, fetchWisdom };
+// Companies for the query that Wisdom does not have, as far as a name and a
+// ticker can tell; the ISIN settles it when the buyer picks one
+// (resolveCompany). A lookup failure leaves the Wisdom rows alone.
+async function newCompanies(query, wisdomRows) {
+  const knownTickers = new Set(wisdomRows.map((row) => String(row.ticker || '').trim().toUpperCase()).filter(Boolean));
+  let found = [];
+  try {
+    found = await globalSearch.searchGlobal(query);
+  } catch (err) {
+    console.warn('search: global company search failed:', err.message);
+    return [];
+  }
+  // The same company under another line (ASML's New York shares in Wisdom vs
+  // ASML.AS) is Wisdom's, not new: the collector would refuse to create it.
+  const knownNames = new Set(wisdomRows.map((row) => nameKey(row.companyName)).filter(Boolean));
+  const candidates = found.filter((c) => !knownTickers.has(c.ticker) && !knownNames.has(nameKey(c.companyName)));
+  // Wisdom's name search misses companies under another spelling ("neste oyj"
+  // found no Neste), so each candidate's ticker is looked up too.
+  const rows = await Promise.all(candidates.map(async (c) => {
+    try {
+      const known = (await wisdomExact('ticker', 'ticker', c.ticker))[0];
+      return { ...(known ? toPublic(known) : c), orderable: true };
+    } catch (err) {
+      console.warn('search: Wisdom ticker check failed, candidate left out:', c.ticker, err.message);
+      return null;
+    }
+  }));
+  return dedupe(rows.filter(Boolean));
+}
+
+// The company behind a picked row, ready to be ordered:
+//   { status: 'ready', company }  company.isin when Wisdom does not have it
+//   { status: 'pending' }         the ISIN is still being looked up; ask again
+//   { status: 'unavailable' }     a new company without a confirmed ISIN
+//   { status: 'unknown' }         not a row the search offers
+// A company Wisdom turns out to have under the ISIN (Toyota under another
+// ticker) comes back as Wisdom's row.
+async function resolveCompany(rawTicker, companyName, options = {}) {
+  const ticker = String(rawTicker || '').trim().toUpperCase();
+  const pick = (rows) => rows.find((row) => row.ticker.toUpperCase() === ticker);
+  let match = pick(await searchCompanies(ticker, { ...options, global: true }));
+  if (!match && companyName) match = pick(await searchCompanies(companyName, { ...options, global: true }));
+  if (!match || !(match.orderable || isCoveredTicker(match.ticker))) return { status: 'unknown' };
+  if (!match.newCompany) return { status: 'ready', company: match };
+
+  const answer = await globalSearch.findIsin(match.ticker, match.companyName);
+  if (answer.status === 'pending') return { status: 'pending' };
+  if (answer.status !== 'found') return { status: 'unavailable' };
+  const known = (await wisdomExact('code', 'companyCode', answer.isin)).map(toPublic).find(Boolean);
+  return { status: 'ready', company: known ? { ...known, orderable: true } : { ...match, isin: answer.isin } };
+}
+
+// A company name without case, accents, punctuation or legal form, for telling
+// two lines of one company apart from two companies ("ASML Holding N.V." and
+// "ASML Holding NV" match; "Toyota Tsusho" and "Toyota Motor" do not).
+const LEGAL_FORMS = new Set(['nv', 'plc', 'oyj', 'abp', 'ab', 'publ', 'asa', 'as', 'a', 's', 'sa', 'se', 'ag', 'inc',
+  'corp', 'corporation', 'co', 'company', 'ltd', 'limited', 'llc', 'holding', 'holdings', 'group', 'the', 'spa', 'bhd', 'berhad', 'kk']);
+function nameKey(name) {
+  return String(name || '')
+    .normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase().replace(/\./g, '').replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, ' ')
+    .split(' ').filter((word) => word && !LEGAL_FORMS.has(word)).join(' ');
+}
+
+// Wisdom's companies with exactly this ticker or ISIN (its filters
+// prefix-match), remembered as long as a search result.
+function wisdomExact(param, field, wanted) {
+  const key = `${param}=${wanted}`;
+  const hit = cacheGet(key);
+  if (hit) return hit;
+  const value = fetchWisdom(param, wanted)
+    .then((rows) => rows.filter((row) => String(row[field] || '').trim().toUpperCase() === wanted));
+  cacheSet(key, value);
+  value.catch(() => cache.delete(key));
+  return value;
+}
+
+module.exports = { searchCompanies, resolveCompany, venueOf, isCoveredTicker, fetchWisdom, fetchModelData };

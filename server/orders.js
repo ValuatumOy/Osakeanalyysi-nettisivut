@@ -111,6 +111,16 @@ function create(input, statePath = STATE_PATH) {
     // and its working state. Server-side only; never in the order-page payload.
     gapFillStatus: null,
     gapFill: null,
+    // A company Wisdom did not have when it was ordered (server/global-search.js):
+    // `isin` keys the gap fill that creates it in Trunk, and `ticker` holds the
+    // listing the buyer chose until the reconciler replaces it with Trunk's own.
+    // Undefined on every other order, which is stored exactly as before.
+    isin: input.isin ? String(input.isin).trim().toUpperCase() : null,
+    newCompany: input.newCompany === true ? true : null,
+    // Charged only on delivery (Stripe manual capture, NEW_COMPANY_MANUAL_CAPTURE):
+    // the reconciler captures the PaymentIntent in deliver() and cancels it in fail().
+    captureOnDelivery: input.captureOnDelivery === true ? true : null,
+    paymentIntentId: input.paymentIntentId || null,
     pdfFileName: input.pdfFileName || null,
     // Set once, on first delivery, and never touched again — pdfFileName itself
     // gets overwritten by every later revision, so this is the only place the

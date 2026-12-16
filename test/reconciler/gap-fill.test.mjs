@@ -28,7 +28,8 @@ const ENV_KEYS = [
 const APPLE = { isin: 'US0378331005', name: 'Apple Inc.' };
 
 // A collector whose checkGapFill answers from `states` in order (the last repeats).
-function fakeCollector(states, { company = APPLE, configured = true } = {}) {
+// and whose model reads as `models` in order (null: cannot be read).
+function fakeCollector(states, { company = APPLE, configured = true, models = [null] } = {}) {
   const requests = [];
   const checks = [];
   return {
@@ -36,6 +37,8 @@ function fakeCollector(states, { company = APPLE, configured = true } = {}) {
     checks,
     isConfigured: () => configured,
     async resolveCompany() { return company; },
+    modelReads: 0,
+    async modelFingerprint() { return models[Math.min(this.modelReads++, models.length - 1)]; },
     async requestGapFill(entry) {
       requests.push(entry);
       return new Date(Date.now() - 1000 * requests.length).toISOString();
@@ -149,6 +152,38 @@ test('the settle delay after delivery holds the render', async (t) => {
   assert.equal(order.gapFillStatus, null);
   assert.ok(Date.parse(order.gapFill.settleUntil) > Date.now());
   assert.deepEqual(submitted, []);
+});
+
+test('the render starts as soon as Trunk has saved the import', async (t) => {
+  const collector = fakeCollector([
+    { state: 'importing', detail: 'submitted', groups: [{ id: 'g1', outcome: 'pending' }] },
+    { state: 'imported', detail: 'delivered', groups: [{ id: 'g1', outcome: 'delivered' }] },
+  ], { models: ['old', 'old', 'old', 'half', 'new', 'new'] });
+  const { reconciler, submitted } = load(t, collector, {
+    GAP_FILL_SETTLE_MS: String(60 * 1000), GAP_FILL_POLL_DELAY_MS: '1', RECONCILER_POLL_DELAY_MS: '1',
+  });
+
+  let order = await newOrder('cs_saved');
+  for (let i = 0; i < 4; i++) { // importing, then delivered (unchanged), half saved, saved
+    await reconciler.advance(order);
+    order = await stored('cs_saved');
+    assert.deepEqual(submitted, [], `no render after look ${i + 1}`);
+  }
+  await reconciler.advance(order);
+  order = await stored('cs_saved');
+  assert.equal(order.gapFillStatus, 'IMPORTED');
+  assert.equal(order.gapFill.modelSaved, true);
+  assert.deepEqual(submitted, [{ companyCode: 'AAPL' }]);
+});
+
+test('a model that never changes holds the render only for the settle time', async (t) => {
+  const collector = fakeCollector([{ state: 'imported', detail: 'delivered', groups: [{ id: 'g1', outcome: 'delivered' }] }], { models: ['same'] });
+  const { reconciler, submitted } = load(t, collector, { GAP_FILL_SETTLE_MS: '0' });
+
+  await reconciler.advance(await newOrder('cs_same'));
+
+  assert.equal((await stored('cs_same')).gapFill.modelSaved, false);
+  assert.deepEqual(submitted, [{ companyCode: 'AAPL' }]);
 });
 
 test('a deferred request is sent again once the resend interval has passed', async (t) => {

@@ -737,18 +737,23 @@
         const mine = ++sequence;
         clearTimeout(timer);
         if (query.length < 2) { close(); return; }
+        const show = (html) => {
+          list.innerHTML = html;
+          list.classList.add('open');
+          input.setAttribute('aria-expanded', 'true');
+        };
+        show(companySearchStatusHtml('searching', 0));
         timer = setTimeout(async () => {
           let results = [];
-          try { results = await window.searchWisdomCompanies(query); } catch (_) { results = []; }
+          let state = 'done';
+          try { results = await window.searchWisdomCompanies(query); } catch (_) { state = 'error'; }
           if (mine !== sequence) return;
-          list.innerHTML = results.slice(0, 6).map(c =>
+          show(results.slice(0, 6).map(c =>
             '<button class="autocomplete-item" type="button" role="option" data-ticker="' + esc(c.ticker) + '" data-name="' + esc(c.companyName) + '">' +
               '<span class="autocomplete-ticker">' + esc(c.ticker) + '</span>' +
               '<span class="autocomplete-name">' + esc(c.companyName) + '</span>' +
               (c.industry ? '<span class="autocomplete-exchange">' + esc(c.industry) + '</span>' : '') +
-            '</button>').join('');
-          list.classList.toggle('open', results.length > 0);
-          input.setAttribute('aria-expanded', results.length > 0 ? 'true' : 'false');
+            '</button>').join('') + companySearchStatusHtml(state, results.length));
         }, 250);
       });
 

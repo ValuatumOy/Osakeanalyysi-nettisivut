@@ -13,6 +13,8 @@ const SECRET_ENV_BY_NAME = {
   'wisdom-api-token': 'WISDOM_API_TOKEN',
   'fmp-import-token': 'FMP_IMPORT_TOKEN',
   'admin-upload-password': 'ADMIN_UPLOAD_PASSWORD',
+  // The test worker's token for trunkdev (TRUNK_REST_BASE), where new companies are created.
+  'trunk-api-token': 'TRUNK_API_TOKEN',
 };
 
 let loaded = null;

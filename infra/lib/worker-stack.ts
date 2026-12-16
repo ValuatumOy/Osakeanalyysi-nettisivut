@@ -80,6 +80,8 @@ export class WorkerStack extends Stack {
         COLLECTOR_IMPORTER_FUNCTION: config.collector.importerFunction,
         COLLECTOR_REPORT_IMPORT_TABLE: config.collector.reportImportTable,
         COLLECTOR_IMPORT_GROUPS_TABLE: config.collector.importGroupsTable,
+        // Where a new company is read back by ISIN once the collector has created it.
+        ...(config.trunkRestBase ? { TRUNK_REST_BASE: config.trunkRestBase } : {}),
         // Reports rendered from a pinned Trunk model (config.engineFidByTicker).
         ENGINE_FID_BY_TICKER: JSON.stringify(config.engineFidByTicker),
         // Delivered fresh reports are published for resale right away. No

@@ -2,6 +2,10 @@
   "buildCommand": null,
   "outputDirectory": null,
   "framework": null,
+  "functions": {
+    "api/create-fresh-checkout.js": { "maxDuration": 60 },
+    "api/search-companies.js": { "maxDuration": 30 }
+  },
   "redirects": [
     {
       "source": "/test-site/:path*",

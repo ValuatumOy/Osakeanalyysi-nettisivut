@@ -70,6 +70,23 @@ export interface StageConfig {
     reportImportTable: string;
     importGroupsTable: string;
   };
+  /**
+   * TRUNK_REST_BASE for the worker: the Trunk the stage's collector lane
+   * creates new companies in, read back by ISIN before rendering
+   * (collector-client.js resolveByIsin). Unset in prod (Wisdom, the search's
+   * own base); trunkdev on test, which needs SSM `trunk-api-token` (the shop's
+   * Wisdom token is refused there).
+   */
+  trunkRestBase?: string;
+  /**
+   * GLOBAL_SEARCH_ENABLED default for the API (context `globalSearchEnabled`
+   * overrides): the fresh-report picker also offers listed companies Wisdom
+   * does not have, found through the collector's `company-lookup` Lambda
+   * (server/global-search.js), which the order's gap fill creates in Trunk.
+   */
+  globalSearchEnabled: boolean;
+  /** NEW_COMPANY_DAILY_CAP for the API: new-company orders per rolling 24 h. */
+  newCompanyDailyCap: number;
 }
 
 export function stageConfig(app: App): StageConfig {
@@ -144,5 +161,8 @@ export function stageConfig(app: App): StageConfig {
           reportImportTable: 'WisdomDataCollector-ReportImportTable21043579-9E2GMRSYT0AS',
           importGroupsTable: 'pdf-dataimport-equity-import-groups-test',
         },
+    trunkRestBase: stage === 'prod' ? undefined : 'https://trunkdev.valuatum.com',
+    globalSearchEnabled: stage !== 'prod',
+    newCompanyDailyCap: stage === 'prod' ? 20 : 50,
   };
 }
