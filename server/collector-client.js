@@ -42,7 +42,7 @@
 
 // The AWS SDK is required lazily, as in server/aws/clients.js, so loading this
 // module never needs it (the local Express server runs without the SDK).
-const { fetchWisdom } = require('./search');
+const { fetchWisdom, fetchModelData } = require('./search');
 
 const IMPORTER_FUNCTION = () => process.env.COLLECTOR_IMPORTER_FUNCTION || '';
 const REPORT_IMPORT_TABLE = () => process.env.COLLECTOR_REPORT_IMPORT_TABLE || '';
@@ -107,17 +107,21 @@ function payloadFor({ isin, name, ticker }) {
   return { backfill: { companies: [entry] }, scope: { enable: [isin] } };
 }
 
+// The Trunk the stage's collector lane writes to: Wisdom unless TRUNK_REST_BASE
+// names another (the test stage: trunkdev, with its own TRUNK_API_TOKEN).
+function trunkTarget() {
+  return process.env.TRUNK_REST_BASE
+    ? { base: process.env.TRUNK_REST_BASE, token: process.env.TRUNK_API_TOKEN }
+    : {};
+}
+
 // Trunk's company for an ISIN, once the gap fill has created it: { ticker, name }
 // of the company the engine will render (a `ValuatumData` model wins, as in
 // resolveCompany), or null while Wisdom has none.
 async function resolveByIsin(isin) {
   const wanted = String(isin || '').trim().toUpperCase();
   if (!ISIN_RE.test(wanted)) return null;
-  // The Trunk the stage's collector lane writes to: Wisdom unless TRUNK_REST_BASE
-  // names another (the test stage: trunkdev, with its own TRUNK_API_TOKEN).
-  const target = process.env.TRUNK_REST_BASE
-    ? { base: process.env.TRUNK_REST_BASE, token: process.env.TRUNK_API_TOKEN }
-    : {};
+  const target = trunkTarget();
   const rows = (await fetchWisdom('code', wanted, target))
     .filter(row => String(row.companyCode || '').trim().toUpperCase() === wanted)
     // Trunk creates the company before it saves the model the engine renders from.
@@ -128,6 +132,41 @@ async function resolveByIsin(isin) {
     ticker: String(preferred.ticker).trim().toUpperCase(),
     name: String(preferred.companyName || '').trim(),
   };
+}
+
+// The figures an import of statements changes, at every period the model holds.
+// Prices and the ratios built on them are left out: they move without an import.
+const STATEMENT_VARIABLES = ['ns', 'ebit', 'dep_total', 'net_earnings', 'equity_total', 'bs_total_assets', 'history'];
+
+// A fingerprint of the statement figures in the model the engine renders, to see
+// when Trunk has saved a delivered import: it changes with the save. (Trunk's
+// REST API does not give a model's save time; `recommendation.lastUpdated` stays
+// as it was.) '' when the company has no such model yet, null when the model
+// could not be read: the caller then goes by time alone. Never throws.
+async function modelFingerprint(isin, pinnedFid) {
+  try {
+    const target = trunkTarget();
+    let fid = pinnedFid;
+    if (!fid) {
+      const wanted = String(isin || '').trim().toUpperCase();
+      const models = (await fetchWisdom('code', wanted, target))
+        .filter(row => String(row.companyCode || '').trim().toUpperCase() === wanted)
+        .flatMap(row => row.models || []);
+      const model = models.find(m => m.analystName === 'ValuatumData');
+      if (!model) return '';
+      fid = model.followedModelId;
+    }
+    if (!fid) return null;
+    const data = await fetchModelData(fid, target);
+    if (!data || !data.dataMap) return null;
+    const figures = Object.keys(data.dataMap).sort()
+      .map(position => [position, ...STATEMENT_VARIABLES.map(name => data.dataMap[position][name] ?? null)]);
+    return require('node:crypto').createHash('sha256')
+      .update(JSON.stringify([fid, data.currentYear, figures])).digest('hex').slice(0, 16);
+  } catch (err) {
+    console.warn('collector-client: could not read the model to see whether it is saved:', err.message);
+    return null;
+  }
 }
 
 // Starts a gap fill. Returns the ISO time taken just before the invoke; the
@@ -274,7 +313,7 @@ async function checkGapFill(isin, requestedAt, now = Date.now()) {
 }
 
 module.exports = {
-  isConfigured, resolveCompany, resolveByIsin, requestGapFill, checkGapFill,
+  isConfigured, resolveCompany, resolveByIsin, modelFingerprint, requestGapFill, checkGapFill,
   // for tests
   payloadFor, groupOutcome, positionLabel,
 };

@@ -13,7 +13,7 @@ const SEARCH_ID = require.resolve('../../server/search.js');
 const ISIN = 'US0378331005';
 const REQUESTED_AT = '2026-11-03T09:14:20.000Z';
 
-function load(t, { rows = [], groups = {}, wisdom = [] } = {}) {
+function load(t, { rows = [], groups = {}, wisdom = [], modelData = {} } = {}) {
   const env = ['COLLECTOR_IMPORTER_FUNCTION', 'COLLECTOR_REPORT_IMPORT_TABLE', 'COLLECTOR_IMPORT_GROUPS_TABLE'];
   const saved = Object.fromEntries(env.map(key => [key, process.env[key]]));
   t.after(() => {
@@ -41,7 +41,13 @@ function load(t, { rows = [], groups = {}, wisdom = [] } = {}) {
   };
   const inject = (id, exports) => { require.cache[id] = { id, filename: id, loaded: true, exports }; };
   inject(CLIENTS_ID, { dynamo: () => dynamo });
-  inject(SEARCH_ID, { async fetchWisdom() { return wisdom; } });
+  inject(SEARCH_ID, {
+    async fetchWisdom() { return wisdom; },
+    async fetchModelData(fid) {
+      if (!modelData[fid]) throw new Error('wisdom search 403');
+      return modelData[fid];
+    },
+  });
   delete require.cache[CLIENT_ID];
   return { client: require(CLIENT_ID), queries };
 }
@@ -170,4 +176,25 @@ test('period labels', () => {
   assert.equal(positionLabel('I#quarterly#20254'), 'Q4/2025');
   assert.equal(positionLabel('I#half#20252'), 'half#20252');
   delete require.cache[CLIENT_ID];
+});
+
+test('the model fingerprint changes with the statements, not with the price', async (t) => {
+  const model = (quarter, price) => ({ currentYear: 2026, dataMap: { 20262: { ns: 10, share_price: price }, ...(quarter ? { 20263: { ns: 11, history: 1 } } : {}) } });
+  const modelData = { 7: model(false, 100) };
+  const wisdom = [{ companyCode: ISIN, models: [{ followedModelId: 6, analystName: 'ValuatumDataSources' }, { followedModelId: 7, analystName: 'ValuatumData' }] }];
+  const { client } = load(t, { wisdom, modelData });
+
+  const before = await client.modelFingerprint(ISIN);
+  assert.match(before, /^[0-9a-f]{16}$/);
+  modelData[7] = model(false, 101);
+  assert.equal(await client.modelFingerprint(ISIN), before);
+  modelData[7] = model(true, 101);
+  assert.notEqual(await client.modelFingerprint(ISIN), before);
+});
+
+test('no ValuatumData model yet is an empty fingerprint; an unreadable one is null', async (t) => {
+  const none = load(t, { wisdom: [{ companyCode: ISIN, models: [{ followedModelId: 6, analystName: 'ValuatumDataSources' }] }] });
+  assert.equal(await none.client.modelFingerprint(ISIN), '');
+  const refused = load(t, { wisdom: [{ companyCode: ISIN, models: [{ followedModelId: 7, analystName: 'ValuatumData' }] }] });
+  assert.equal(await refused.client.modelFingerprint(ISIN), null);
 });

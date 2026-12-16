@@ -141,6 +141,7 @@ function fakeCollector(states, { created = { ticker: '7203.T', name: 'Toyota Mot
     isConfigured: () => true,
     async resolveCompany() { throw new Error('a new company is never looked up by ticker'); },
     async resolveByIsin() { return this.created; },
+    async modelFingerprint() { return null; },
     async requestGapFill(entry) {
       requests.push(entry);
       return new Date(Date.now() - 1000).toISOString();

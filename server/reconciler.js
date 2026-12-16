@@ -128,8 +128,10 @@ const GAP_FILL_MAX_ROUNDS = intEnv('GAP_FILL_MAX_ROUNDS', 4);
 // A deferred request (another import of the company is in flight) is sent again after this.
 const GAP_FILL_RESEND_MS = intEnv('GAP_FILL_RESEND_MS', 3 * 60 * 1000);
 // Trunk saves a delivered import asynchronously (the REST call answers 202);
-// wait this long after the last group is delivered before the engine reads the model.
-const GAP_FILL_SETTLE_MS = intEnv('GAP_FILL_SETTLE_MS', 60 * 1000);
+// after the last group is delivered, the order waits until the model's figures have
+// changed (collector.modelFingerprint), at most this long. The whole time passes
+// when the import changed nothing or the model cannot be read.
+const GAP_FILL_SETTLE_MS = intEnv('GAP_FILL_SETTLE_MS', 5 * 60 * 1000);
 // A new company is in Wisdom only once Trunk has fetched its analyst forecasts
 // and saved its first model, minutes after the import is delivered: the order
 // waits this long for it before it counts as not created.
@@ -750,6 +752,8 @@ async function advanceGapFill(order) {
   // Groups of earlier rounds (doneGroups) stay listed beside the current request's.
   const allGroups = result => [...(gap.doneGroups || []), ...(result.groups || [])];
   const entry = () => ({ isin: gap.isin, name: gap.name, ...(gap.ticker ? { ticker: gap.ticker } : {}) });
+  // The model as it is before an import, to see afterwards that Trunk has saved it.
+  const fingerprint = () => collector.modelFingerprint(gap.isin, ENGINE_FID_BY_TICKER[order.ticker]);
   if (!gap.startedAt) {
     // A new company's order brings its ISIN (and the listing as a candidate
     // ticker); any other order finds its ISIN in Wisdom by the ticker.
@@ -758,8 +762,9 @@ async function advanceGapFill(order) {
       : await collector.resolveCompany(order.ticker);
     if (!company) return finish('NO_ISIN', `Wisdom has no company with ticker ${order.ticker} and a valid ISIN`);
     Object.assign(gap, { isin: company.isin, name: company.name, ...(company.ticker ? { ticker: company.ticker } : {}) });
+    const modelBefore = await fingerprint();
     const requestedAt = await collector.requestGapFill(entry());
-    await save({ startedAt: requestedAt, requestedAt, state: 'waiting', resends: 0, rounds: 1 });
+    await save({ startedAt: requestedAt, requestedAt, modelBefore, state: 'waiting', resends: 0, rounds: 1 });
   }
   const maxWaitMs = order.newCompany ? CREATE_MAX_WAIT_MS : GAP_FILL_MAX_WAIT_MS;
 
@@ -767,7 +772,15 @@ async function advanceGapFill(order) {
   for (;;) {
     const now = Date.now();
     if (gap.settleUntil) {
-      if (now >= Date.parse(gap.settleUntil)) return finish(gap.partial ? 'PARTIAL' : 'IMPORTED', gap.detail);
+      // Saved once the model differs from the one before the import and has
+      // stayed the same for two looks (not read in the middle of the save).
+      const modelNow = gap.modelBefore == null ? null : await fingerprint();
+      const saved = Boolean(modelNow) && modelNow !== gap.modelBefore && modelNow === gap.modelNow;
+      if (saved || now >= Date.parse(gap.settleUntil)) {
+        Object.assign(gap, { modelSaved: saved });
+        return finish(gap.partial ? 'PARTIAL' : 'IMPORTED', gap.detail);
+      }
+      if (modelNow && modelNow !== gap.modelNow) await save({ modelNow });
     } else {
       const result = await collector.checkGapFill(gap.isin, gap.requestedAt, now);
       if (result.state === 'imported' && result.more && (gap.rounds || 1) < GAP_FILL_MAX_ROUNDS) {
@@ -795,7 +808,13 @@ async function advanceGapFill(order) {
         const requestedAt = await collector.requestGapFill(entry());
         await save({ requestedAt, state: 'deferred', detail: result.detail, resends: (gap.resends || 0) + 1 });
       } else if (result.state !== gap.state || result.detail !== gap.detail) {
-        await save({ state: result.state, detail: result.detail || '', groups: allGroups(result) });
+        // Submitted, not yet delivered: the latest model without this group
+        // (an earlier round, or another import, may have been saved since).
+        const modelBefore = result.state === 'importing' ? await fingerprint() : null;
+        await save({
+          state: result.state, detail: result.detail || '', groups: allGroups(result),
+          ...(modelBefore != null ? { modelBefore } : {}),
+        });
       }
       if (now - Date.parse(gap.startedAt) >= maxWaitMs) {
         return finish('TIMEOUT', `still ${gap.state} after ${Math.round(maxWaitMs / 60000)} min: ${gap.detail}`);
