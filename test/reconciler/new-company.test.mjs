@@ -117,13 +117,18 @@ test('resolveByIsin finds the created company by its ISIN, preferring the Valuat
   assert.deepEqual(wisdomCalls, [['code', ISIN]]);
 });
 
+test('resolveByIsin does not take a company whose model Trunk has not saved yet', async (t) => {
+  const { client } = loadClient(t, { wisdom: [{ companyCode: ISIN, ticker: '7203.T', companyName: 'Toyota', models: [] }] });
+  assert.equal(await client.resolveByIsin(ISIN), null);
+});
+
 // ── reconciler.js ───────────────────────────────────────────────────────────
 
 const ENV_KEYS = [
   'ORDERS_STATE_PATH', 'ORDERS_TABLE', 'REPORT_PDF_BUCKET', 'FRESH_IMPORT_ENABLED',
   'RECONCILER_POLL_WINDOW_MS', 'ENGINE_FID_BY_TICKER', 'GAP_FILL_ENABLED',
   'GAP_FILL_MAX_WAIT_MS', 'GAP_FILL_RESEND_MS', 'GAP_FILL_SETTLE_MS', 'GAP_FILL_POLL_DELAY_MS',
-  'RECONCILER_POLL_DELAY_MS', 'CREATE_MAX_WAIT_MS', 'GAP_FILL_MAX_ROUNDS',
+  'RECONCILER_POLL_DELAY_MS', 'CREATE_MAX_WAIT_MS', 'CREATE_SAVE_WAIT_MS', 'GAP_FILL_MAX_ROUNDS',
 ];
 
 function fakeCollector(states, { created = { ticker: '7203.T', name: 'Toyota Motor Corporation' } } = {}) {
@@ -282,6 +287,33 @@ test('a company the collector refused is never rendered: the order fails and the
   assert.equal(order.paymentHold, 'released');
   const failed = sent.find(m => m.kind === 'failed');
   assert.equal(failed.meta.notCharged, true);
+});
+
+test('a company Trunk is still saving after the import is waited for, then rendered', async (t) => {
+  const collector = fakeCollector([{ state: 'imported', detail: '8 documents submitted', groups: [{ id: 'g1', outcome: 'delivered' }] }], { created: null });
+  const { reconciler, submitted, sent } = load(t, collector);
+  await reconciler.advance(await newCompanyOrder('cs_new_8'));
+  let order = await stored('cs_new_8');
+  assert.equal(order.status, 'IMPORTING');
+  assert.equal(order.gapFillStatus, 'IMPORTED');
+  assert.equal(order.attempts || 0, 0);
+  assert.deepEqual(submitted, []);
+  assert.deepEqual(sent, []);
+
+  collector.created = { ticker: '7203.T', name: 'Toyota Motor Corporation' };
+  await reconciler.advance(order);
+  order = await stored('cs_new_8');
+  assert.equal(order.status, 'RENDERING');
+  assert.deepEqual(submitted, [{ companyCode: '7203.T' }]);
+  assert.equal(collector.requests.length, 1);
+});
+
+test('a company that never appears after the import fails once the wait is over', async (t) => {
+  const collector = fakeCollector([{ state: 'imported', detail: '8 documents submitted', groups: [] }], { created: null });
+  const { reconciler, submitted } = load(t, collector, { CREATE_SAVE_WAIT_MS: '0' });
+  await reconciler.advance(await newCompanyOrder('cs_new_9'));
+  assert.equal((await stored('cs_new_9')).status, 'FAILED');
+  assert.deepEqual(submitted, []);
 });
 
 test('an order charged at checkout is told nothing about a hold when it fails', async (t) => {

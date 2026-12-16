@@ -130,6 +130,10 @@ const GAP_FILL_RESEND_MS = intEnv('GAP_FILL_RESEND_MS', 3 * 60 * 1000);
 // Trunk saves a delivered import asynchronously (the REST call answers 202);
 // wait this long after the last group is delivered before the engine reads the model.
 const GAP_FILL_SETTLE_MS = intEnv('GAP_FILL_SETTLE_MS', 60 * 1000);
+// A new company is in Wisdom only once Trunk has fetched its analyst forecasts
+// and saved its first model, minutes after the import is delivered: the order
+// waits this long for it before it counts as not created.
+const CREATE_SAVE_WAIT_MS = intEnv('CREATE_SAVE_WAIT_MS', 20 * 60 * 1000);
 const GAP_FILL_POLL_DELAY_MS = intEnv('GAP_FILL_POLL_DELAY_MS', 15 * 1000);
 // Ticker -> Trunk followed model the engine renders, instead of its default
 // pick (the `ValuatumDataSources` FMP model). For a company whose statements
@@ -808,14 +812,25 @@ async function advanceGapFill(order) {
 
 // After a new company's gap fill: the company Trunk now holds under the order's
 // ISIN, whose ticker the engine looks it up by (the collector may have verified
-// another listing than the one the buyer picked). No company means the creation
-// did not happen, and there is nothing to render: the order fails (and, charged
-// on delivery, is not charged). Returns the updated order, or null after fail().
+// another listing than the one the buyer picked). After a delivered import Trunk
+// is still saving the model, so a missing company is waited for
+// (CREATE_SAVE_WAIT_MS); otherwise no company means the creation did not happen,
+// and there is nothing to render: the order fails (and, charged on delivery, is
+// not charged). Returns the updated order, or null after fail() or while waiting
+// (the next sweep looks again).
 // A Wisdom error throws: transient, retried on the next sweep.
 async function adoptCreatedCompany(order) {
-  const company = await collector.resolveByIsin(order.isin);
+  const gap = order.gapFill || {};
+  const delivered = ['IMPORTED', 'PARTIAL'].includes(order.gapFillStatus) ? Date.parse(gap.finishedAt) : NaN;
+  const saveDeadline = delivered + CREATE_SAVE_WAIT_MS;
+  const windowDeadline = pollWindowDeadline();
+  let company = await collector.resolveByIsin(order.isin);
+  while (!company && Date.now() < saveDeadline) {
+    if (Date.now() + GAP_FILL_POLL_DELAY_MS >= windowDeadline) return null;
+    await new Promise(resolve => setTimeout(resolve, GAP_FILL_POLL_DELAY_MS));
+    company = await collector.resolveByIsin(order.isin);
+  }
   if (!company) {
-    const gap = order.gapFill || {};
     await fail(order, `the company was not created in Wisdom from ISIN ${order.isin} `
       + `(gap fill ${order.gapFillStatus || 'not run'}${gap.detail ? `: ${gap.detail}` : ''})`);
     return null;

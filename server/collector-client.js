@@ -120,7 +120,8 @@ async function resolveByIsin(isin) {
     : {};
   const rows = (await fetchWisdom('code', wanted, target))
     .filter(row => String(row.companyCode || '').trim().toUpperCase() === wanted)
-    .filter(row => String(row.ticker || '').trim());
+    // Trunk creates the company before it saves the model the engine renders from.
+    .filter(row => String(row.ticker || '').trim() && (row.models || []).length > 0);
   if (rows.length === 0) return null;
   const preferred = rows.find(row => (row.models || []).some(m => m.analystName === 'ValuatumData')) || rows[0];
   return {
