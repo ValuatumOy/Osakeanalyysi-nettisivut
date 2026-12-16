@@ -74,13 +74,13 @@ function looksLikeName(query) {
 
 // `target` points the call at another Trunk than Wisdom ({ base, token }): the
 // test worker reads trunkdev, where the test collector lane creates companies.
-async function fetchWisdom(param, query, target = {}) {
+async function getJson(path, target = {}, timeoutMs = TIMEOUT_MS) {
   const base = (target.base || REST_BASE).replace(/\/$/, '');
   const token = target.base ? target.token : TOKEN();
   if (!token) throw new Error(target.base ? `no API token for ${base}` : 'WISDOM_API_TOKEN is not set');
-  const url = `${base}/rest/company?${param}=${encodeURIComponent(query)}`;
+  const url = `${base}/rest/${path}`;
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), TIMEOUT_MS);
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
   let res;
   try {
     res = await fetch(url, {
@@ -97,11 +97,21 @@ async function fetchWisdom(param, query, target = {}) {
   if (res.status === 401 || res.status === 403) throw new Error(`wisdom auth rejected (${res.status}) — check WISDOM_API_TOKEN`);
   if (!res.ok) throw new Error(`wisdom search ${res.status}: ${res.statusText}`);
 
-  const data = await res.json().catch(() => null);
+  return res.json().catch(() => null);
+}
+
+async function fetchWisdom(param, query, target = {}) {
+  const data = await getJson(`company?${param}=${encodeURIComponent(query)}`, target);
   // The endpoint returns a JSON array; tolerate a {companies:[...]} envelope too.
   if (Array.isArray(data)) return data;
   if (data && Array.isArray(data.companies)) return data.companies;
   return [];
+}
+
+// A model's saved figures: { dataMap: { <period>: { <variable>: value } }, currentYear, ... }.
+// Far bigger than a search answer, so it gets longer.
+async function fetchModelData(fid, target = {}) {
+  return getJson(`modeldata/${encodeURIComponent(fid)}`, target, Math.max(TIMEOUT_MS, 30000));
 }
 
 // Trim an upstream row to what the browser is allowed to see. Drops rows with no
@@ -255,4 +265,4 @@ function wisdomExact(param, field, wanted) {
   return value;
 }
 
-module.exports = { searchCompanies, resolveCompany, venueOf, isCoveredTicker, fetchWisdom };
+module.exports = { searchCompanies, resolveCompany, venueOf, isCoveredTicker, fetchWisdom, fetchModelData };
