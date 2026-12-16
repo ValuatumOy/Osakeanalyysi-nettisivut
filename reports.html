@@ -1069,7 +1069,6 @@
   <div class="rp-toast" id="rpToast" role="status" aria-live="polite"></div>
 
   <script src="js/reportFormat.js"></script>
-  <script src="js/companyPagesData.js"></script>
   <script src="js/script.js"></script>
   <script>
   (function() {
@@ -1096,14 +1095,25 @@
     let wisdomSearchTimer = null;
     let wisdomSearchSequence = 0;
 
+    // The list of company pages is over a megabyte, so the page does not wait for it:
+    // it only adds company-page links and descriptions to what is already shown.
     const searchableCompanies = [];
-    const seenCompanyUrls = new Set();
-    (window.COMPANY_PAGE_CATALOG || []).forEach(function(company) {
-      const urlKey = normalizeUrl(company.url);
-      if (!urlKey || seenCompanyUrls.has(urlKey)) return;
-      seenCompanyUrls.add(urlKey);
-      searchableCompanies.push(company);
+    const companyPagesLoaded = new Promise(function(resolve) {
+      const script = document.createElement('script');
+      script.src = 'js/companyPagesData.js';
+      script.onload = script.onerror = resolve;
+      document.head.appendChild(script);
+    }).then(function() {
+      const seenCompanyUrls = new Set();
+      (window.COMPANY_PAGE_CATALOG || []).forEach(function(company) {
+        const urlKey = normalizeUrl(company.url);
+        if (!urlKey || seenCompanyUrls.has(urlKey)) return;
+        seenCompanyUrls.add(urlKey);
+        searchableCompanies.push(company);
+      });
     });
+    // True on the test site until its catalog has replaced the baked production cards.
+    let catalogLoading = isTestCatalogHost();
 
     function normalize(value) { return String(value || '').trim().toLowerCase(); }
     function normalizeUrl(value) { return String(value || '').replace(/^\//, '').trim().toLowerCase(); }
@@ -1181,6 +1191,7 @@
         fetch('/api/reports', { cache: 'no-store' })
           .then(function(res) { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); }),
         testPages,
+        companyPagesLoaded,
       ])
         .then(function(results) {
           const data = results[0];
@@ -1326,9 +1337,10 @@
     function renderOrderCards(companies) {
       const html = companies.map(orderCardHtml).join('');
       // Left alone when unchanged: a button on it may be opening the checkout.
-      if (html === orderCardsHtml) return;
+      const container = document.getElementById('orderCards');
+      if (html === orderCardsHtml || container.querySelector('[data-loading="1"]')) return;
       orderCardsHtml = html;
-      document.getElementById('orderCards').innerHTML = html;
+      container.innerHTML = html;
     }
     function render() {
       const grid = document.getElementById('catalogGrid');
@@ -1349,7 +1361,7 @@
       const onlySearch = Boolean(searchQuery) && !visibleReports.length && !(filterAccess || filterMarket || filterSector);
       document.getElementById('catalogSub').hidden = Boolean(searchQuery);
       document.getElementById('catalogControls').hidden = onlySearch;
-      count.textContent = searchQuery && !visibleReports.length ? '' : visibleReports.length + ' ready report' + (visibleReports.length === 1 ? '' : 's');
+      count.textContent = catalogLoading || (searchQuery && !visibleReports.length) ? '' : visibleReports.length + ' ready report' + (visibleReports.length === 1 ? '' : 's');
       // The cards are static DOM baked at build time: showing a page means re-appending the
       // visible cards in order (appendChild moves them) and hiding the rest.
       readyReports.forEach(function(report) { report.el.style.display = 'none'; });
@@ -1368,7 +1380,10 @@
         return;
       }
       empty.style.display = 'block';
-      if (!searchQuery) {
+      if (!searchQuery && catalogLoading) {
+        emptyTitle.innerHTML = '<span class="search-spinner" aria-hidden="true"></span> Loading reports…';
+        emptySub.textContent = '';
+      } else if (!searchQuery) {
         emptyTitle.textContent = 'No ready report matches these filters.';
         emptySub.textContent = 'Search above to order a fresh report on any listed company.';
       } else if (wisdomSearchState === 'searching') {
@@ -1443,13 +1458,14 @@
       wisdomSearchResults = [];
       wisdomSearchState = 'idle';
     }
-    function showCatalog() {
-      document.getElementById('catalog').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    function showCatalog(behavior) {
+      document.getElementById('catalog').scrollIntoView({ behavior: behavior || 'smooth', block: 'start' });
     }
     // A company from the search: its card, with the same order button as any other.
     function pickCompany(company) {
       cancelSearch();
       pickedCompany = company;
+      rememberPickedCompany(company);
       searchQuery = company.companyName;
       // The picked company must show whatever the filters were set to.
       filterAccess = filterMarket = filterSector = '';
@@ -1550,6 +1566,8 @@
           }
         });
       });
+    }
+    function bindOrderButtons() {
       ['catalogGrid', 'orderCards'].forEach(function(id) {
         document.getElementById(id).addEventListener('click', function(e) {
           const btn = e.target.closest('[data-generate-company]');
@@ -1715,7 +1733,7 @@
       searchQuery = (params.get('search') || '').trim();
       const ticker = (params.get('freshTicker') || '').trim();
       if (!ticker) pickedCompany = null;
-      else if (!pickedCompany || pickedCompany.ticker !== ticker) pickedCompany = { companyName: searchQuery || ticker, ticker: ticker };
+      else if (!pickedCompany || pickedCompany.ticker !== ticker) pickedCompany = recallPickedCompany(ticker) || { companyName: searchQuery || ticker, ticker: ticker };
       if (pickedCompany) searchQuery = pickedCompany.companyName;
       filterAccess = ['free', 'paid'].includes(params.get('access')) ? params.get('access') : '';
       filterMarket = params.get('market') || '';
@@ -1747,12 +1765,29 @@
       const el = document.getElementById('report-' + id);
       if (el) el.scrollIntoView({ block: 'center' });
     }
-    document.addEventListener('DOMContentLoaded', function() {
-      loadTestCatalogCards().then(start);
-    });
+    document.addEventListener('DOMContentLoaded', start);
     function runRestoredSearch() {
       if (pickedCompany) checkOrderable(pickedCompany, 0);
       else if (searchQuery) searchWisdomForHero(searchQuery);
+    }
+    function showReadyReports() {
+      readyReports = readBakedReports();
+      if (window.SITE_PUBLIC_PRICING && window.SITE_PUBLIC_PRICING.ready) applyReadyPrice(window.SITE_PUBLIC_PRICING);
+      populateFilters();
+      // What the visitor did while the cards loaded wins over the URL's first state;
+      // both are the same, as every change is written to the URL.
+      restoreUrlState();
+      bindCardActions();
+      render();
+      showHashCard();
+    }
+    function applyReadyPrice(pricing) {
+      readyPriceLabel = pricing.ready.shortLabel || pricing.ready.label || readyPriceLabel;
+      readyReports.forEach(function(report) {
+        if (report.isFree) return;
+        const price = report.el.querySelector('.rc-price');
+        if (price) price.textContent = readyPriceLabel;
+      });
     }
     function start() {
       // Read the URL state up front so the search box is correct immediately; it
@@ -1761,13 +1796,23 @@
       const initialSearch = searchQuery;
       bindSearch();
       bindControls();
-      readyReports = readBakedReports();
-      populateFilters();
-      restoreUrlState();
-      bindCardActions();
-      render();
+      bindOrderButtons();
+      if (catalogLoading) {
+        // Not test's cards; a company from the search is shown without waiting for those.
+        document.querySelectorAll('#catalogGrid .report-card').forEach(function(card) { card.style.display = 'none'; });
+        render();
+        loadTestCatalogCards().then(function() {
+          catalogLoading = false;
+          showReadyReports();
+        });
+      } else {
+        showReadyReports();
+      }
       runRestoredSearch();
-      showHashCard();
+      companyPagesLoaded.then(function() {
+        renderAutocomplete();
+        render();
+      });
       window.addEventListener('popstate', function() {
         cancelSearch();
         restoreUrlState();
@@ -1778,19 +1823,14 @@
       // search box: straight to the result when they carry a company, else ready to type.
       if (window.location.hash === '#order-fresh') {
         setTimeout(function() {
-          if (initialSearch) showCatalog();
+          if (initialSearch) showCatalog('instant');
           else document.getElementById('rpSearchInput').focus();
         }, 50);
       }
       if (window.SITE_PUBLIC_PRICING_PROMISE) {
         window.SITE_PUBLIC_PRICING_PROMISE.then(function(pricing) {
           if (!pricing || !pricing.ready) return;
-          readyPriceLabel = pricing.ready.shortLabel || pricing.ready.label || readyPriceLabel;
-          readyReports.forEach(function(report) {
-            if (report.isFree) return;
-            const price = report.el.querySelector('.rc-price');
-            if (price) price.textContent = readyPriceLabel;
-          });
+          applyReadyPrice(pricing);
           if (pricing.fresh) {
             freshPriceLabel = pricing.fresh.shortLabel || pricing.fresh.label || freshPriceLabel;
             render();
