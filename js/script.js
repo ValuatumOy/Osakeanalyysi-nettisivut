@@ -227,6 +227,8 @@ function companySearchStatusHtml(state, shown) {
           openFreshReportCompany({
             companyName: item.dataset.freshName,
             ticker: item.dataset.freshTicker,
+            industry: item.dataset.freshIndustry,
+            exchange: item.dataset.freshExchange,
           });
         }
       });
@@ -255,7 +257,7 @@ function renderAutocomplete(container, companies, wisdomCompanies = [], state = 
     </button>
   `).join('');
   const freshHtml = freshCompanies.map(c => `
-    <button class="autocomplete-item autocomplete-item-fresh" type="button" data-fresh-name="${escapeAttr(c.companyName)}" data-fresh-ticker="${escapeAttr(c.ticker)}" role="option">
+    <button class="autocomplete-item autocomplete-item-fresh" type="button" data-fresh-name="${escapeAttr(c.companyName)}" data-fresh-ticker="${escapeAttr(c.ticker)}" data-fresh-industry="${escapeAttr(c.industry)}" data-fresh-exchange="${escapeAttr(c.exchange)}" role="option">
       <span class="autocomplete-ticker">${escapeHtml(c.ticker)}</span>
       <span class="autocomplete-name">${escapeHtml(c.companyName)}</span>
       <span class="autocomplete-exchange">Generate fresh report</span>
@@ -298,7 +300,19 @@ function openCompanyPage(url) {
   window.location.href = url;
 }
 
+// The picked company's details, carried to the reports page so its card is complete at once.
+function rememberPickedCompany(company) {
+  try { sessionStorage.setItem('pickedCompany', JSON.stringify(company)); } catch { /* the URL carries the name and ticker */ }
+}
+function recallPickedCompany(ticker) {
+  try {
+    const company = JSON.parse(sessionStorage.getItem('pickedCompany'));
+    return company && company.ticker === ticker && company.companyName ? company : null;
+  } catch { return null; }
+}
+
 function openFreshReportCompany(company) {
+  rememberPickedCompany(company);
   const params = new URLSearchParams({
     search: company.companyName || company.ticker,
     freshTicker: company.ticker,
