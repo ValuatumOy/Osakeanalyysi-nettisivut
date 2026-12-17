@@ -1,0 +1,739 @@
+{
+  "id": "verisureplc-17122026",
+  "slug": "verisure-equity-report",
+  "reportKind": "market-first",
+  "companyName": "Verisure plc",
+  "ticker": "VSURE.ST",
+  "exchange": "Stockholm Stock Exchange",
+  "country": "United Kingdom",
+  "sector": "Security & Protection Services",
+  "currency": "EUR",
+  "reportDate": "2026-12-17",
+  "profile": "Sells alarm and safety services to households and small businesses in Europe and Latin America. Customers pay recurring fees for monitoring, alarm checks, response, maintenance and support, while the business also installs equipment and offers senior assistance, video surveillance and smart access products.",
+  "headline": {
+    "currentPrice": "11.3 EUR",
+    "marketCap": "EUR 11.7bn",
+    "enterpriseValue": "EUR 16.3bn"
+  },
+  "otherClaims": {
+    "label": "Debt and other claims, less cash",
+    "value": "-4.4 EUR per share"
+  },
+  "consensusTarget": {
+    "value": "14.7 EUR",
+    "analysts": "11",
+    "range": "11.0-19.0 EUR",
+    "source": "MarketScreener"
+  },
+  "multiples": [
+    {
+      "label": "EV/EBIT 2026",
+      "value": "35x"
+    },
+    {
+      "label": "EV/EBIT 2028",
+      "value": "21x"
+    },
+    {
+      "label": "P/E 2026",
+      "value": "98x"
+    }
+  ],
+  "priceStats": {
+    "week52High": "15.4 EUR",
+    "week52Low": "7.7 EUR",
+    "oneYearChange": "-18%",
+    "threeYearChange": "-27%"
+  },
+  "summary": [
+    "Verisure plc (VSURE.ST, Stockholm Stock Exchange) sells monitored alarm and safety services, installs systems for new customers and provides related support across Europe and Latin America. The share price was 11.3 EUR on 17 December 2026, against market capitalisation of EUR 11.7bn and enterprise value of EUR 16.3bn. In this Valuatum market report dated 17 December 2026, the whole company trades at 35x 2026 operating profit and 21x 2028 operating profit. The analysis therefore reads today’s price through the operating profit analysts forecast, rather than assigning a target price or recommendation. Recurring monitoring fees are the economic centre, while installations provide the route into those subscriptions."
+  ],
+  "thesis": [
+    {
+      "num": "01",
+      "title": "Monitoring dominates",
+      "metric": "91%",
+      "text": "Monitoring accounts for about 91% of the EUR 15.7 businesses add up to before debt and other claims. Its EUR 14.4 per share reflects 21x 2028 forecast operating profit, leaving Installations at EUR 1.4 per share and 18x its forecast profit."
+    },
+    {
+      "num": "02",
+      "title": "Premium needs growth",
+      "metric": "21x",
+      "text": "Monitoring is read at 21x 2028 operating profit and Installations at 17.9x, versus peer medians of 11.4x and 8.5x. The premium rests on recurring subscriptions, nearly 6.5 million subscribers and expected margin expansion rather than today’s margin alone."
+    },
+    {
+      "num": "03",
+      "title": "Watch operating proof",
+      "metric": "26.5%",
+      "text": "The key tests are 2026 adjusted margin around 26.5%, monitoring sales approaching EUR 4.3bn in 2028 and installations reaching about 1.09 million systems. A possible CVC bid is separate: financing of up to EUR 11bn was discussed, but no agreed transaction exists."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Monitoring",
+      "share": "14.4 EUR per share",
+      "economics": "21.0x 2028 operating profit · EUR 711m forecast operating profit · peers about 11.4x",
+      "text": "Monitoring sells monthly alarm and safety services to households and small businesses in Europe and Latin America. External sales were EUR 3.3bn in 2025, and the split reaches EUR 4.3bn in 2028 at a calculated 16% operating margin. The price assigns EUR 14.4 per share to the business, equal to 21x its EUR 711m forecast operating profit and 91% of the EUR 15.7bn businesses add up to before debt and other claims. Listed peers range from 7.5x to 15x, with a median of 11.4x. The premium is linked to nearly 6.5 million subscribers, recurring monthly fees and the possibility of margin expansion. Average monthly revenue per subscriber was EUR 48.1 in the third quarter of 2026 against EUR 12.3 recurring monthly service cost, although new-subscriber acquisition cost was EUR 1,658.2."
+    },
+    {
+      "name": "Installations",
+      "share": "1.4 EUR per share",
+      "economics": "17.9x 2028 operating profit · EUR 79m forecast operating profit · peers about 8.5x",
+      "text": "Installations sells and fits alarm systems for new customers who pay an upfront fee. External sales were EUR 362m in 2025 from 872,600 new systems, while the split reaches EUR 478m in 2028 from about 1.09 million systems at a calculated 16% operating margin. The price assigns EUR 1.4 per share, or 8.6% of the EUR 15.7bn businesses add up to before debt and other claims. That is 17.9x the EUR 79m forecast operating profit, against a peer range of 5.3x to 12.8x and median of 8.5x. The premium treats each installation as the first step in a long subscription relationship. Customer-acquisition cost was EUR 1,513.8 per subscriber in 2025, net of installation fees, so profitability depends on route density, equipment costs and the pace and location of expansion."
+    }
+  ],
+  "coreAnalysis": [
+    {
+      "heading": "What the price pays for",
+      "text": "At 11.3 EUR per share, the businesses add up to EUR 15.7 per share before debt and other claims. Monitoring contributes EUR 14.4 per share and Installations EUR 1.4 per share, while forecast end-2026 debt and other claims less cash subtract EUR 4.4 per share to leave the market price. Monitoring therefore represents about 91% of the businesses’ combined amount and about 90% of the split 2028 operating profit, with EUR 711m against EUR 79m for Installations. The combined enterprise value is EUR 16.3bn for EUR 789m of 2028 forecast operating profit, or about 20.5x. The market is consequently paying for a predominantly recurring-fee business, not simply for equipment fitting. Monitoring’s 2028 sales are split at EUR 4.3bn and Installations’ at EUR 478m, both at calculated 16% operating margins. This makes the price sensitive to subscriber growth, new-system volumes and the degree to which acquisition and service costs fall. The share-price composition is therefore a statement about the duration and quality of future operating profit: most of the amount depends on Monitoring continuing to expand while preserving the economics of its installed customer base."
+    },
+    {
+      "heading": "Why the price is above peers",
+      "text": "The two businesses are read at multiples materially above their listed peers: 21.0x 2028 operating profit for Monitoring versus a peer median of 11.4x, and 17.9x for Installations versus 8.5x. Monitoring’s multiple is above every listed peer, whose range is 7.5x to 15x; Installations is likewise above its 5.3x to 12.8x range. Current margins do not fully explain the difference. Verisure’s whole-company adjusted margin was 25% in 2025, close to ADT’s approximately 25.5% operating margin, while the Monitoring split assumes a 16% 2028 margin. The premium instead reflects scale, recurring revenue and the link between fitting a system and creating a future subscriber. Nearly 6.5 million subscribers were reported in September 2026, with 9.0% annual growth, and 872,600 systems were fitted in 2025. Management also aims for around 10% annual recurring-revenue growth and a progressive rise in adjusted margin to 30% over the long term. The Origin AI agreement provides defined exclusivity in professionally monitored security across Europe and Latin America. These are the operating features that explain the price composition; absent delivery, the peer comparison would become more relevant."
+    },
+    {
+      "heading": "What to watch",
+      "text": "Three operating indicators determine whether the price’s premium has support. First, the 2026 adjusted operating margin is expected around 26.5%, against 25% reported for 2025; the third-quarter adjusted margin was 27.7%. A full-year result near 25% would show little improvement, while approximately 26.5% would meet the stated outlook. Second, Monitoring sales need to approach EUR 4.3bn in 2028 for the split to hold. A slower 9% growth path gives EUR 4.2bn of sales and about EUR 698m of profit. Subscriber additions were 214,593 in the third quarter of 2026, almost unchanged from 214,400 a year earlier, so later additions and the EUR 1,658.2 acquisition cost will show whether growth is becoming harder to buy. Third, installations need to recover from almost flat third-quarter growth of 0.1%. Growth near the 2025 rate of 3.9% points to about 979,000 systems in 2028, while the split requires about 1.09 million and 1.13 million would exceed it. CVC takeover speculation is a separate event risk: banks reportedly offered up to EUR 11bn of financing, but no agreed bid was described."
+    }
+  ],
+  "risks": [
+    "Margin failure (Monitoring and Installations): a 2026 adjusted margin near the 25% reported for 2025 would weaken the evidence for expansion, with the annual adjusted margin as the early warning.",
+    "Subscriber slowdown (Monitoring): additions remaining near 214,593 per quarter would make EUR 4.3bn of 2028 Monitoring sales harder to reach, with quarterly subscriber additions as the early warning.",
+    "Installation stagnation (Installations): growth near the third-quarter 2026 rate of 0.1% would put the approximately 1.09 million 2028 system forecast at risk, with year-on-year installation growth as the early warning.",
+    "Acquisition-cost inflation (Monitoring): a higher cost than EUR 1,658.2 per new subscriber would constrain margin expansion while the customer base grows, with quarterly acquisition cost as the early warning.",
+    "Takeover speculation fading (Whole company): a dropped or absent CVC bid could remove a price-moving event before operating improvement appears, with confirmation of a firm offer as the early warning."
+  ],
+  "catalysts": [
+    "2026 margin delivery (near-term, Monitoring and Installations): an adjusted operating margin around 26.5% would meet the stated outlook and provide evidence of improvement from 25% in 2025.",
+    "Subscriber growth recovery (near-term, Monitoring): renewed quarterly additions above the 214,593 reported in the third quarter of 2026 would support the EUR 4.3bn 2028 sales split.",
+    "Installation acceleration (near-term, Installations): growth materially above 3.9% would point towards more than one million systems in 2028 and strengthen the subscription-entry rationale.",
+    "AI-enabled savings (medium-term, Monitoring and Installations): savings beyond the EUR 80m delivered group-wide in 2025 would increase forecast profit at the same sales base.",
+    "Firm takeover offer (near-term, Whole company): an agreed CVC bid would change the share price from which the business multiples are read."
+  ],
+  "financials": {
+    "note": "All figures in EUR millions unless noted; per-share data in EUR.",
+    "incomeStatement": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Net Sales",
+          "values": [
+            "3,090",
+            "3,408",
+            "3,745",
+            "4,118",
+            "4,452",
+            "4,791"
+          ]
+        },
+        {
+          "label": "EBITDA",
+          "values": [
+            "1,183",
+            "1,376",
+            "1,377",
+            "2,235",
+            "1,711",
+            "1,727"
+          ]
+        },
+        {
+          "label": "EBITDA margin",
+          "values": [
+            "38.3%",
+            "40.4%",
+            "36.8%",
+            "54.3%",
+            "38.4%",
+            "36.1%"
+          ]
+        },
+        {
+          "label": "Depreciation",
+          "values": [
+            "-580",
+            "-1,069",
+            "-1,078",
+            "-1,768",
+            "-1,066",
+            "-938"
+          ]
+        },
+        {
+          "label": "Operating Profit (EBIT)",
+          "values": [
+            "603",
+            "307",
+            "299",
+            "466",
+            "645",
+            "789"
+          ]
+        },
+        {
+          "label": "EBIT margin",
+          "values": [
+            "19.5%",
+            "9.0%",
+            "8.0%",
+            "11.3%",
+            "14.5%",
+            "16.5%"
+          ]
+        },
+        {
+          "label": "Net financial items",
+          "values": [
+            "-534",
+            "-495",
+            "-495",
+            "-432",
+            "-261",
+            "-224"
+          ]
+        },
+        {
+          "label": "Pre-tax Profit",
+          "values": [
+            "69",
+            "-188",
+            "-196",
+            "34",
+            "384",
+            "565"
+          ]
+        },
+        {
+          "label": "Net Earnings",
+          "values": [
+            "29",
+            "-185",
+            "-256",
+            "120",
+            "171",
+            "291"
+          ]
+        },
+        {
+          "label": "EPS",
+          "values": [
+            "57.8",
+            "-0.2",
+            "-0.3",
+            "0.1",
+            "0.2",
+            "0.3"
+          ]
+        },
+        {
+          "label": "DPS",
+          "values": [
+            "463.4",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "Payout ratio",
+          "values": [
+            "802.2%",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        }
+      ]
+    },
+    "balanceSheet": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Tangible assets",
+          "values": [
+            "1,451",
+            "1,574",
+            "1,702",
+            "1,882",
+            "2,035",
+            "2,190"
+          ]
+        },
+        {
+          "label": "Intangibles",
+          "values": [
+            "337",
+            "1,360",
+            "1,394",
+            "1,532",
+            "1,656",
+            "1,783"
+          ]
+        },
+        {
+          "label": "Goodwill",
+          "values": [
+            "769",
+            "7,570",
+            "7,703",
+            "7,703",
+            "7,703",
+            "7,703"
+          ]
+        },
+        {
+          "label": "Other non-current assets",
+          "values": [
+            "1,440",
+            "4,531",
+            "4,461",
+            "3,575",
+            "2,889",
+            "2,359"
+          ]
+        },
+        {
+          "label": "Non-current assets",
+          "values": [
+            "3,997",
+            "15,035",
+            "15,259",
+            "14,692",
+            "14,282",
+            "14,034"
+          ]
+        },
+        {
+          "label": "Inventories",
+          "values": [
+            "296",
+            "316",
+            "282",
+            "335",
+            "362",
+            "390"
+          ]
+        },
+        {
+          "label": "Receivables",
+          "values": [
+            "380",
+            "536",
+            "629",
+            "667",
+            "721",
+            "776"
+          ]
+        },
+        {
+          "label": "Cash & equivalents",
+          "values": [
+            "21",
+            "30",
+            "30",
+            "34",
+            "37",
+            "40"
+          ]
+        },
+        {
+          "label": "Current assets",
+          "values": [
+            "697",
+            "882",
+            "941",
+            "1,036",
+            "1,120",
+            "1,205"
+          ]
+        },
+        {
+          "label": "Assets outside the model's subtotals",
+          "values": [
+            "103",
+            "137",
+            "78",
+            "78",
+            "78",
+            "78"
+          ]
+        },
+        {
+          "label": "Total Assets",
+          "values": [
+            "4,798",
+            "16,054",
+            "16,278",
+            "15,806",
+            "15,481",
+            "15,318"
+          ]
+        },
+        {
+          "label": "Equity",
+          "values": [
+            "-4,229",
+            "5,873",
+            "8,765",
+            "8,884",
+            "9,055",
+            "9,346"
+          ]
+        },
+        {
+          "label": "Long-term debt",
+          "values": [
+            "7,414",
+            "7,580",
+            "4,986",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Short-term debt",
+          "values": [
+            "338",
+            "358",
+            "330",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Long-term liabilities",
+          "values": [
+            "7,565",
+            "7,742",
+            "5,114",
+            "2,449",
+            "2,164",
+            "1,900"
+          ]
+        },
+        {
+          "label": "Current liabilities",
+          "values": [
+            "1,225",
+            "1,315",
+            "1,337",
+            "3,410",
+            "3,199",
+            "3,010"
+          ]
+        },
+        {
+          "label": "Liabilities outside the model's subtotals",
+          "values": [
+            "237",
+            "1,125",
+            "1,062",
+            "1,062",
+            "1,062",
+            "1,062"
+          ]
+        },
+        {
+          "label": "Total liabilities & equity",
+          "values": [
+            "4,798",
+            "16,054",
+            "16,278",
+            "15,806",
+            "15,481",
+            "15,318"
+          ]
+        },
+        {
+          "label": "Net debt",
+          "values": [
+            "7,731",
+            "7,907",
+            "5,285",
+            "4,608",
+            "4,035",
+            "3,504"
+          ]
+        },
+        {
+          "label": "Capital invested",
+          "values": [
+            "3,501",
+            "13,780",
+            "14,050",
+            "13,492",
+            "13,090",
+            "12,849"
+          ]
+        },
+        {
+          "label": "Equity ratio",
+          "values": [
+            "-88.2%",
+            "36.6%",
+            "53.8%",
+            "56.2%",
+            "58.5%",
+            "61.0%"
+          ]
+        },
+        {
+          "label": "Gearing",
+          "values": [
+            "-182.8%",
+            "134.6%",
+            "60.3%",
+            "51.9%",
+            "44.6%",
+            "37.5%"
+          ]
+        },
+        {
+          "label": "Net debt / EBITDA",
+          "values": [
+            "6.5x",
+            "5.7x",
+            "3.8x",
+            "2.1x",
+            "2.4x",
+            "2.0x"
+          ]
+        },
+        {
+          "label": "Current ratio",
+          "values": [
+            "0.6",
+            "0.7",
+            "0.7",
+            "0.3",
+            "0.4",
+            "0.4"
+          ]
+        }
+      ]
+    },
+    "cashFlow": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Cash from operations (Valuatum model)",
+          "values": [
+            "558",
+            "778",
+            "814",
+            "1,878",
+            "1,229",
+            "1,221"
+          ]
+        },
+        {
+          "label": "Operating cash flow (Valuatum calculation)",
+          "values": [
+            "896",
+            "2,112",
+            "1,449",
+            "2,198",
+            "1,423",
+            "1,387"
+          ]
+        },
+        {
+          "label": "Change in working capital",
+          "values": [
+            "52",
+            "106",
+            "8",
+            "10",
+            "7",
+            "7"
+          ]
+        },
+        {
+          "label": "Gross capex",
+          "values": [
+            "610",
+            "12,012",
+            "1,215",
+            "1,180",
+            "638",
+            "671"
+          ]
+        },
+        {
+          "label": "Capex (ex. M&A)",
+          "values": [
+            "-610",
+            "-12,012",
+            "-1,215",
+            "-1,180",
+            "-638",
+            "-671"
+          ]
+        },
+        {
+          "label": "Cash after capex (CFO - gross capex)",
+          "values": [
+            "-52",
+            "-11,234",
+            "-401",
+            "698",
+            "591",
+            "550"
+          ]
+        },
+        {
+          "label": "Free operating cash flow (Valuatum def.)",
+          "values": [
+            "339",
+            "-9,881",
+            "207",
+            "1,018",
+            "785",
+            "716"
+          ]
+        },
+        {
+          "label": "Free cash flow to firm",
+          "values": [
+            "339",
+            "-9,881",
+            "207",
+            "1,018",
+            "785",
+            "716"
+          ]
+        },
+        {
+          "label": "CF from financing",
+          "values": [
+            "144",
+            "10,491",
+            "498",
+            "-674",
+            "-570",
+            "-528"
+          ]
+        },
+        {
+          "label": "Dividends paid",
+          "values": [
+            "—",
+            "-232",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Net change in cash",
+          "values": [
+            "92",
+            "-743",
+            "98",
+            "25",
+            "21",
+            "21"
+          ]
+        }
+      ]
+    },
+    "ratios": {
+      "columns": [
+        "2026E"
+      ],
+      "rows": [
+        {
+          "label": "P/E",
+          "values": [
+            "97.9x"
+          ]
+        },
+        {
+          "label": "EV/EBITDA",
+          "values": [
+            "7.3x"
+          ]
+        },
+        {
+          "label": "EV/EBIT",
+          "values": [
+            "35x"
+          ]
+        },
+        {
+          "label": "P/BV",
+          "values": [
+            "1.3x"
+          ]
+        },
+        {
+          "label": "Dividend Yield",
+          "values": [
+            "1.4%"
+          ]
+        },
+        {
+          "label": "ROE",
+          "values": [
+            "11.3%"
+          ]
+        }
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "q": "What is Verisure plc's share price made of?",
+      "a": "The 11.3 EUR share price is split into EUR 14.4 per share for Monitoring and EUR 1.4 per share for Installations. Debt and other claims less cash subtract EUR 4.4 per share, leaving 11.3 EUR."
+    },
+    {
+      "q": "Why does Verisure trade above its listed peers?",
+      "a": "Monitoring is read at 21.0x 2028 operating profit versus a peer median of 11.4x, while Installations is at 17.9x versus 8.5x. The premium reflects recurring subscriptions, nearly 6.5 million subscribers and the expected link between installations and future monitoring revenue."
+    },
+    {
+      "q": "What do analysts forecast for Verisure's sales and profit?",
+      "a": "Analysts forecast EUR 4,791m of 2028 sales, EUR 789m of operating profit and EUR 291m of net earnings. The split assigns EUR 4.3bn of sales and EUR 711m of operating profit to Monitoring, and EUR 478m of sales and EUR 79m of operating profit to Installations."
+    },
+    {
+      "q": "What should Verisure investors watch?",
+      "a": "The main indicators are the 2026 adjusted margin around 26.5%, Monitoring sales approaching EUR 4.3bn in 2028, subscriber additions after 214,593 in the third quarter of 2026 and installations moving towards approximately 1.09 million systems."
+    },
+    {
+      "q": "How does Valuatum's market report work?",
+      "a": "The analysis keeps analysts’ whole-company forecasts unchanged, splits forecast operating profit between Monitoring and Installations, compares each business with listed peers using 2028 EV/EBIT and reads the 11.3 EUR share price back into the businesses after EUR 4.4 per share of debt and other claims less cash."
+    }
+  ],
+  "sources": [
+    "Primary data: Valuatum market report on Verisure plc dated 17 December 2026 (11.3 EUR share price, EUR 14.4 per share for Monitoring and EUR 1.4 per share for Installations before -4.4 EUR per share of debt and other claims less cash).",
+    "Competitor context: ADT Inc. at 9.5x, Prosegur Compañía de Seguridad, S.A. at 7.5x, SECOM Co., Ltd. at 13.4x and Alarm.com Holdings, Inc. at 15.0x for Monitoring; Napco Security Technologies, Inc. at 12.8x and Resideo Technologies, Inc. at 5.3x for Installations. Peer medians are 11.4x and 8.5x respectively; the report notes that Napco's EV/EBITDA and P/BV figures are outliers excluded from peer averages and medians.",
+    "Market data: VSURE.ST, 11.3 EUR on 17 December 2026; analysts forecast EUR 4,791m of 2028 sales and EUR 789m of 2028 operating profit; the consensus price target source is MarketScreener, based on 11 analysts. Cash-flow figures are Valuatum model calculations and can differ materially from the company's reported cash-flow statement."
+  ]
+}
