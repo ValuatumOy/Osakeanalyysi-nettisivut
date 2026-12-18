@@ -111,6 +111,11 @@
       "reportId": "storaenso-26102026"
     },
     {
+      "slug": "t-drill-equity-report",
+      "ticker": "TDRILL.HE",
+      "reportId": "tdrilloyj-18122026"
+    },
+    {
       "slug": "tesla-equity-report",
       "ticker": "TSLA",
       "reportId": "tesla-26102026-2"

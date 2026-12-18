@@ -1,0 +1,703 @@
+{
+  "id": "tdrilloyj-18122026",
+  "slug": "t-drill-equity-report",
+  "reportKind": "market-first",
+  "companyName": "T-Drill Oyj",
+  "ticker": "TDRILL.HE",
+  "exchange": "—",
+  "country": "—",
+  "sector": "—",
+  "currency": "EUR",
+  "reportDate": "2026-12-18",
+  "profile": "Designs and builds machines that shape and cut metal pipes and tubes. It also installs and maintains the machines and sells tools, spare parts, modernisations and service agreements to industrial and infrastructure customers worldwide.",
+  "headline": {
+    "currentPrice": "7.31 EUR",
+    "marketCap": "EUR 0m",
+    "enterpriseValue": "EUR 4m"
+  },
+  "otherClaims": {
+    "label": "Debt and other claims, less cash",
+    "value": "-4,351.00 EUR per share"
+  },
+  "multiples": [
+    {
+      "label": "EV/EBIT 2026",
+      "value": "0.9x"
+    },
+    {
+      "label": "EV/EBIT 2028",
+      "value": "0.8x"
+    },
+    {
+      "label": "P/E 2026",
+      "value": "0x"
+    }
+  ],
+  "priceStats": {},
+  "summary": [
+    "T-Drill Oyj (TDRILL.HE, —) designs and builds machines for forming and processing metal pipes and tubes, while also providing installation, maintenance, tools, spare parts and service agreements. The shares trade at 7.31 EUR, with market capitalisation of EUR 0m and enterprise value of EUR 4m on 18 December 2026, in this Valuatum market report dated 18 December 2026. Customers operate in heating and cooling, data centres, ships, cars, buildings, water systems and process piping. Exports to more than 50 countries made up almost all of 2025 sales, while the installed base is approximately 2,000 machines.",
+    "The share price is built from two operating businesses before debt. Equipment contributes 3,076.96 EUR per share, based on about EUR 4m of 2028 operating profit and 0.8x that profit; Lifecycle services contributes 1,281.34 EUR per share, based on about EUR 2m of 2028 operating profit and 0.8x. Together they represent 4,358.31 EUR per share before debt and other claims. The forecast debt and other claims, less cash, subtract 4,351.00 EUR per share, leaving 7.31 EUR. The whole company therefore trades at 0.8x 2028 forecast operating profit, versus about 9.5x for listed peers.",
+    "The price sits below the relevant peer benchmarks because both businesses are assigned less than one euro of enterprise value for each euro of forecast operating profit. Equipment is below the industrial machinery lower quartile of 4.9x, while Lifecycle services is below its lowest listed peer at 9.7x. The key tests are whether the doubled assembly space fills, whether the EUR 81.1m order backlog converts into deliveries, whether Equipment sales reach about EUR 25m in 2028, and whether service agreements lift Lifecycle services sales above EUR 8.6m in 2025."
+  ],
+  "thesis": [
+    {
+      "num": "01",
+      "title": "Two profit pools",
+      "metric": "4,358.31",
+      "text": "Equipment and Lifecycle services together account for 4,358.31 EUR per share before debt and other claims. Equipment contributes 3,076.96 EUR per share and Lifecycle services 1,281.34 EUR per share, so the share price is tied to operating profit from two businesses rather than to a separate asset value."
+    },
+    {
+      "num": "02",
+      "title": "Below peer benchmarks",
+      "metric": "0.8x",
+      "text": "Both businesses are priced at 0.8x 2028 forecast operating profit. Equipment sits below the industry lower quartile of 4.9x, while Lifecycle services sits below its lowest listed peer at 9.7x, leaving the market price dependent on whether forecast profit arrives and persists."
+    },
+    {
+      "num": "03",
+      "title": "Capacity and sales",
+      "metric": "EUR 81.1m",
+      "text": "The doubled assembly space was expected to be fully operational in Q4 2026, with shorter lead times during 2027. The EUR 81.1m order backlog at 30 September 2026, 2028 sales forecasts of EUR 25m for Equipment and EUR 10m for Lifecycle services, and service-agreement adoption are the clearest operating tests."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Equipment",
+      "share": "3,076.96 EUR per share",
+      "economics": "0.8x 2028 operating profit · EUR 4m forecast operating profit · industry lower quartile 4.9x, median 8.2x",
+      "text": "Equipment sells machines and integrated solutions for forming and processing metal pipes and tubes. It generated external sales of EUR 21m in 2025, with exports to more than 50 countries making up almost all company sales. The business is assigned about EUR 4m of 2028 operating profit on EUR 25m of sales and a 16% operating margin, giving the share price a 0.8x multiple. That is below the industrial machinery lower quartile of 4.9x, median of 8.2x and upper quartile of 12.2x. The gap reflects the need to fill the assembly factory that doubled in space during 2026, concentration among the ten largest customers, and substitutes including in-house processing, manual forming and ready-made fittings. A EUR 81.1m group backlog supports the capacity case, but it does not show how much belongs to Equipment or when it will be delivered."
+    },
+    {
+      "name": "Lifecycle services",
+      "share": "1,281.34 EUR per share",
+      "economics": "0.8x 2028 operating profit · EUR 2m forecast operating profit · peers 9.7x–17.4x, median 12.8x",
+      "text": "Lifecycle services covers maintenance, technical support, tools, spare parts, modernisations and service agreements for T-Drill machines. External sales were EUR 8.6m in 2025, or 29.4% of company sales, and the installed base was approximately 2,000 machines with typical lives of 10 to 20 years. The split assigns about EUR 2m of 2028 operating profit on EUR 10m of sales and a 16% margin, yet the price pays only 0.8x that profit. Listed peers cost 9.7x to 17.4x, with a 12.8x median. The discount reflects uncertain adoption of recurring service agreements, exposure to the same concentrated customer base and a smaller installed base than mature service-heavy operators. Service sales represented 20.0% of company sales in the first nine months of 2026, below the 29.4% full-year 2025 share, making signed agreements and euro sales more informative than mix alone."
+    }
+  ],
+  "coreAnalysis": [
+    {
+      "heading": "What the price pays for",
+      "text": "The price pays for operating profit from Equipment and Lifecycle services, while the model assigns no separate value to forests, property or other assets. Equipment contributes 3,076.96 EUR per share from about EUR 4m of 2028 operating profit at 0.8x, and Lifecycle services contributes 1,281.34 EUR per share from about EUR 2m at the same multiple. The two pools total 4,358.31 EUR per share before debt and other claims. Forecast claims less cash subtract 4,351.00 EUR per share, leaving the 7.31 EUR share price. The whole-company measure is 0.8x 2028 forecast operating profit, compared with about 9.5x for listed peers. The important point is not the arithmetic but the operating dependency behind it: analysts forecast company sales of EUR 35m and operating profit of EUR 6m in 2028, while the business split assumes Equipment sales of EUR 25m and Lifecycle services sales of EUR 10m, each at a 16% margin. Those assumptions require the expanded factory to generate more machine sales and the installed base to convert into recurring service work. The share price is therefore made of two forecast profit streams with different evidence and different execution tests."
+    },
+    {
+      "heading": "Why the price is below peers",
+      "text": "Equipment is assigned 0.8x 2028 operating profit against an industrial machinery range of 4.9x at the lower quartile, 8.2x at the median and 12.2x at the upper quartile. Lifecycle services is also assigned 0.8x, against listed peers ranging from 9.7x for Konecranes to 17.4x for Atlas Copco, with a 12.8x median. The discounts point to company-specific uncertainty rather than a broad market comparison alone. Equipment has doubled assembly space and still needs orders to fill it; the ten largest customers represented 50.9% of sales in the first nine months of 2026. A delay by one or two major buyers could leave capacity underused and operating costs spread across fewer machines. Lifecycle services depends on owners committing to agreements rather than ordering occasional repairs, while the same customer concentration can flow through the installed base. The comparison also has limits: fewer than three listed Equipment peers required industry quartiles, and the 2028 business sales and margins are the split's estimates rather than standalone analyst forecasts. The market is consequently paying little for forecast profit where visibility, recurring revenue and capacity utilisation remain unproven."
+    },
+    {
+      "heading": "What to watch",
+      "text": "The first operating test is whether the added assembly capacity becomes productive. Management expected it to be fully operational in Q4 2026, with lead times shortening during 2027. Equipment external sales of about EUR 25m in 2028 would match the split, whereas EUR 21m would be close to the EUR 20.6m reported for 2025 despite the larger factory. The EUR 81.1m backlog at 30 September 2026 is useful evidence, but it is group-wide and does not specify delivery timing or business mix. The second test is whether backlog is replenished as deliveries rise; a falling backlog without new orders would weaken the capacity case. For services, annual sales of EUR 10m in 2028 would match the split, while about EUR 9m would be close to the EUR 8.6m reported for 2025. More signed agreements among approximately 2,000 installed machines would make revenue more regular and easier to forecast. Company targets are materially higher than the analyst base: EUR 65m to EUR 75m of 2026 sales at a 25% to 30% margin, about EUR 100m of 2027 sales and a 23% to 27% 2027 operating margin target. Reported results will show whether those targets alter the profit evidence."
+    }
+  ],
+  "risks": [
+    "Customer concentration (Equipment and Lifecycle services): the ten largest customers accounted for 50.9% of sales in the first nine months of 2026, so delayed orders could affect a large share of profit, with the top-ten sales share as the early warning.",
+    "Underused assembly capacity (Equipment): the doubled factory may not fill with orders, leaving staff and premises costs spread over fewer machines, with Equipment sales near EUR 21m rather than EUR 25m as the early warning.",
+    "Service-agreement adoption (Lifecycle services): owners may continue to buy occasional repairs rather than regular agreements, limiting recurring revenue and forecastability, with service sales remaining near EUR 8.6m as the early warning.",
+    "Competitive substitution (Equipment): customers may use in-house processing, manual forming, ready-made fittings or other cutting and tube-spinning machines, with order intake and lead times as the early warning.",
+    "Forecast execution (Group): the 2028 analyst forecast of EUR 35m sales and EUR 6m operating profit may not be reached, with reported sales and margin versus the 2026 estimate of EUR 65m to EUR 75m and 25% to 30% as the early warning."
+  ],
+  "catalysts": [
+    "Capacity utilisation (near-term, Equipment): the added capacity becoming fully operational in Q4 2026 and lead times shortening during 2027 would show that the EUR 81.1m backlog is converting into deliveries.",
+    "Backlog replenishment (near-term, Equipment): deliveries rising while new orders refill the backlog would show demand running ahead of factory capacity.",
+    "Service agreements (medium-term, Lifecycle services): more owners of approximately 2,000 installed machines signing agreements would show recurring service revenue becoming more regular.",
+    "Equipment sales growth (medium-term, Equipment): annual sales approaching EUR 25m in 2028 rather than EUR 21m would show the expanded factory earning its keep.",
+    "Target delivery (medium-term, Group): reported sales and margins approaching about EUR 100m of 2027 sales and the 23% to 27% operating-margin target would show stronger profit generation than the 2028 analyst forecast of EUR 6m."
+  ],
+  "financials": {
+    "note": "All figures in EUR millions unless noted; per-share data in EUR.",
+    "incomeStatement": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Net Sales",
+          "values": [
+            "0",
+            "23",
+            "29",
+            "31",
+            "33",
+            "35"
+          ]
+        },
+        {
+          "label": "EBITDA",
+          "values": [
+            "0",
+            "4",
+            "5",
+            "5",
+            "6",
+            "6"
+          ]
+        },
+        {
+          "label": "EBITDA margin",
+          "values": [
+            "—",
+            "18.3%",
+            "17.3%",
+            "16.8%",
+            "17.0%",
+            "17.1%"
+          ]
+        },
+        {
+          "label": "Depreciation",
+          "values": [
+            "—",
+            "-0",
+            "-0",
+            "-0",
+            "-0",
+            "-0"
+          ]
+        },
+        {
+          "label": "Operating Profit (EBIT)",
+          "values": [
+            "0",
+            "4",
+            "5",
+            "5",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "label": "EBIT margin",
+          "values": [
+            "—",
+            "16.6%",
+            "15.6%",
+            "15.2%",
+            "15.5%",
+            "15.7%"
+          ]
+        },
+        {
+          "label": "Net financial items",
+          "values": [
+            "—",
+            "-0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "Pre-tax Profit",
+          "values": [
+            "0",
+            "4",
+            "5",
+            "5",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "label": "Net Earnings",
+          "values": [
+            "—",
+            "2",
+            "3",
+            "3",
+            "3",
+            "3"
+          ]
+        },
+        {
+          "label": "EPS",
+          "values": [
+            "—",
+            "1,760.6",
+            "2,813.2",
+            "2,900",
+            "3,150",
+            "3,400"
+          ]
+        },
+        {
+          "label": "DPS",
+          "values": [
+            "—",
+            "996",
+            "7,324.2",
+            "2,320",
+            "2,520",
+            "2,720"
+          ]
+        },
+        {
+          "label": "Payout ratio",
+          "values": [
+            "—",
+            "56.6%",
+            "260.3%",
+            "80.0%",
+            "80.0%",
+            "80.0%"
+          ]
+        }
+      ]
+    },
+    "balanceSheet": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Tangible assets",
+          "values": [
+            "—",
+            "2",
+            "2",
+            "2",
+            "2",
+            "2"
+          ]
+        },
+        {
+          "label": "Intangibles",
+          "values": [
+            "—",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "label": "Goodwill",
+          "values": [
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Non-current assets",
+          "values": [
+            "—",
+            "3",
+            "3",
+            "4",
+            "4",
+            "4"
+          ]
+        },
+        {
+          "label": "Inventories",
+          "values": [
+            "—",
+            "5",
+            "6",
+            "7",
+            "7",
+            "8"
+          ]
+        },
+        {
+          "label": "Receivables",
+          "values": [
+            "—",
+            "1",
+            "8",
+            "6",
+            "6",
+            "7"
+          ]
+        },
+        {
+          "label": "Cash & equivalents",
+          "values": [
+            "—",
+            "4",
+            "1",
+            "3",
+            "3",
+            "3"
+          ]
+        },
+        {
+          "label": "Current assets",
+          "values": [
+            "—",
+            "10",
+            "15",
+            "15",
+            "16",
+            "17"
+          ]
+        },
+        {
+          "label": "Total Assets",
+          "values": [
+            "—",
+            "14",
+            "19",
+            "19",
+            "20",
+            "22"
+          ]
+        },
+        {
+          "label": "Equity",
+          "values": [
+            "—",
+            "8",
+            "9",
+            "5",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "label": "Long-term debt",
+          "values": [
+            "—",
+            "2",
+            "1",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Short-term debt",
+          "values": [
+            "—",
+            "0",
+            "0",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Long-term liabilities",
+          "values": [
+            "—",
+            "2",
+            "1",
+            "3",
+            "3",
+            "3"
+          ]
+        },
+        {
+          "label": "Current liabilities",
+          "values": [
+            "—",
+            "4",
+            "8",
+            "11",
+            "11",
+            "12"
+          ]
+        },
+        {
+          "label": "Total liabilities & equity",
+          "values": [
+            "—",
+            "14",
+            "19",
+            "19",
+            "20",
+            "22"
+          ]
+        },
+        {
+          "label": "Net debt",
+          "values": [
+            "—",
+            "-1",
+            "0",
+            "4",
+            "4",
+            "4"
+          ]
+        },
+        {
+          "label": "Capital invested",
+          "values": [
+            "—",
+            "7",
+            "9",
+            "9",
+            "10",
+            "10"
+          ]
+        },
+        {
+          "label": "Equity ratio",
+          "values": [
+            "—",
+            "57.3%",
+            "48.5%",
+            "24.1%",
+            "26.9%",
+            "29.6%"
+          ]
+        },
+        {
+          "label": "Gearing",
+          "values": [
+            "—",
+            "-17.4%",
+            "3.7%",
+            "96.3%",
+            "76.8%",
+            "61.2%"
+          ]
+        },
+        {
+          "label": "Net debt / EBITDA",
+          "values": [
+            "—",
+            "-0.3x",
+            "0.1x",
+            "0.9x",
+            "0.8x",
+            "0.6x"
+          ]
+        },
+        {
+          "label": "Current ratio",
+          "values": [
+            "—",
+            "2.5",
+            "1.8",
+            "1.4",
+            "1.4",
+            "1.5"
+          ]
+        }
+      ]
+    },
+    "cashFlow": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Cash from operations (Valuatum model)",
+          "values": [
+            "—",
+            "-1",
+            "0",
+            "4",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "label": "Operating cash flow (Valuatum calculation)",
+          "values": [
+            "—",
+            "1",
+            "1",
+            "4",
+            "3",
+            "3"
+          ]
+        },
+        {
+          "label": "Change in working capital",
+          "values": [
+            "—",
+            "3",
+            "3",
+            "-1",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "Gross capex",
+          "values": [
+            "—",
+            "4",
+            "0",
+            "1",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "label": "Capex (ex. M&A)",
+          "values": [
+            "—",
+            "-4",
+            "-0",
+            "-1",
+            "-1",
+            "-1"
+          ]
+        },
+        {
+          "label": "Cash after capex (CFO - gross capex)",
+          "values": [
+            "—",
+            "-5",
+            "-0",
+            "3",
+            "3",
+            "3"
+          ]
+        },
+        {
+          "label": "Free operating cash flow (Valuatum def.)",
+          "values": [
+            "—",
+            "-3",
+            "1",
+            "3",
+            "3",
+            "3"
+          ]
+        },
+        {
+          "label": "Free cash flow to firm",
+          "values": [
+            "—",
+            "-5",
+            "-0",
+            "3",
+            "3",
+            "3"
+          ]
+        },
+        {
+          "label": "CF from financing",
+          "values": [
+            "—",
+            "8",
+            "-2",
+            "-2",
+            "-2",
+            "-3"
+          ]
+        },
+        {
+          "label": "Dividends paid",
+          "values": [
+            "—",
+            "—",
+            "-1",
+            "-7",
+            "-2",
+            "-3"
+          ]
+        },
+        {
+          "label": "Net change in cash",
+          "values": [
+            "—",
+            "4",
+            "-2",
+            "1",
+            "0",
+            "0"
+          ]
+        }
+      ]
+    },
+    "ratios": {
+      "columns": [
+        "2026E"
+      ],
+      "rows": [
+        {
+          "label": "P/E",
+          "values": [
+            "0.0x"
+          ]
+        },
+        {
+          "label": "EV/EBITDA",
+          "values": [
+            "0.9x"
+          ]
+        },
+        {
+          "label": "EV/EBIT",
+          "values": [
+            "0.9x"
+          ]
+        },
+        {
+          "label": "P/FCF",
+          "values": [
+            "—"
+          ]
+        },
+        {
+          "label": "P/BV",
+          "values": [
+            "n/a"
+          ]
+        },
+        {
+          "label": "Dividend Yield",
+          "values": [
+            "n/a"
+          ]
+        },
+        {
+          "label": "Net Debt / EBITDA",
+          "values": [
+            "0.9x"
+          ]
+        }
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "q": "What is T-Drill Oyj's share price made of?",
+      "a": "The 7.31 EUR share price is split between Equipment at 3,076.96 EUR per share and Lifecycle services at 1,281.34 EUR per share, less 4,351.00 EUR per share of debt and other claims, less cash. The businesses total 4,358.31 EUR per share before claims."
+    },
+    {
+      "q": "Why does T-Drill Oyj trade below its peers?",
+      "a": "Equipment trades at 0.8x 2028 forecast operating profit versus an industrial machinery lower quartile of 4.9x. Lifecycle services also trades at 0.8x versus listed peers at 9.7x to 17.4x. Capacity utilisation, customer concentration and service-agreement adoption remain unproven."
+    },
+    {
+      "q": "What do analysts forecast for T-Drill Oyj's sales and profit?",
+      "a": "Analysts forecast EUR 35m of sales and EUR 6m of operating profit in 2028. The split assigns EUR 25m of sales and EUR 4m of operating profit to Equipment, and EUR 10m of sales and EUR 2m of operating profit to Lifecycle services."
+    },
+    {
+      "q": "What should T-Drill Oyj investors watch?",
+      "a": "The key indicators are Equipment sales near EUR 25m in 2028, backlog conversion from EUR 81.1m at 30 September 2026, the 50.9% share of sales from the ten largest customers, Lifecycle services sales near EUR 10m and the signing of service agreements."
+    },
+    {
+      "q": "How does Valuatum's market report work?",
+      "a": "The method keeps analysts' forecasts unchanged to 2028, splits forecast operating profit between Equipment and Lifecycle services, compares each business with peers using EV/EBIT and reads the current share price into the resulting business multiples. It explains the price rather than forecasting it."
+    }
+  ],
+  "sources": [
+    "Primary data: Valuatum market report on T-Drill Oyj dated 18 December 2026 (7.31 EUR share price, Equipment and Lifecycle services split).",
+    "Competitor context: Amada Co., Ltd. at 11.6x EV/EBIT 2028 and DMG Mori Co., Ltd. at 7.3x for Equipment; Atlas Copco AB at 17.4x, Sandvik AB (publ) at 12.8x and Konecranes Plc at 9.7x for Lifecycle services. Fewer than three Equipment peers were available, so industrial machinery quartiles of 4.9x, 8.2x and 12.2x are used.",
+    "Market data: TDRILL.HE, 7.31 EUR on 18 December 2026, analysts' forecasts of EUR 35m sales and EUR 6m operating profit in 2028, with consensus data from Valuatum's database. Cash-flow rows are Valuatum's model calculations and may differ materially from the company's reported cash-flow statement."
+  ]
+}
