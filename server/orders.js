@@ -100,6 +100,8 @@ function create(input, statePath = STATE_PATH) {
     currency: input.currency || null,
     status: input.status || STATUS.NEW,
     jobId: input.jobId || null,
+    engineUsername: input.engineUsername || undefined,
+    marketFirst: input.marketFirst || undefined,
     // The engine job behind version 1. `jobId` moves on with every delivered
     // revision or edit, so this is the only place the original's job survives
     // (needed to edit or revise the original again later). Stamped here for

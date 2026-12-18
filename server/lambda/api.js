@@ -13,6 +13,7 @@ const stateStore = require('../aws/catalog-state-store');
 const ordersStore = require('../aws/orders-store');
 const membersStore = require('../members/store');
 const engineJobs = require('../aws/engine-jobs');
+const { checkRevisableReports, purchaseSource } = require('../aws/catalog-revisions');
 const pdfStore = require('../aws/pdf-store');
 const { ensureSecrets } = require('../aws/secrets');
 const { searchCompaniesWithStatus, resolveCompany } = require('../search');
@@ -175,17 +176,6 @@ async function getReportById(event) {
   return json(200, { report: publicReportPayload(report) });
 }
 
-async function checkRevisableReports(reports, sidecars) {
-  const jobIdFor = report => sidecars?.get(report.fileName)?.provenance?.jobId;
-  let jobs = new Map();
-  try {
-    jobs = await engineJobs.getRevisionJobs(reports.map(jobIdFor));
-  } catch (err) {
-    console.warn('Could not verify report revisions:', err.message);
-  }
-  for (const report of reports) report.revisable = engineJobs.canRevise(jobs.get(jobIdFor(report)));
-}
-
 async function getPricing() {
   const pricing = await getPublicPricing(stripe(), { bypassCache: true });
   return json(200, pricing, { 'cache-control': 'no-store, max-age=0' });
@@ -293,9 +283,9 @@ async function postReportPurchases(event) {
     try {
       if (!input.fileName) throw new Error('report fileName is required for revisions');
       const sidecar = await pdfStore.readSidecar(input.fileName);
-      const jobId = sidecar?.provenance?.jobId || null;
-      if (!jobId) {
-        throw new Error(`report ${input.fileName} has no revisable jobId (sidecar provenance missing)`);
+      const source = await purchaseSource(sidecar);
+      if (!source) {
+        throw new Error(`report ${input.fileName} has no verified revision source`);
       }
       await ordersStore.create({
         id: input.sessionId,
@@ -305,7 +295,7 @@ async function postReportPurchases(event) {
         companyName: input.companyName || '',
         ticker: input.ticker || '',
         status: ordersStore.STATUS.DELIVERED,
-        jobId,
+        ...source,
         pdfFileName: input.fileName,
         revisionsAllowed: Number(input.revisionsAllowed || 0),
         amountTotal: input.amountTotal,

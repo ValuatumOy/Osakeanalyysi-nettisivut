@@ -9,6 +9,7 @@ const crypto = require('crypto');
 const catalogAws = require('../aws/catalog-aws');
 const ordersStore = require('../aws/orders-store');
 const engineJobs = require('../aws/engine-jobs');
+const { checkRevisableReports } = require('../aws/catalog-revisions');
 const { validateEditRequest, EditValidationError } = require('../report-edits');
 const editing = require('../order-editing');
 const revisionImages = require('../revision-images');
@@ -222,13 +223,7 @@ function permanentPdfUrl(fileName) {
 async function getReportsList(event) {
   const now = requestNow(event);
   const { catalog, sidecars } = await catalogAws.buildCatalogAws({ now });
-  const jobIdFor = report => sidecars?.get(report.fileName)?.provenance?.jobId;
-  let jobs = new Map();
-  try {
-    jobs = await engineJobs.getRevisionJobs(catalog.reports.map(jobIdFor));
-  } catch (err) {
-    console.warn('Could not verify report revisions:', err.message);
-  }
+  await checkRevisableReports(catalog.reports, sidecars);
   return json(200, {
     week: catalog.week,
     reports: catalog.reports.map(report => ({
@@ -241,7 +236,7 @@ async function getReportsList(event) {
       price: report.price,
       priceLabel: report.priceLabel,
       freePickEligible: quota.freemiumPickEligible(report),
-      revisable: engineJobs.canRevise(jobs.get(jobIdFor(report))),
+      revisable: report.revisable,
     })),
   }, { 'cache-control': 'public, max-age=300' });
 }
@@ -1665,13 +1660,12 @@ async function postReportRevisionsCheckout(event) {
   const { catalog, sidecars } = await catalogAws.buildCatalogAws({ now });
   const report = catalog.reports.find(item => item.id === body.reportId);
   if (!report) return json(404, { error: 'Unknown report' });
-  const jobId = sidecars?.get(report.fileName)?.provenance?.jobId;
-  const jobs = await engineJobs.getRevisionJobs([jobId]);
-  if (!engineJobs.canRevise(jobs.get(jobId))) {
+  await checkRevisableReports([report], sidecars);
+  if (!report.revisable) {
     return json(409, { error: 'This report does not support revisions' });
   }
 
-  const session = await createReadyReportCheckout(stripe(), { ...report, revisable: true }, {
+  const session = await createReadyReportCheckout(stripe(), report, {
     withRevisions: true, userId: profile.userId,
   });
   return json(200, { url: session.url });

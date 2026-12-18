@@ -43,12 +43,17 @@ stub('../../server/members/auth.js', {
   frontendUrl: () => 'https://www.aiequityreports.com/members.html',
 });
 stub('../../server/email.js', { reportError: async () => {} });
+process.env.STAGE = 'prod';
+const owner = 'dot-report-prod-' + 'd'.repeat(28);
 stub('../../server/aws/catalog-aws.js', {
-  buildCatalogAws: async () => ({ catalog: { reports: [report] }, sidecars: new Map([['Fortum.pdf', { provenance: { jobId: 'job' } }]]) }),
+  buildCatalogAws: async () => ({ catalog: { reports: [{ ...report }] }, sidecars: new Map([['Fortum.pdf', state.sidecar]]) }),
 });
 stub('../../server/aws/engine-jobs.js', {
-  getRevisionJobs: async () => new Map([['job', {}]]),
-  canRevise: () => state.revisable,
+  ...require('../../server/aws/engine-jobs.js'),
+  getRevisionJobs: async ids => new Map(ids.map(id => [id, {
+    username: id === 'dot-job' ? owner : 'osakeanalyysi-site', status: 'DONE',
+    snapshotKey: state.revisable ? 'snapshot' : null, templateName: 'osakeanalyysi', params: { companyCode: report.ticker },
+  }])),
 });
 stub('../../server/aws/orders-store.js', { STATUS: { FAILED: 'FAILED' }, get: async id => (id === order.id ? structuredClone(order) : null) });
 stub('../../server/members/store.js', {
@@ -82,6 +87,7 @@ function reset() {
   state.claim = null;
   state.transactionFails = false;
   state.revisable = true;
+  state.sidecar = { provenance: { jobId: 'job' } };
   state.event = { id: 'evt_rev', type: 'checkout.session.completed', data: { object: session } };
 }
 
@@ -93,6 +99,22 @@ test('the member checkout carries the member and leaves the Stripe email to the 
   assert.equal(params.metadata.userId, 'u1');
   assert.equal(params.metadata.withRevisions, 'true');
   assert.equal(params.customer_email, undefined);
+});
+
+test('member library and checkout agree on Dot ownership without sending the engine identity to Stripe', async () => {
+  reset();
+  state.sidecar = { ticker: report.ticker, dot: { jobId: 'dot-job', engineUsername: owner } };
+  const list = async () => JSON.parse((await handler({ routeKey: 'GET /reports', headers: {} })).body).reports;
+  const buy = () => handler({ routeKey: 'POST /billing/report-revisions-checkout', headers: {},
+    body: JSON.stringify({ reportId: report.id, engineUsername: owner }) });
+  assert.equal((await list())[0].revisable, true);
+  assert.equal((await buy()).statusCode, 200);
+  assert.equal(JSON.stringify(state.checkouts.at(-1)).includes(owner), false);
+  const count = state.checkouts.length;
+  delete state.sidecar.dot.engineUsername;
+  assert.equal((await list())[0].revisable, false);
+  assert.equal((await buy()).statusCode, 409);
+  assert.equal(state.checkouts.length, count);
 });
 
 test('an unknown or unrevisable report opens no checkout', async () => {
