@@ -14,7 +14,7 @@
 // Off unless GLOBAL_SEARCH_ENABLED is true and COMPANY_LOOKUP_FUNCTION is set.
 
 const FUNCTION = () => process.env.COMPANY_LOOKUP_FUNCTION || '';
-const SEARCH_TIMEOUT_MS = Number.parseInt(process.env.COMPANY_LOOKUP_SEARCH_TIMEOUT_MS || '5000', 10);
+const SEARCH_TIMEOUT_MS = Number.parseInt(process.env.COMPANY_LOOKUP_SEARCH_TIMEOUT_MS || '10000', 10);
 const ISIN_TIMEOUT_MS = Number.parseInt(process.env.COMPANY_LOOKUP_ISIN_TIMEOUT_MS || '20000', 10);
 const SEARCH_TTL_MS = 10 * 60 * 1000;
 

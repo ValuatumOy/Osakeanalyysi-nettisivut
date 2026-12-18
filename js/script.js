@@ -133,10 +133,17 @@ window.addEventListener('pageshow', function (event) {
 // ── Search functionality ─────────────────────────────
 (function exposeWisdomCompanySearch() {
   const endpoint = '/api/search-companies';
+  // One search at a time: a new one cancels the request still on its way, so a
+  // burst of typing does not leave a queue of searches running on the server.
+  let inFlight = null;
   window.searchWisdomCompanies = async function searchWisdomCompanies(rawQuery) {
     const query = String(rawQuery || '').trim();
+    if (inFlight) inFlight.abort();
     if (!query) return [];
-    const response = await fetch(endpoint + '?q=' + encodeURIComponent(query));
+    const controller = new AbortController();
+    inFlight = controller;
+    const response = await fetch(endpoint + '?q=' + encodeURIComponent(query), { signal: controller.signal })
+      .finally(() => { if (inFlight === controller) inFlight = null; });
     if (!response.ok) throw new Error('Company search returned ' + response.status);
     const data = await response.json();
     return Array.isArray(data.results) ? data.results : [];
@@ -163,6 +170,8 @@ function companySearchStatusHtml(state, shown) {
     const autocomplete = wrap?.parentElement?.querySelector('.search-autocomplete');
     let wisdomMatches = [];
     let debounceTimer = null;
+    // Searches start once typing pauses for this long, not on every letter.
+    const SEARCH_PAUSE_MS = 500;
     let requestSequence = 0;
 
     if (autocomplete) {
@@ -199,7 +208,7 @@ function companySearchStatusHtml(state, shown) {
             c.name.toLowerCase().includes(currentQuery)
           ).slice(0, 6);
           renderAutocomplete(autocomplete, currentLocalMatches, wisdomMatches, state);
-        }, 250);
+        }, SEARCH_PAUSE_MS);
       });
 
       input.addEventListener('keydown', e => {

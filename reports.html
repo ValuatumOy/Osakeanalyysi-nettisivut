@@ -1610,9 +1610,11 @@
         render();
         syncUrlState('replace');
         if (searchQuery) {
+          // Once typing pauses, not on every letter (script.js cancels the
+          // request still running when a new one starts).
           wisdomSearchTimer = setTimeout(function() {
             searchWisdomForHero(searchQuery);
-          }, 250);
+          }, 500);
         }
       });
       input.addEventListener('focus', renderAutocomplete);

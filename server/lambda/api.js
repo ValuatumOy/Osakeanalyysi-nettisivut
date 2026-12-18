@@ -15,7 +15,7 @@ const membersStore = require('../members/store');
 const engineJobs = require('../aws/engine-jobs');
 const pdfStore = require('../aws/pdf-store');
 const { ensureSecrets } = require('../aws/secrets');
-const { searchCompanies, resolveCompany } = require('../search');
+const { searchCompaniesWithStatus, resolveCompany } = require('../search');
 const { getPublicPricing } = require('../stripe-pricing');
 const { companyToken } = require('../reconciler');
 const { sendAdminAlert, reportError } = require('../email');
@@ -221,7 +221,9 @@ async function getSearchCompanies(event) {
   const q = String(event.queryStringParameters?.q || '').trim();
   if (q.length < 1) return json(200, { query: q, results: [] });
   try {
-    const results = await searchCompanies(q, { global: true, allowNew: await newCompanyOrdersOpen() });
+    const { results, complete } = await searchCompaniesWithStatus(q, { global: true, allowNew: await newCompanyOrdersOpen() });
+    // Without the worldwide lookup the rows are partial: no cache may keep them.
+    if (!complete) return json(200, { query: q, results, partial: true }, { 'cache-control': 'no-store' });
     return json(200, { query: q, results }, { 'cache-control': 'public, max-age=60' });
   } catch (err) {
     console.error('search-companies:', err.message);

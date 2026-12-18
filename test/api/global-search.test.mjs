@@ -80,6 +80,26 @@ test('a candidate whose Wisdom check fails is left out, and a lookup outage leav
   assert.deepEqual((await down.search.searchCompanies('nokia', shop)).map(r => r.ticker), ['NOKIA.HE']);
 });
 
+test('a failed lookup marks the answer partial and is not cached; a later search asks again', async (t) => {
+  const { search, calls } = load(t, { query: 'techtronic', companies: new Error('Request aborted') });
+  assert.deepEqual(await search.searchCompaniesWithStatus('techtronic', shop), { results: [], complete: false });
+  const lookup = require(GLOBAL_ID);
+  lookup.clearCache();
+  lookup.invoke = async (payload) => { calls.push(payload); return { companies: [{ companyName: 'Techtronic Industries Company Limited', ticker: '0669.HK' }] }; };
+  const again = await search.searchCompaniesWithStatus('techtronic', shop);
+  assert.equal(again.complete, true);
+  assert.deepEqual(again.results.map(r => r.ticker), ['0669.HK']);
+  assert.equal(calls.filter(c => c.op === 'search').length, 2);
+});
+
+test('one or two letters search Wisdom only; the lookup starts from the third', async (t) => {
+  const { search, calls } = load(t, { query: 'te', wisdom: [{ companyName: 'Telia', ticker: 'TELIA.ST' }], companies: [NESTLE] });
+  assert.deepEqual((await search.searchCompanies('te', shop)).map(r => r.ticker), ['TELIA.ST']);
+  assert.deepEqual(calls, []);
+  await search.searchCompanies('tec', shop);
+  assert.deepEqual(calls.map(c => c.q), ['tec']);
+});
+
 test('past the daily cap, without the flag and in the members area only Wisdom is offered', async (t) => {
   const { search, calls } = load(t, { companies: [NESTLE] });
   assert.deepEqual(await search.searchCompanies('nestle', { global: true, allowNew: false }), []);

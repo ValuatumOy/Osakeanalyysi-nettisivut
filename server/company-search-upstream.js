@@ -1,9 +1,16 @@
 const { isCoveredTicker } = require('./search');
 
 const UPSTREAM = process.env.COMPANY_SEARCH_UPSTREAM || 'https://files.valuatum.com/api/search-companies';
-const TIMEOUT_MS = Number.parseInt(process.env.COMPANY_SEARCH_TIMEOUT_MS || '8000', 10);
+const TIMEOUT_MS = Number.parseInt(process.env.COMPANY_SEARCH_TIMEOUT_MS || '15000', 10);
 
 async function searchCompaniesUpstream(query) {
+  return (await searchCompaniesUpstreamWithStatus(query)).results;
+}
+
+// `partial`: the API's worldwide lookup failed, so these rows are Wisdom's
+// alone and no cache may keep them. The timeout outlasts the API's own wait
+// for that lookup (10 s, a cold start).
+async function searchCompaniesUpstreamWithStatus(query) {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), TIMEOUT_MS);
   try {
@@ -16,10 +23,11 @@ async function searchCompaniesUpstream(query) {
     if (!Array.isArray(data?.results)) throw new Error('upstream returned invalid company results');
     // `orderable` is the API's word that a fresh report can be ordered for the
     // row whatever its venue (global search on); otherwise the venue list decides.
-    return data.results.map(toPublicCompany).filter(Boolean)
+    const results = data.results.map(toPublicCompany).filter(Boolean)
       .filter((company) => company.orderable || isCoveredTicker(company.ticker))
       .sort((a, b) => Number(b.ticker.toUpperCase() === query.toUpperCase()) - Number(a.ticker.toUpperCase() === query.toUpperCase()))
       .slice(0, 10);
+    return { results, partial: data.partial === true };
   } finally {
     clearTimeout(timeout);
   }
@@ -67,4 +75,4 @@ function toBrowserCompany(company) {
   return rest;
 }
 
-module.exports = { searchCompaniesUpstream, resolveForOrder, toBrowserCompany };
+module.exports = { searchCompaniesUpstream, searchCompaniesUpstreamWithStatus, resolveForOrder, toBrowserCompany };

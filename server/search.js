@@ -28,6 +28,8 @@ const REST_BASE = (process.env.WISDOM_REST_BASE || 'https://wisdom.valuatum.com'
 const TOKEN = () => process.env.WISDOM_API_TOKEN;
 const TIMEOUT_MS = Number.parseInt(process.env.WISDOM_TIMEOUT_MS || '6000', 10);
 const MAX_RESULTS = Number.parseInt(process.env.WISDOM_MAX_RESULTS || '10', 10);
+// Shortest query sent to the worldwide lookup (newCompanies).
+const MIN_GLOBAL_QUERY = 3;
 const CACHE_TTL_MS = Number.parseInt(process.env.WISDOM_CACHE_TTL_MS || '60000', 10);
 const DEFAULT_VENUES = 'US,ST,OL,CO,HE,IC,TL,RG,VS';
 
@@ -151,15 +153,22 @@ function dedupe(rows) {
 // out (the daily cap on creations, server/lambda/api.js).
 // Callers without options.global (the members area) get exactly the old list.
 async function searchCompanies(rawQuery, options = {}) {
+  return (await searchCompaniesWithStatus(rawQuery, options)).results;
+}
+
+// As searchCompanies, with `complete: false` when the worldwide lookup failed
+// (a cold lookup can outlast its timeout): the Wisdom rows alone are then not
+// the answer, so neither this cache nor a CDN may keep them.
+async function searchCompaniesWithStatus(rawQuery, options = {}) {
   const query = String(rawQuery || '').trim();
-  if (query.length < 1) return [];
+  if (query.length < 1) return { results: [], complete: true };
   if (!TOKEN()) throw new Error('WISDOM_API_TOKEN is not set');
 
   const withGlobal = Boolean(options.global) && globalSearch.isEnabled();
   const allowNew = withGlobal && options.allowNew !== false;
   const key = `${withGlobal ? (allowNew ? 'g+' : 'g-') : 'w'}:${query.toLowerCase()}`;
   const cached = cacheGet(key);
-  if (cached) return cached;
+  if (cached) return { results: cached, complete: true };
 
   // Route by shape: names (with spaces) go to ?name=, single tokens to ?ticker=.
   // For a single token, if the ticker prefix search comes back empty, fall back
@@ -178,14 +187,19 @@ async function searchCompanies(rawQuery, options = {}) {
     .sort(exactFirst)
     .slice(0, MAX_RESULTS);
 
+  let complete = true;
   if (withGlobal) {
     result = result.map((r) => ({ ...r, orderable: true }));
-    if (allowNew && result.length < MAX_RESULTS) {
-      result = [...result, ...(await newCompanies(query, rows))].sort(exactFirst).slice(0, MAX_RESULTS);
+    // One or two letters fit thousands of listed companies: those queries
+    // stay with Wisdom, and the worldwide lookup starts from the third.
+    if (allowNew && query.length >= MIN_GLOBAL_QUERY && result.length < MAX_RESULTS) {
+      const found = await newCompanies(query, rows);
+      complete = found.complete;
+      result = [...result, ...found.rows].sort(exactFirst).slice(0, MAX_RESULTS);
     }
   }
-  cacheSet(key, result);
-  return result;
+  if (complete) cacheSet(key, result);
+  return { results: result, complete };
 }
 
 // Companies for the query that Wisdom does not have, as far as a name and a
@@ -198,7 +212,7 @@ async function newCompanies(query, wisdomRows) {
     found = await globalSearch.searchGlobal(query);
   } catch (err) {
     console.warn('search: global company search failed:', err.message);
-    return [];
+    return { rows: [], complete: false };
   }
   // The same company under another line (ASML's New York shares in Wisdom vs
   // ASML.AS) is Wisdom's, not new: the collector would refuse to create it.
@@ -215,7 +229,7 @@ async function newCompanies(query, wisdomRows) {
       return null;
     }
   }));
-  return dedupe(rows.filter(Boolean));
+  return { rows: dedupe(rows.filter(Boolean)), complete: true };
 }
 
 // The company behind a picked row, ready to be ordered:
@@ -265,4 +279,4 @@ function wisdomExact(param, field, wanted) {
   return value;
 }
 
-module.exports = { searchCompanies, resolveCompany, venueOf, isCoveredTicker, fetchWisdom, fetchModelData };
+module.exports = { searchCompanies, searchCompaniesWithStatus, resolveCompany, venueOf, isCoveredTicker, fetchWisdom, fetchModelData };
