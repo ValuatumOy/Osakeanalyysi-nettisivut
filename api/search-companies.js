@@ -1,5 +1,5 @@
 const { reportError } = require('../server/email');
-const { searchCompaniesUpstream, resolveForOrder, toBrowserCompany } = require('../server/company-search-upstream');
+const { searchCompaniesUpstreamWithStatus, resolveForOrder, toBrowserCompany } = require('../server/company-search-upstream');
 
 module.exports = async (req, res) => {
   if (req.method !== 'GET') return res.status(405).end();
@@ -24,8 +24,9 @@ module.exports = async (req, res) => {
   }
 
   try {
-    const results = (await searchCompaniesUpstream(query)).map(toBrowserCompany);
-    res.setHeader('Cache-Control', 's-maxage=60, stale-while-revalidate=300');
+    const { results: rows, partial } = await searchCompaniesUpstreamWithStatus(query);
+    const results = rows.map(toBrowserCompany);
+    res.setHeader('Cache-Control', partial ? 'no-store' : 's-maxage=60, stale-while-revalidate=300');
     return res.status(200).json({ query, results });
   } catch (error) {
     console.error('search-companies:', error.message);
