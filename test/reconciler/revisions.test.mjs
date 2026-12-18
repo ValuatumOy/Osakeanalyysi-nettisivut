@@ -342,6 +342,32 @@ function editJob(jobId) {
   };
 }
 
+test('Dot revisions and edits use the owner pinned at purchase', async t => {
+  const statePath = isolate(t);
+  const engine = fakeEngine();
+  const pdfStore = fakePdfStore();
+  const reconciler = loadReconciler({ statePath, engine, email: fakeEmail(), pdfStore });
+  const orders = require(ORDERS_ID);
+  const owner = 'dot-report-prod-' + 'b'.repeat(28);
+  for (const id of ['edit', 'revision']) {
+    orders.create({ id, origin: 'ready', ticker: 'KESKOB.HE', status: orders.STATUS.DELIVERED, jobId: 'dot-job',
+      engineUsername: owner, pdfFileName: 'Base.pdf', revisionsAllowed: 2 }, statePath);
+    if (id === 'edit') orders.claimEdit(id, EDIT, statePath);
+    else orders.claimRevision(id, 'review assumptions', statePath);
+    await reconciler.advance(orders.get(id, statePath));
+    await reconciler.advance(orders.get(id, statePath));
+    const delivered = orders.get(id, statePath);
+    const sidecar = pdfStore.sidecars.get(delivered.pdfFileName);
+    assert.equal(sidecar.hidden, true);
+    assert.equal(sidecar.provenance.engineUsername, owner);
+    assert.equal(sidecar.provenance.jobId, delivered.jobId);
+  }
+  for (const call of [engine.calls.submitRevision[0], engine.calls.submitEdit[0]]) {
+    assert.equal(call.parentJobId, 'dot-job');
+    assert.equal(call.username, owner);
+  }
+});
+
 test('a hand edit: submitted to the engine edit endpoint, delivered as a version of its own, free of charge and without email', async (t) => {
   const statePath = isolate(t);
   const engine = fakeEngine({ getJob: editJob });

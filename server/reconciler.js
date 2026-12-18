@@ -444,6 +444,7 @@ async function deliverRevision(order, job) {
     excludeFromFree: true,
     provenance: {
       sessionId: order.id, jobId: job.jobId, revisionOf: order.jobId,
+      ...(order.engineUsername?.startsWith('dot-report-') ? { engineUsername: order.engineUsername } : {}),
       ...(edit ? { editedBy: edit.editedBy || null } : {}),
     },
   });
@@ -799,6 +800,7 @@ async function advance(order) {
       try {
         ({ jobId: revisionJobId } = await engine.submitEdit({
           parentJobId: order.jobId,
+          ...(order.engineUsername ? { username: order.engineUsername } : {}),
           edits: edit.edits,
           editedBy: edit.editedBy || order.analystName || undefined,
         }));

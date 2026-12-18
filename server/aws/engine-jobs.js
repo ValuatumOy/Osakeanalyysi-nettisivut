@@ -11,8 +11,8 @@ async function getRevisionJobs(jobIds) {
     for (let attempt = 0; keys.length && attempt < 3; attempt += 1) {
       const result = await dynamo().send(new BatchGetCommand({ RequestItems: { [table]: {
         Keys: keys,
-        ProjectionExpression: 'jobId, #status, username, snapshotKey, templateName, params.companyCode',
-        ExpressionAttributeNames: { '#status': 'status' },
+        ProjectionExpression: 'jobId, #status, username, snapshotKey, templateName, params.companyCode, #pipeline',
+        ExpressionAttributeNames: { '#status': 'status', '#pipeline': 'pipeline' },
       } } }));
       for (const job of result.Responses?.[table] || []) jobs.set(job.jobId, job);
       keys = result.UnprocessedKeys?.[table]?.Keys || [];
