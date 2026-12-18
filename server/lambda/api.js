@@ -13,6 +13,7 @@ const stateStore = require('../aws/catalog-state-store');
 const ordersStore = require('../aws/orders-store');
 const membersStore = require('../members/store');
 const engineJobs = require('../aws/engine-jobs');
+const { revisionSource } = require('../revision-source');
 const pdfStore = require('../aws/pdf-store');
 const { ensureSecrets } = require('../aws/secrets');
 const { searchCompanies } = require('../search');
@@ -175,14 +176,17 @@ async function getReportById(event) {
 }
 
 async function checkRevisableReports(reports, sidecars) {
-  const jobIdFor = report => sidecars?.get(report.fileName)?.provenance?.jobId;
+  const sourceFor = report => revisionSource(sidecars?.get(report.fileName));
   let jobs = new Map();
   try {
-    jobs = await engineJobs.getRevisionJobs(reports.map(jobIdFor));
+    jobs = await engineJobs.getRevisionJobs(reports.map(report => sourceFor(report).jobId));
   } catch (err) {
     console.warn('Could not verify report revisions:', err.message);
   }
-  for (const report of reports) report.revisable = engineJobs.canRevise(jobs.get(jobIdFor(report)));
+  for (const report of reports) {
+    const { jobId, username } = sourceFor(report);
+    report.revisable = engineJobs.canRevise(jobs.get(jobId), username);
+  }
 }
 
 async function getPricing() {
@@ -243,7 +247,7 @@ async function postReportPurchases(event) {
     try {
       if (!input.fileName) throw new Error('report fileName is required for revisions');
       const sidecar = await pdfStore.readSidecar(input.fileName);
-      const jobId = sidecar?.provenance?.jobId || null;
+      const { jobId, username: engineUsername } = revisionSource(sidecar);
       if (!jobId) {
         throw new Error(`report ${input.fileName} has no revisable jobId (sidecar provenance missing)`);
       }
@@ -256,6 +260,8 @@ async function postReportPurchases(event) {
         ticker: input.ticker || '',
         status: ordersStore.STATUS.DELIVERED,
         jobId,
+        // Dot's reports are owned by Dot's engine user; revisions and edits go out under it.
+        engineUsername,
         pdfFileName: input.fileName,
         revisionsAllowed: Number(input.revisionsAllowed || 0),
         amountTotal: input.amountTotal,
@@ -486,7 +492,7 @@ async function versionBaseOf(order, version) {
     let jobId = order.originalJobId || null;
     if (!jobId && order.originalPdfFileName) {
       const sidecar = await pdfStore.readSidecar(order.originalPdfFileName).catch(() => null);
-      jobId = sidecar?.provenance?.jobId || null;
+      jobId = revisionSource(sidecar).jobId;
     }
     return jobId ? { jobId, pdfFileName: order.originalPdfFileName || null } : null;
   }

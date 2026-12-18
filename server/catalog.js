@@ -352,7 +352,8 @@ function buildRawReports(options = {}) {
       // (server/reconciler.js writes it on every delivery), since a forecast
       // revision needs a job to call POST /jobs/{jobId}/revisions against.
       // The raw jobId itself is never exposed here — only this boolean.
-      revisable: Boolean(meta.provenance && meta.provenance.jobId),
+      // A report Dot stored names its job under `dot` (server/aws/engine-jobs.js, revisionSource).
+      revisable: Boolean((meta.provenance && meta.provenance.jobId) || (meta.dot && meta.dot.jobId)),
       // Which order produced this file, for the admin's grouping only: every
       // file of one order — the delivered report and each revised copy — shares
       // the order id, which is what turns fifteen Tesla rows into three chains.

@@ -555,3 +555,30 @@ test('an order without an email revises without endUserEmail, so the engine keep
   assert.equal(engine.calls.submitRevision.length, 1);
   assert.equal(engine.calls.submitRevision[0].endUserEmail, undefined);
 });
+
+// A report Dot stored is owned by Dot's engine user (test/api/dot-report-revisions.test.mjs):
+// the engine 403s a revision or an edit from anyone else, so both go out under the order's owner.
+test('an order on a Dot-owned job revises and edits as that engine user', async (t) => {
+  const statePath = isolate(t);
+  const engine = fakeEngine({ getJob: jobId => ({ jobId, status: 'RUNNING' }) });
+  const reconciler = loadReconciler({ statePath, engine, email: fakeEmail(), pdfStore: fakePdfStore() });
+  const orders = require(ORDERS_ID);
+  const owner = 'dot-report-prod-96326cf51e895a8b72957fcb681f';
+
+  for (const id of ['cs_dot_rev', 'cs_dot_edit']) {
+    orders.create({
+      id, email: 'buyer@example.com', companyName: 'Kesko', ticker: 'KESKOB.HE', origin: 'ready',
+      status: orders.STATUS.DELIVERED, jobId: '01M9G35RTDTR798CG1BN777D6P', pdfFileName: 'Kesko_10122026.pdf', revisionsAllowed: 2,
+    }, statePath);
+    orders.update(id, { engineUsername: owner }, statePath);
+  }
+  orders.claimRevision('cs_dot_rev', 'assume 6% EBIT margin', statePath);
+  await reconciler.advance(orders.get('cs_dot_rev', statePath));
+  assert.equal(engine.calls.submitRevision[0].parentJobId, '01M9G35RTDTR798CG1BN777D6P');
+  assert.equal(engine.calls.submitRevision[0].username, owner);
+
+  orders.claimEdit('cs_dot_edit', EDIT, statePath);
+  await reconciler.advance(orders.get('cs_dot_edit', statePath));
+  assert.equal(engine.calls.submitEdit[0].parentJobId, '01M9G35RTDTR798CG1BN777D6P');
+  assert.equal(engine.calls.submitEdit[0].username, owner);
+});

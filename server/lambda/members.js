@@ -9,6 +9,7 @@ const crypto = require('crypto');
 const catalogAws = require('../aws/catalog-aws');
 const ordersStore = require('../aws/orders-store');
 const engineJobs = require('../aws/engine-jobs');
+const { revisionSource } = require('../revision-source');
 const { validateEditRequest, EditValidationError } = require('../report-edits');
 const editing = require('../order-editing');
 const { searchCompanies } = require('../search');
@@ -221,10 +222,10 @@ function permanentPdfUrl(fileName) {
 async function getReportsList(event) {
   const now = requestNow(event);
   const { catalog, sidecars } = await catalogAws.buildCatalogAws({ now });
-  const jobIdFor = report => sidecars?.get(report.fileName)?.provenance?.jobId;
+  const sourceFor = report => revisionSource(sidecars?.get(report.fileName));
   let jobs = new Map();
   try {
-    jobs = await engineJobs.getRevisionJobs(catalog.reports.map(jobIdFor));
+    jobs = await engineJobs.getRevisionJobs(catalog.reports.map(report => sourceFor(report).jobId));
   } catch (err) {
     console.warn('Could not verify report revisions:', err.message);
   }
@@ -240,7 +241,7 @@ async function getReportsList(event) {
       price: report.price,
       priceLabel: report.priceLabel,
       freePickEligible: quota.freemiumPickEligible(report),
-      revisable: engineJobs.canRevise(jobs.get(jobIdFor(report))),
+      revisable: engineJobs.canRevise(jobs.get(sourceFor(report).jobId), sourceFor(report).username),
     })),
   }, { 'cache-control': 'public, max-age=300' });
 }
@@ -1660,9 +1661,9 @@ async function postReportRevisionsCheckout(event) {
   const { catalog, sidecars } = await catalogAws.buildCatalogAws({ now });
   const report = catalog.reports.find(item => item.id === body.reportId);
   if (!report) return json(404, { error: 'Unknown report' });
-  const jobId = sidecars?.get(report.fileName)?.provenance?.jobId;
+  const { jobId, username } = revisionSource(sidecars?.get(report.fileName));
   const jobs = await engineJobs.getRevisionJobs([jobId]);
-  if (!engineJobs.canRevise(jobs.get(jobId))) {
+  if (!engineJobs.canRevise(jobs.get(jobId), username)) {
     return json(409, { error: 'This report does not support revisions' });
   }
 

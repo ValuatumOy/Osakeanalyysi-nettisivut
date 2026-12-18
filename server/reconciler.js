@@ -801,6 +801,8 @@ async function advance(order) {
           parentJobId: order.jobId,
           edits: edit.edits,
           editedBy: edit.editedBy || order.analystName || undefined,
+          // The engine edits a job only for its owner, as with revisions below.
+          ...(order.engineUsername ? { username: order.engineUsername } : {}),
         }));
       } catch (err) {
         if (err.status === 409) {
