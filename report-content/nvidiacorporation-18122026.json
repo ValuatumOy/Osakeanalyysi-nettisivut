@@ -1,0 +1,776 @@
+{
+  "id": "nvidiacorporation-18122026",
+  "slug": "nvidia-equity-report",
+  "reportKind": "market-first",
+  "companyName": "NVIDIA Corporation",
+  "ticker": "NVDA",
+  "exchange": "NASDAQ Global Select",
+  "country": "United States",
+  "sector": "Semiconductors",
+  "currency": "USD",
+  "reportDate": "2026-12-18",
+  "profile": "Designs chips and software for modern computing. Its graphics processors, networking equipment and programmes serve artificial intelligence, data centres, gaming PCs, professional workstations and car computers, while cloud operators, server makers, computer makers, carmakers and software developers build products and services on its platforms.",
+  "headline": {
+    "currentPrice": "138 USD",
+    "marketCap": "USD 3.32tn",
+    "enterpriseValue": "USD 3.11tn"
+  },
+  "otherClaims": {
+    "label": "Cash, less debt and other claims",
+    "value": "+8.49 USD per share"
+  },
+  "consensusTarget": {
+    "value": "232 USD",
+    "analysts": "58",
+    "range": "135-350 USD",
+    "source": "Investing.com"
+  },
+  "multiples": [
+    {
+      "label": "EV/EBIT 2027",
+      "value": "11x"
+    },
+    {
+      "label": "EV/EBIT 2029",
+      "value": "5.2x"
+    },
+    {
+      "label": "P/E 2027",
+      "value": "13x"
+    }
+  ],
+  "priceStats": {
+    "week52High": "243 USD",
+    "week52Low": "118 USD",
+    "oneYearChange": "-21%",
+    "threeYearChange": "+175%"
+  },
+  "summary": [
+    "NVIDIA Corporation (NVDA, NASDAQ Global Select) designs chips, networking equipment and software for artificial intelligence, data centres, gaming, professional workstations and cars. Its share price was 138 USD on 18 December 2026, against market capitalisation of USD 3.32tn and enterprise value of USD 3.11tn. In this Valuatum market report dated 18 December 2026, the operating profit forecast for 2029 is USD 603,616m, while analysts’ consensus forecast is USD 604bn. The central question is not a target valuation but how much of today’s price is attached to AI Computing, Graphics and the forecast cash position.",
+    "The share price is primarily AI Computing: 117 USD per share, representing 90% of the businesses before cash, and priced at 5.2x its USD 546,168m 2029 operating profit. Graphics contributes 12 USD per share and is also priced at 5.2x forecast operating profit of USD 57,448m. The businesses together contribute 129.3 USD per share. Cash, less debt and other claims, contributes a further 8.49 USD per share, producing the 137.8 USD calculated share price. AI Computing accounts for 90% of 2029 operating profit in the split, while Graphics accounts for 9.5%, so the share price is overwhelmingly a reading on data-centre demand, margins and capacity.",
+    "The whole company trades at 5.2x analysts’ 2029 operating profit, compared with an industry median of about 10x, although fewer than three listed peers could be read and industry quartiles therefore stand in. AI demand, Vera Rubin shipments, power and grid capacity, export rules, USD 390bn of supply commitments and leadership uncertainty shape the reading. Near-term evidence includes fourth-quarter 2027 adjusted operating profit of USD 82.9bn to match consensus, fiscal 2028 sales growth of 75%, AI Computing margins near 66%, and Graphics margins holding above 50%.",
+    ""
+  ],
+  "thesis": [
+    {
+      "num": "01",
+      "title": "What You Pay For",
+      "metric": "117 USD",
+      "text": "AI Computing contributes 117 USD per share, or 90% of the businesses before cash. Its 2029 forecast operating profit is USD 546,168m, and the price assigns it 5.2x that profit. Graphics contributes 12 USD per share, leaving the share price dominated by data-centre economics."
+    },
+    {
+      "num": "02",
+      "title": "Below Industry Peers",
+      "metric": "5.2x",
+      "text": "The whole company is priced at 5.2x 2029 operating profit against an industry median of about 10x. AI Computing and Graphics both sit at 5.2x, while supply commitments, grid constraints and falling add-in board shipments explain why the market does not use the median multiple."
+    },
+    {
+      "num": "03",
+      "title": "Profit Is The Test",
+      "metric": "USD 82.9bn",
+      "text": "Fourth-quarter 2027 adjusted operating profit of USD 82.9bn would match analysts’ forecast and test whether profit is arriving on schedule. Further evidence comes from 75% fiscal 2028 sales growth and AI Computing margins near 66%; a margin nearer 34% would support the market’s caution."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "AI Computing",
+      "share": "117 USD per share",
+      "economics": "5.2x 2029 operating profit · USD 546,168m forecast operating profit · industry lower quartile 5.2x, median 10x",
+      "text": "AI Computing sells AI processors, data-centre networking systems and software to cloud and server providers, as well as computing platforms to automakers. It generated revenue of USD 193,000m from outside customers in the year to January 2026 and operating profit of USD 130,000m, a 67.3% margin. The split assigns 2029 sales of USD 823,000m and operating profit of USD 546,168m at a 66% margin. The market pays 117 USD per share, or 5.2x forecast operating profit. That multiple is below the industry median of 10x and just below the lower quartile of 5.2x before rounding. Supply and capacity commitments of USD 390,000m, possible credit support of up to USD 105,000m, power and grid constraints, and a 44% fall in mainland China accelerator shipments frame the discount."
+    },
+    {
+      "name": "Graphics",
+      "share": "12 USD per share",
+      "economics": "5.2x 2029 operating profit · USD 57,448m forecast operating profit · industry lower quartile 5.2x, median 10x",
+      "text": "Graphics sells GeForce chips for gaming PCs and RTX products for professional workstations. It generated revenue of USD 22,500m and operating profit of USD 9,200m in the year to January 2026, a 40.8% margin. The split assumes 2029 sales of USD 95,500m and operating profit of USD 57,448m at a 60% margin. The price assigns Graphics 12 USD per share and 5.2x forecast operating profit, below the industry median of 10x. The evidence is mixed: the October 2026 quarter produced revenue of USD 9,900m and operating profit of USD 5,300m, but add-in board shipments fell 9.9% and are forecast to decline 9.1% a year from 2025 to 2028. NVIDIA held 89% of desktop boards, leaving limited room to grow in a shrinking market."
+    }
+  ],
+  "coreAnalysis": [
+    {
+      "heading": "What the Price Pays For",
+      "text": "The share price is a concentrated claim on AI Computing rather than an even split between NVIDIA’s businesses. AI Computing contributes 117 USD per share and 90% of the businesses before cash, against 12 USD for Graphics. The split assigns AI Computing 2029 operating profit of USD 546,168m from sales of USD 823,000m, while Graphics contributes USD 57,448m from sales of USD 95,500m. Both businesses are read at 5.2x forecast 2029 operating profit, so the combined businesses contribute 129.3 USD per share. Cash, less debt and other claims, adds 8.49 USD per share. The result is a calculated price of 137.8 USD, close to the stated 138 USD share price. The economic issue is therefore the durability of the forecast margins: AI Computing requires a 66% margin compared with 67.3% in the latest full year, while Graphics requires a rise from 40.8% to 60%. The price structure leaves AI demand, data-centre capacity and AI Computing pricing power as the dominant drivers, with Graphics a smaller but more operationally demanding contribution."
+    },
+    {
+      "heading": "Why the Price Is Below Peers",
+      "text": "The whole company costs 5.2x analysts’ 2029 operating profit of USD 603,616m, versus an industry median of about 10x. Fewer than three listed peers could be read for each business, so semiconductor industry quartiles of 5.2x, 10x and 15.1x stand in; the 5.2x figure is therefore a qualified industry comparison rather than a broad peer average. AI Computing’s discount reflects USD 390,000m of mostly multi-year memory and capacity commitments, possible credit-support exposure of up to USD 105,000m, power and grid limits and export restrictions. Mainland China accelerator shipments fell 44% year on year to 678,000 units in the first half of 2026. Graphics faces a different problem: add-in board shipments fell 9.9% in the third quarter, with a further 9.1% annual decline forecast from 2025 to 2028, despite NVIDIA holding 89% of desktop boards. The low multiple therefore prices in execution, capacity and margin risk rather than simply reflecting a weak historical margin."
+    },
+    {
+      "heading": "What To Watch",
+      "text": "The nearest test is fourth-quarter fiscal 2027 operating profit. Company-wide adjusted operating profit of USD 82.9bn would match analysts’ forecast, following USD 77.9bn in the third quarter, and would test whether the profit path behind the share price is arriving on schedule. Fiscal 2028 sales growth is the next test: management raised the outlook to 75% from 70%, but the headline cannot by itself distinguish delayed orders from weaker demand, so commentary on grid capacity and export rules matters. AI Computing’s margin is the clearest measure of pricing power. A 66% margin in 2029 supports the split, whereas a margin nearer 34%, comparable with AMD’s Data Center margin of 33.7% in the September 2026 quarter, would imply roughly half the forecast profit. Graphics needs operating margin to remain above 50% after the October quarter’s 53.5% margin, rather than returning towards 40.8%. Leadership, the permanent chief executive appointment, USD 500,000m of planned U.S. infrastructure production and the USD 11,900m Hugging Face acquisition are additional execution markers."
+    }
+  ],
+  "risks": [
+    "AI demand and capacity (AI Computing): power, grid or customer funding constraints delay data-centre orders, with the fiscal 2028 sales growth rate against the 75% outlook as the early warning.",
+    "Margin compression (AI Computing): pricing power weakens as rivals scale and the margin moves towards 34%, with the reported segment margin near 66% as the early warning.",
+    "Supply commitments (AI Computing): USD 390,000m of supply and capacity commitments become burdensome if demand slows, with order growth versus committed capacity as the early warning.",
+    "Graphics market contraction (Graphics): add-in board shipments continue declining and the forecast USD 95,500m sales path becomes difficult, with quarterly shipment growth below the prior -9.9% change as the early warning.",
+    "Leadership and execution (AI Computing): the interim chief executive arrangement and delayed filing increase uncertainty around capacity and strategy, with the timing of a permanent appointment as the early warning."
+  ],
+  "catalysts": [
+    "Fourth-quarter fiscal 2027 profit (near-term, AI Computing): adjusted operating profit of USD 82.9bn would match analysts’ forecast and show that profit is arriving on schedule.",
+    "Graphics margin confirmation (near-term, Graphics): operating margin holding above 50% after revenue of USD 9,900m and operating profit of USD 5,300m would support the forecast step-up.",
+    "Fiscal 2028 sales growth (medium-term, AI Computing): growth of 75% would confirm the raised outlook and support the sales behind the split if margins hold.",
+    "Capacity expansion (medium-term, Graphics): additional wafer, substrate and packaging capacity reaching gaming products would allow higher shipment volumes.",
+    "Permanent leadership and infrastructure delivery (long-term, AI Computing): a permanent chief executive and progress towards USD 500,000m of planned U.S. computing infrastructure production would reduce execution uncertainty."
+  ],
+  "financials": {
+    "note": "All figures in USD millions unless noted; per-share data in USD.",
+    "incomeStatement": {
+      "columns": [
+        "2024A",
+        "2025A",
+        "2026A",
+        "2027E",
+        "2028E",
+        "2029E"
+      ],
+      "rows": [
+        {
+          "label": "Net Sales",
+          "values": [
+            "60,922",
+            "130,497",
+            "215,938",
+            "423,945",
+            "725,819",
+            "918,040"
+          ]
+        },
+        {
+          "label": "EBITDA",
+          "values": [
+            "34,480",
+            "83,317",
+            "133,230",
+            "281,909",
+            "477,571",
+            "613,456"
+          ]
+        },
+        {
+          "label": "EBITDA margin",
+          "values": [
+            "56.6%",
+            "63.8%",
+            "61.7%",
+            "66.5%",
+            "65.8%",
+            "66.8%"
+          ]
+        },
+        {
+          "label": "Depreciation",
+          "values": [
+            "-1,508",
+            "-1,864",
+            "-2,843",
+            "-4,190",
+            "-5,747",
+            "-9,840"
+          ]
+        },
+        {
+          "label": "Operating Profit (EBIT)",
+          "values": [
+            "32,972",
+            "81,453",
+            "130,387",
+            "277,719",
+            "471,824",
+            "603,616"
+          ]
+        },
+        {
+          "label": "EBIT margin",
+          "values": [
+            "54.1%",
+            "62.4%",
+            "60.4%",
+            "65.5%",
+            "65.0%",
+            "65.8%"
+          ]
+        },
+        {
+          "label": "Net financial items",
+          "values": [
+            "846",
+            "2,573",
+            "11,063",
+            "25,466",
+            "-672",
+            "-17,068"
+          ]
+        },
+        {
+          "label": "Pre-tax Profit",
+          "values": [
+            "33,818",
+            "84,026",
+            "141,450",
+            "303,185",
+            "471,152",
+            "586,548"
+          ]
+        },
+        {
+          "label": "Net Earnings",
+          "values": [
+            "29,760",
+            "72,880",
+            "120,067",
+            "251,872",
+            "397,782",
+            "504,231"
+          ]
+        },
+        {
+          "label": "EPS",
+          "values": [
+            "1.2",
+            "3",
+            "4.9",
+            "10.3",
+            "16.3",
+            "20.7"
+          ]
+        },
+        {
+          "label": "DPS",
+          "values": [
+            "0",
+            "0",
+            "0",
+            "0.1",
+            "0.2",
+            "0.2"
+          ]
+        },
+        {
+          "label": "Payout ratio",
+          "values": [
+            "1.3%",
+            "1.1%",
+            "0.8%",
+            "0.9%",
+            "0.9%",
+            "0.9%"
+          ]
+        }
+      ]
+    },
+    "balanceSheet": {
+      "columns": [
+        "2024A",
+        "2025A",
+        "2026A",
+        "2027E",
+        "2028E",
+        "2029E"
+      ],
+      "rows": [
+        {
+          "label": "Tangible assets",
+          "values": [
+            "3,914",
+            "6,283",
+            "10,383",
+            "20,394",
+            "34,916",
+            "44,163"
+          ]
+        },
+        {
+          "label": "Intangibles",
+          "values": [
+            "1,112",
+            "807",
+            "3,306",
+            "6,491",
+            "11,112",
+            "14,055"
+          ]
+        },
+        {
+          "label": "Goodwill",
+          "values": [
+            "4,430",
+            "5,188",
+            "20,832",
+            "20,832",
+            "20,832",
+            "20,832"
+          ]
+        },
+        {
+          "label": "Other non-current assets",
+          "values": [
+            "5,846",
+            "8,218",
+            "33,419",
+            "36,181",
+            "40,189",
+            "42,741"
+          ]
+        },
+        {
+          "label": "Non-current assets",
+          "values": [
+            "15,302",
+            "20,496",
+            "67,940",
+            "83,897",
+            "107,049",
+            "121,791"
+          ]
+        },
+        {
+          "label": "Inventories",
+          "values": [
+            "5,282",
+            "10,080",
+            "21,403",
+            "38,774",
+            "66,384",
+            "83,965"
+          ]
+        },
+        {
+          "label": "Receivables",
+          "values": [
+            "31,783",
+            "61,457",
+            "93,597",
+            "135,610",
+            "195,181",
+            "233,113"
+          ]
+        },
+        {
+          "label": "Cash & equivalents",
+          "values": [
+            "7,280",
+            "8,589",
+            "10,605",
+            "23,299",
+            "39,890",
+            "50,454"
+          ]
+        },
+        {
+          "label": "Other current assets",
+          "values": [
+            "0",
+            "0",
+            "0",
+            "185,790",
+            "499,834",
+            "949,058"
+          ]
+        },
+        {
+          "label": "Current assets",
+          "values": [
+            "44,345",
+            "80,126",
+            "125,605",
+            "383,474",
+            "801,288",
+            "1,316,589"
+          ]
+        },
+        {
+          "label": "Assets outside the model's subtotals",
+          "values": [
+            "6,081",
+            "10,979",
+            "13,258",
+            "13,258",
+            "13,258",
+            "13,258"
+          ]
+        },
+        {
+          "label": "Total Assets",
+          "values": [
+            "65,728",
+            "111,601",
+            "206,803",
+            "480,629",
+            "921,595",
+            "1,451,638"
+          ]
+        },
+        {
+          "label": "Equity",
+          "values": [
+            "42,978",
+            "79,327",
+            "157,293",
+            "408,191",
+            "803,595",
+            "1,304,069"
+          ]
+        },
+        {
+          "label": "Long-term debt",
+          "values": [
+            "8,459",
+            "8,463",
+            "7,469",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Short-term debt",
+          "values": [
+            "1,250",
+            "—",
+            "999",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Long-term liabilities",
+          "values": [
+            "11,000",
+            "12,708",
+            "14,775",
+            "7,306",
+            "7,306",
+            "7,306"
+          ]
+        },
+        {
+          "label": "Current liabilities",
+          "values": [
+            "10,631",
+            "18,047",
+            "32,163",
+            "60,290",
+            "103,219",
+            "130,555"
+          ]
+        },
+        {
+          "label": "Liabilities outside the model's subtotals",
+          "values": [
+            "1,119",
+            "1,519",
+            "2,572",
+            "4,842",
+            "7,475",
+            "9,708"
+          ]
+        },
+        {
+          "label": "Total liabilities & equity",
+          "values": [
+            "65,728",
+            "111,601",
+            "206,803",
+            "480,629",
+            "921,595",
+            "1,451,638"
+          ]
+        },
+        {
+          "label": "Other interest-bearing items in net debt",
+          "values": [
+            "1,119",
+            "—",
+            "2,572",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Net debt",
+          "values": [
+            "3,548",
+            "1,393",
+            "435",
+            "-204,247",
+            "-532,248",
+            "-989,804"
+          ]
+        },
+        {
+          "label": "Capital invested",
+          "values": [
+            "45,407",
+            "79,201",
+            "155,156",
+            "199,102",
+            "263,871",
+            "304,557"
+          ]
+        },
+        {
+          "label": "Equity ratio",
+          "values": [
+            "65.4%",
+            "71.1%",
+            "76.1%",
+            "84.9%",
+            "87.2%",
+            "89.8%"
+          ]
+        },
+        {
+          "label": "Gearing",
+          "values": [
+            "8.3%",
+            "1.8%",
+            "0.3%",
+            "-50.0%",
+            "-66.2%",
+            "-75.9%"
+          ]
+        },
+        {
+          "label": "Net debt / EBITDA",
+          "values": [
+            "0.1x",
+            "0.0x",
+            "0.0x",
+            "-0.7x",
+            "-1.1x",
+            "-1.6x"
+          ]
+        },
+        {
+          "label": "Current ratio",
+          "values": [
+            "4.2",
+            "4.4",
+            "3.9",
+            "6.4",
+            "7.8",
+            "10.1"
+          ]
+        }
+      ]
+    },
+    "cashFlow": {
+      "columns": [
+        "2024A",
+        "2025A",
+        "2026A",
+        "2027E",
+        "2028E",
+        "2029E"
+      ],
+      "rows": [
+        {
+          "label": "Cash from operations (Valuatum model)",
+          "values": [
+            "17,955",
+            "48,938",
+            "92,564",
+            "225,803",
+            "359,279",
+            "485,894"
+          ]
+        },
+        {
+          "label": "Operating cash flow (Valuatum calculation)",
+          "values": [
+            "14,526",
+            "41,808",
+            "80,894",
+            "204,647",
+            "359,847",
+            "500,567"
+          ]
+        },
+        {
+          "label": "Change in working capital",
+          "values": [
+            "13,313",
+            "25,806",
+            "30,346",
+            "30,259",
+            "44,250",
+            "28,177"
+          ]
+        },
+        {
+          "label": "Gross capex",
+          "values": [
+            "1,789",
+            "6,611",
+            "49,213",
+            "17,386",
+            "24,891",
+            "22,030"
+          ]
+        },
+        {
+          "label": "Capex (ex. M&A)",
+          "values": [
+            "-1,789",
+            "-6,611",
+            "-49,213",
+            "-17,386",
+            "-24,891",
+            "-22,030"
+          ]
+        },
+        {
+          "label": "Cash after capex (CFO - gross capex)",
+          "values": [
+            "16,166",
+            "42,327",
+            "43,351",
+            "208,417",
+            "334,389",
+            "463,865"
+          ]
+        },
+        {
+          "label": "Free operating cash flow (Valuatum def.)",
+          "values": [
+            "13,365",
+            "36,901",
+            "34,742",
+            "187,261",
+            "334,956",
+            "478,537"
+          ]
+        },
+        {
+          "label": "Free cash flow to firm",
+          "values": [
+            "13,365",
+            "36,901",
+            "34,742",
+            "187,261",
+            "334,956",
+            "478,537"
+          ]
+        },
+        {
+          "label": "CF from financing",
+          "values": [
+            "-9,282",
+            "-35,673",
+            "-37,982",
+            "-7,172",
+            "254",
+            "-1,525"
+          ]
+        },
+        {
+          "label": "Dividends paid",
+          "values": [
+            "-398",
+            "-395",
+            "-834",
+            "-974",
+            "-2,379",
+            "-3,757"
+          ]
+        },
+        {
+          "label": "Net change in cash",
+          "values": [
+            "6,884",
+            "6,654",
+            "5,369",
+            "201,246",
+            "334,643",
+            "462,340"
+          ]
+        }
+      ]
+    },
+    "ratios": {
+      "columns": [
+        "2027E"
+      ],
+      "rows": [
+        {
+          "label": "P/E",
+          "values": [
+            "13.2x"
+          ]
+        },
+        {
+          "label": "EV/EBITDA",
+          "values": [
+            "11.0x"
+          ]
+        },
+        {
+          "label": "EV/EBIT",
+          "values": [
+            "11x"
+          ]
+        },
+        {
+          "label": "P/BV",
+          "values": [
+            "8.1x"
+          ]
+        },
+        {
+          "label": "EBIT margin",
+          "values": [
+            "65.5%"
+          ]
+        },
+        {
+          "label": "ROE",
+          "values": [
+            "89.1%"
+          ]
+        },
+        {
+          "label": "Dividend Yield",
+          "values": [
+            "0.1%"
+          ]
+        },
+        {
+          "label": "Net Debt / EBITDA",
+          "values": [
+            "-0.7x"
+          ]
+        }
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "q": "What is NVIDIA Corporation's share price made of?",
+      "a": "AI Computing contributes 117 USD per share, Graphics contributes 12 USD per share and cash, less debt and other claims, contributes 8.49 USD per share. The businesses total 129.3 USD per share, producing a calculated price of 137.8 USD."
+    },
+    {
+      "q": "Why does NVIDIA trade below its semiconductor peers?",
+      "a": "The whole company is priced at 5.2x analysts’ 2029 operating profit of USD 603,616m, against an industry median of about 10x. Supply commitments of USD 390,000m, capacity constraints, export rules and falling Graphics board shipments contribute to the lower multiple."
+    },
+    {
+      "q": "What do analysts forecast for NVIDIA's sales and profit?",
+      "a": "Analysts forecast 2029 net sales of USD 918,040m, operating profit of USD 603,616m, net earnings of USD 504,231m, EPS of 20.7 USD and DPS of 0.2 USD. Fiscal 2027 sales are forecast at USD 423,945m and operating profit at USD 277,719m."
+    },
+    {
+      "q": "What should NVIDIA investors watch?",
+      "a": "The key tests are fourth-quarter 2027 adjusted operating profit of USD 82.9bn, fiscal 2028 sales growth of 75%, AI Computing margin near 66%, Graphics margin holding above 50%, add-in board shipments and progress on leadership and capacity plans."
+    },
+    {
+      "q": "How does Valuatum's NVIDIA market report work?",
+      "a": "The method holds analysts’ forecasts through 2029, splits forecast operating profit between AI Computing and Graphics using 2026 segment results, compares each business with semiconductor multiples and reads today’s 138 USD share price back into the businesses. It does not forecast a share price or provide a recommendation."
+    }
+  ],
+  "sources": [
+    "Primary data: Valuatum market report on NVIDIA Corporation dated 18 December 2026 (138 USD share price, AI Computing at 117 USD per share and Graphics at 12 USD per share).",
+    "Competitor context: Advanced Micro Devices, Inc. at 23.3x EV/EBIT 2029 and Broadcom Inc. at 6.6x for AI Computing; Advanced Micro Devices, Inc. at 23.3x and QUALCOMM Incorporated at 8.4x for Graphics. Fewer than three listed peers could be read, so semiconductor industry quartiles of 5.2x, 10.0x and 15.1x were used.",
+    "Market data: NVDA, 138 USD on 18 December 2026; analysts’ forecasts include 2029 sales of USD 918,040m and operating profit of USD 603,616m; consensus price target source is Investing.com, based on 58 analysts with a 135-350 USD range. The industry comparison is qualified because fewer than three listed peers could be read for each business, and the cash, debt and other claims split is a forecast rather than reported cash."
+  ]
+}
