@@ -139,6 +139,11 @@
       "slug": "wartsila-equity-report",
       "ticker": "WRT1V.HE",
       "reportId": "wartsila-07072026"
+    },
+    {
+      "slug": "yalla-group-limited-equity-report",
+      "ticker": "YALA",
+      "reportId": "yallagrouplimited-21122026"
     }
   ]
 }
