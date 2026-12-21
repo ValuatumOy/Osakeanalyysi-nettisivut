@@ -1,0 +1,744 @@
+{
+  "id": "tormplc-21122026",
+  "slug": "torm-equity-report",
+  "reportKind": "market-first",
+  "companyName": "TORM plc",
+  "ticker": "TRMD",
+  "exchange": "NASDAQ Global Select",
+  "country": "United Kingdom",
+  "sector": "Marine Shipping",
+  "currency": "USD",
+  "reportDate": "2026-12-21",
+  "profile": "Owns and operates ships carrying refined oil products, including gasoline, jet fuel and naphtha, between ports. It also makes and services marine scrubbers and related equipment for shipowners.",
+  "headline": {
+    "currentPrice": "37.0 USD",
+    "marketCap": "USD 3.8 bn",
+    "enterpriseValue": "USD 5.6 bn"
+  },
+  "otherClaims": {
+    "label": "Debt and other claims, less cash",
+    "value": "-18.0 USD per share"
+  },
+  "consensusTarget": {
+    "value": "45.9 USD",
+    "analysts": "8",
+    "range": "38.9-51.1 USD",
+    "source": "MarketWatch"
+  },
+  "multiples": [
+    {
+      "label": "EV/EBIT 2026",
+      "value": "4.6x"
+    },
+    {
+      "label": "EV/EBIT 2028",
+      "value": "16x"
+    },
+    {
+      "label": "P/E 2026",
+      "value": "3.5x"
+    }
+  ],
+  "priceStats": {
+    "week52High": "43.3 USD",
+    "week52Low": "19.3 USD",
+    "oneYearChange": "+90%",
+    "threeYearChange": "+18%"
+  },
+  "summary": [
+    "TORM plc (TRMD, NASDAQ Global Select) owns and operates product-tanker ships carrying gasoline, jet fuel and naphtha, while also servicing marine scrubbers and related equipment. Its share price was 37.0 USD on 21 December 2026, against market capitalisation of USD 3.8 bn and enterprise value of USD 5.6 bn. The business is exposed to freight rates, vessel availability and daily operating costs, with 95 vessels at the end of September 2026. The 2026 forecast is unusually strong, with net sales of USD 2,256m and operating profit of USD 1,234m, before sales fall to USD 1,023m and operating profit to USD 362m in 2028. The price therefore reflects a cyclical earnings profile rather than a diversified group.",
+    "The price split assigns all operating value to product tankers. Their USD 55.0 per-share contribution represents 100% of the businesses before debt and other claims, based on forecast 2028 operating profit of USD 362m and a 15.6x EV/EBIT multiple. Debt and other claims, less cash, subtract USD 18.0 per share, leaving the 37.0 USD share price. The 2028 tanker forecast uses sales of USD 1,000m and a 35% operating margin, compared with reported 2025 segment sales of USD 1,300m, operating profit of USD 354m and a 27% margin. The market consequently pays near the top of the listed peer range: Scorpio Tankers is at 3.5x, International Seaways at 12.1x and Hafnia at 16.1x, against a peer median of 12.1x.",
+    "The premium to peers rests on recent operating evidence rather than on diversification. In Q3 2026, TORM earned USD 40,102 per earning day against Scorpio Tankers' USD 37,508 and spent USD 7,894 per operating day against USD 8,678. The key question is whether that advantage survives weaker freight markets and additional vessel supply. Investors should compare 2026 shipping earnings with guidance of USD 1,750m-1,900m, track the margin needed to reach 35% in 2028, and monitor the orderbook equal to 22% of the existing fleet. Six midsize tankers due in 2027 and 2028 add capacity, while costs above USD 8,678 per day would weaken the premium case."
+  ],
+  "thesis": [
+    {
+      "num": "01",
+      "title": "What You Pay For",
+      "metric": "100%",
+      "text": "All operating value rests on product tankers: the split assigns 100% of the businesses, or USD 55.0 per share before debt and other claims, to forecast 2028 operating profit of USD 362m at 15.6x EV/EBIT."
+    },
+    {
+      "num": "02",
+      "title": "Why Above Peers",
+      "metric": "USD 40,102",
+      "text": "The premium has operating support in Q3 2026: TORM earned USD 40,102 per earning day against Scorpio Tankers' USD 37,508 and spent USD 7,894 per day against USD 8,678, helping explain a 15.6x multiple versus the 12.1x peer median."
+    },
+    {
+      "num": "03",
+      "title": "What To Watch",
+      "metric": "35%",
+      "text": "The split requires a 35% 2028 operating margin. Shipping earnings below the USD 1,750m-1,900m 2026 guidance range, running costs above USD 8,678 per day or faster fleet supply could instead pull the economics toward the peer median."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Product tankers",
+      "share": "55.0 USD per share",
+      "economics": "15.6x 2028 operating profit · USD 362m forecast operating profit · peers 3.5x-16.1x, median 12.1x",
+      "text": "Product tankers carry refined petroleum products such as gasoline, jet fuel and naphtha for oil companies, commodity traders and other charterers. They are the entire operating business in the split, contributing 100% of forecast 2028 operating profit and USD 55.0 per share before debt and other claims. The forecast assigns USD 362m of 2028 operating profit to sales of USD 1,000m, implying a 35% margin, versus reported 2025 segment operating profit of USD 354m on sales of USD 1,300m and a 27% margin. The market pays 15.6x forecast 2028 EV/EBIT, near Hafnia's 16.1x and above the 12.1x peer median. TORM's Q3 2026 earnings of USD 40,102 per earning day and costs of USD 7,894 per day were better than Scorpio's USD 37,508 and USD 8,678, but one quarter remains a limited base for the premium."
+    }
+  ],
+  "coreAnalysis": [
+    {
+      "heading": "What the price pays for",
+      "text": "The share price is a concentrated claim on product tankers rather than a portfolio of businesses. The split assigns all operating value to tankers, with USD 362m of forecast 2028 operating profit multiplied by 15.6x to produce enterprise value of USD 5,649m, or USD 55.0 per share across 103 million shares. Forecast sales are USD 1,000m, implying a 35% operating margin. Debt and other claims, less cash, reduce that business contribution by USD 18.0 per share, producing the 37.0 USD share price and matching enterprise value of USD 5.6 bn. The operating forecast is materially above the 2025 segment outcome of USD 354m operating profit on USD 1,300m sales and a 27% margin, so the price depends on sustained freight economics and the forecast margin expansion. The concentration makes the market reading straightforward: freight rates, vessel availability, utilisation and running costs dominate the equity outcome. Six midsize vessels due in 2027 and 2028 add forecast-period capacity, while later orders do not affect 2028 profit. The central price composition is therefore a high operating-profit multiple applied to one cyclical business, less forecast net debt, rather than value distributed across several independent earnings streams."
+    },
+    {
+      "heading": "Why the price is above peers",
+      "text": "The tanker multiple sits above the peer median because the market is paying near the upper end of a broad range. TORM is at 15.6x forecast 2028 EV/EBIT, compared with 3.5x for Scorpio Tankers, 12.1x for International Seaways and 16.1x for Hafnia; the peer median is 12.1x. Recent operating comparisons provide a plausible, but not proven, reason. In Q3 2026, TORM earned USD 40,102 per earning day against Scorpio's USD 37,508 per revenue day, while daily running costs were USD 7,894 against USD 8,678. This combination gives TORM more operating leverage when freight rates are favourable. The forecast also assumes a 35% 2028 margin, above TORM's reported 27% in 2025 and close to Scorpio's 38% 2025 margin, while Hafnia reported 16%. That leaves limited tolerance for a shift toward the weaker peer outcome. The evidence is narrow: the daily measures are slightly differently defined, and one quarter cannot establish a cycle-long advantage. The premium therefore reflects superior recent earnings and costs plus confidence in the 35% margin, not a demonstrated structural moat."
+    },
+    {
+      "heading": "What to watch",
+      "text": "The nearest hard test is 2026 shipping earnings after voyage costs against guidance of USD 1,750m-1,900m. A result below USD 1,750m would signal a weaker finish and undermine the earnings basis for the upper-end multiple; a result inside the range would support it. The next test is the operating margin on sales to outside customers. The split needs 35% in 2028, while the 2025 segment margin was 27% and Hafnia's 2025 margin was 16%. Fleet supply is equally important. The orderbook is 47 million deadweight tonnes, or 22% of the existing fleet. Deliveries arriving faster than demand grows, or LR2 vessels remaining in clean-product trades, would increase competing capacity and pressure freight rates. Six midsize tankers purchased for delivery in 2027 and 2028 add carrying capacity and earnings if markets remain firm; delayed deliveries would defer that capacity. Finally, running costs need to remain below Scorpio's USD 8,678 per day. TORM's Q3 2026 cost was USD 7,894 per operating day, so a move above USD 8,678 in 2027 reports would remove one of the clearest operating supports for the premium."
+    }
+  ],
+  "risks": [
+    "Freight-rate reversal (product tankers): shipping earnings fall below the USD 1,750m-1,900m 2026 guidance range, with full-year shipping earnings below USD 1,750m as the early warning.",
+    "Margin compression (product tankers): the 2028 operating margin fails to reach 35% and moves toward Hafnia's 16% 2025 margin, with the reported operating margin on outside sales as the early warning.",
+    "Fleet oversupply (product tankers): the 47 million deadweight-tonne orderbook, equal to 22% of the existing fleet, adds competing ships faster than demand grows, with clean-product capacity growth as the early warning.",
+    "Cost inflation (product tankers): daily running costs rise above Scorpio Tankers' USD 8,678, weakening TORM's operating advantage, with reported cost per operating day as the early warning."
+  ],
+  "catalysts": [
+    "2026 earnings within guidance (near-term, product tankers): shipping earnings of USD 1,750m-1,900m would support the strength of the current freight environment.",
+    "Sustained margin delivery (medium-term, product tankers): a 2028 operating margin near 35% would validate the forecast profit of USD 362m.",
+    "Fleet deliveries (medium-term, product tankers): six midsize tankers arriving in 2027 and 2028 would add carrying capacity and earning power within the forecast period.",
+    "Tighter clean-product supply (medium-term, product tankers): slow deliveries or LR2 ships moving into dirty-oil trades would keep clean capacity tight and support freight rates."
+  ],
+  "financials": {
+    "note": "All figures in USD millions unless noted; per-share data in USD.",
+    "incomeStatement": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Net Sales",
+          "values": [
+            "1,520",
+            "1,559",
+            "1,340",
+            "2,256",
+            "1,664",
+            "1,023"
+          ]
+        },
+        {
+          "label": "EBITDA",
+          "values": [
+            "848",
+            "851",
+            "571",
+            "1,481",
+            "999",
+            "617"
+          ]
+        },
+        {
+          "label": "EBITDA margin",
+          "values": [
+            "55.8%",
+            "54.6%",
+            "42.6%",
+            "65.6%",
+            "60.0%",
+            "60.3%"
+          ]
+        },
+        {
+          "label": "Depreciation",
+          "values": [
+            "-149",
+            "-192",
+            "-214",
+            "-247",
+            "-247",
+            "-255"
+          ]
+        },
+        {
+          "label": "Operating Profit (EBIT)",
+          "values": [
+            "699",
+            "659",
+            "356",
+            "1,234",
+            "752",
+            "362"
+          ]
+        },
+        {
+          "label": "EBIT margin",
+          "values": [
+            "45.9%",
+            "42.3%",
+            "26.6%",
+            "54.7%",
+            "45.2%",
+            "35.4%"
+          ]
+        },
+        {
+          "label": "Net financial items",
+          "values": [
+            "-47",
+            "-49",
+            "-61",
+            "-42",
+            "-5",
+            "-43"
+          ]
+        },
+        {
+          "label": "Pre-tax Profit",
+          "values": [
+            "652",
+            "610",
+            "295",
+            "1,192",
+            "747",
+            "319"
+          ]
+        },
+        {
+          "label": "Net Earnings",
+          "values": [
+            "648",
+            "613",
+            "285",
+            "1,081",
+            "708",
+            "301"
+          ]
+        },
+        {
+          "label": "EPS",
+          "values": [
+            "7.8",
+            "6.5",
+            "2.9",
+            "11",
+            "7.2",
+            "3.1"
+          ]
+        },
+        {
+          "label": "DPS",
+          "values": [
+            "4.3",
+            "5",
+            "2.1",
+            "8",
+            "5.2",
+            "2.2"
+          ]
+        },
+        {
+          "label": "Payout ratio",
+          "values": [
+            "57.2%",
+            "79.2%",
+            "73.6%",
+            "75.8%",
+            "75.8%",
+            "75.8%"
+          ]
+        }
+      ]
+    },
+    "balanceSheet": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Tangible assets",
+          "values": [
+            "2,170",
+            "2,843",
+            "2,822",
+            "4,529",
+            "3,340",
+            "2,054"
+          ]
+        },
+        {
+          "label": "Intangibles",
+          "values": [
+            "2",
+            "2",
+            "4",
+            "7",
+            "5",
+            "3"
+          ]
+        },
+        {
+          "label": "Goodwill",
+          "values": [
+            "2",
+            "2",
+            "2",
+            "2",
+            "2",
+            "2"
+          ]
+        },
+        {
+          "label": "Other non-current assets",
+          "values": [
+            "5",
+            "5",
+            "7",
+            "7",
+            "7",
+            "7"
+          ]
+        },
+        {
+          "label": "Non-current assets",
+          "values": [
+            "2,179",
+            "2,851",
+            "2,835",
+            "4,544",
+            "3,354",
+            "2,066"
+          ]
+        },
+        {
+          "label": "Inventories",
+          "values": [
+            "62",
+            "68",
+            "67",
+            "107",
+            "79",
+            "49"
+          ]
+        },
+        {
+          "label": "Receivables",
+          "values": [
+            "334",
+            "256",
+            "302",
+            "458",
+            "344",
+            "221"
+          ]
+        },
+        {
+          "label": "Cash & equivalents",
+          "values": [
+            "296",
+            "291",
+            "164",
+            "326",
+            "241",
+            "148"
+          ]
+        },
+        {
+          "label": "Other current assets",
+          "values": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "391"
+          ]
+        },
+        {
+          "label": "Current assets",
+          "values": [
+            "691",
+            "615",
+            "532",
+            "892",
+            "664",
+            "809"
+          ]
+        },
+        {
+          "label": "Assets outside the model's subtotals",
+          "values": [
+            "0",
+            "3",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "Total Assets",
+          "values": [
+            "2,870",
+            "3,470",
+            "3,367",
+            "5,436",
+            "4,019",
+            "2,875"
+          ]
+        },
+        {
+          "label": "Equity",
+          "values": [
+            "1,666",
+            "2,075",
+            "2,203",
+            "3,070",
+            "2,958",
+            "2,722"
+          ]
+        },
+        {
+          "label": "Long-term debt",
+          "values": [
+            "887",
+            "1,061",
+            "714",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Short-term debt",
+          "values": [
+            "173",
+            "165",
+            "289",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Long-term liabilities",
+          "values": [
+            "935",
+            "1,109",
+            "763",
+            "1,135",
+            "491",
+            "49"
+          ]
+        },
+        {
+          "label": "Current liabilities",
+          "values": [
+            "265",
+            "285",
+            "401",
+            "1,231",
+            "568",
+            "103"
+          ]
+        },
+        {
+          "label": "Liabilities outside the model's subtotals",
+          "values": [
+            "4",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "label": "Total liabilities & equity",
+          "values": [
+            "2,870",
+            "3,470",
+            "3,367",
+            "5,436",
+            "4,019",
+            "2,875"
+          ]
+        },
+        {
+          "label": "Net debt",
+          "values": [
+            "764",
+            "935",
+            "840",
+            "1,846",
+            "645",
+            "-539"
+          ]
+        },
+        {
+          "label": "Capital invested",
+          "values": [
+            "2,430",
+            "3,010",
+            "3,042",
+            "4,915",
+            "3,603",
+            "2,183"
+          ]
+        },
+        {
+          "label": "Equity ratio",
+          "values": [
+            "58.0%",
+            "59.8%",
+            "65.4%",
+            "56.5%",
+            "73.6%",
+            "94.7%"
+          ]
+        },
+        {
+          "label": "Gearing",
+          "values": [
+            "45.9%",
+            "45.1%",
+            "38.1%",
+            "60.1%",
+            "21.8%",
+            "-19.8%"
+          ]
+        },
+        {
+          "label": "Net debt / EBITDA",
+          "values": [
+            "0.9x",
+            "1.1x",
+            "1.5x",
+            "1.2x",
+            "0.6x",
+            "-0.9x"
+          ]
+        },
+        {
+          "label": "Current ratio",
+          "values": [
+            "2.6",
+            "2.2",
+            "1.3",
+            "0.7",
+            "1.2",
+            "7.8"
+          ]
+        }
+      ]
+    },
+    "cashFlow": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Cash from operations (Valuatum model)",
+          "values": [
+            "827",
+            "902",
+            "449",
+            "1,165",
+            "1,078",
+            "688"
+          ]
+        },
+        {
+          "label": "Operating cash flow (Valuatum calculation)",
+          "values": [
+            "871",
+            "946",
+            "510",
+            "1,202",
+            "1,082",
+            "729"
+          ]
+        },
+        {
+          "label": "Change in working capital",
+          "values": [
+            "-30",
+            "-99",
+            "52",
+            "163",
+            "-122",
+            "-132"
+          ]
+        },
+        {
+          "label": "Gross capex",
+          "values": [
+            "454",
+            "865",
+            "198",
+            "1,957",
+            "-943",
+            "-1,033"
+          ]
+        },
+        {
+          "label": "Capex (ex. M&A)",
+          "values": [
+            "-454",
+            "-865",
+            "-198",
+            "-1,957",
+            "943",
+            "1,033"
+          ]
+        },
+        {
+          "label": "Cash after capex (CFO - gross capex)",
+          "values": [
+            "373",
+            "38",
+            "250",
+            "-792",
+            "135",
+            "-346"
+          ]
+        },
+        {
+          "label": "Free operating cash flow (Valuatum def.)",
+          "values": [
+            "414",
+            "81",
+            "313",
+            "-754",
+            "2,025",
+            "1,762"
+          ]
+        },
+        {
+          "label": "Free cash flow to firm",
+          "values": [
+            "414",
+            "81",
+            "313",
+            "-754",
+            "2,025",
+            "1,762"
+          ]
+        },
+        {
+          "label": "CF from financing",
+          "values": [
+            "-397",
+            "-37",
+            "-380",
+            "955",
+            "-2,106",
+            "-1,423"
+          ]
+        },
+        {
+          "label": "Dividends paid",
+          "values": [
+            "-379",
+            "-371",
+            "-485",
+            "-210",
+            "-820",
+            "-537"
+          ]
+        },
+        {
+          "label": "Net change in cash",
+          "values": [
+            "-23",
+            "1",
+            "-130",
+            "163",
+            "-86",
+            "298"
+          ]
+        }
+      ]
+    },
+    "ratios": {
+      "columns": [
+        "2026E"
+      ],
+      "rows": [
+        {
+          "label": "P/E",
+          "values": [
+            "3.5x"
+          ]
+        },
+        {
+          "label": "EV/EBITDA",
+          "values": [
+            "3.8x"
+          ]
+        },
+        {
+          "label": "EV/EBIT",
+          "values": [
+            "4.6x"
+          ]
+        },
+        {
+          "label": "P/BV",
+          "values": [
+            "1.2x"
+          ]
+        },
+        {
+          "label": "Dividend Yield",
+          "values": [
+            "21.6%"
+          ]
+        },
+        {
+          "label": "Net Debt / EBITDA",
+          "values": [
+            "1.2x"
+          ]
+        }
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "q": "What is TORM plc's share price made of?",
+      "a": "The split assigns USD 55.0 per share to product tankers, representing 100% of the operating businesses and based on forecast 2028 operating profit of USD 362m at 15.6x EV/EBIT. Debt and other claims, less cash, subtract USD 18.0 per share, leaving a 37.0 USD share price."
+    },
+    {
+      "q": "Why does TORM plc trade above its listed peers?",
+      "a": "TORM trades at 15.6x forecast 2028 EV/EBIT against a 12.1x peer median. In Q3 2026, it earned USD 40,102 per earning day and spent USD 7,894 per operating day, compared with Scorpio Tankers at USD 37,508 and USD 8,678 respectively."
+    },
+    {
+      "q": "What do analysts forecast for TORM plc's sales and profit?",
+      "a": "Analysts forecast 2026 net sales of USD 2,256m and operating profit of USD 1,234m, followed by 2027 net sales of USD 1,664m and operating profit of USD 752m. For 2028, forecasts are USD 1,023m of sales and USD 362m of operating profit."
+    },
+    {
+      "q": "What should TORM plc investors watch?",
+      "a": "The main indicators are 2026 shipping earnings against guidance of USD 1,750m-1,900m, the operating margin needed to reach 35% in 2028, the 22% fleet orderbook, delivery of six midsize tankers in 2027 and 2028, and running costs against Scorpio's USD 8,678 per day."
+    },
+    {
+      "q": "How does Valuatum's market report work?",
+      "a": "The method keeps analysts' forecasts unchanged, allocates forecast operating profit between businesses using segment results, compares each business with listed peers using EV/EBIT, and reads today's share price into the resulting multiples. It explains the price rather than forecasting it or assigning a target price."
+    }
+  ],
+  "sources": [
+    "Primary data: Valuatum market report on TORM plc dated 21 December 2026 (37.0 USD share price, product tankers at USD 55.0 per share before USD 18.0 per share of debt and other claims, less cash).",
+    "Competitor context: Scorpio Tankers Inc. at 3.5x, International Seaways, Inc. at 12.1x and Hafnia Limited at 16.1x forecast 2028 EV/EBIT; peer median 12.1x. The daily earning and running-cost measures are slightly differently defined, and the one-quarter comparison is a limited basis for explaining the premium.",
+    "Market data: TRMD, 37.0 USD on 21 December 2026; analysts' forecasts include 2028 sales of USD 1,023m and operating profit of USD 362m; consensus price target source MarketWatch, based on 8 analysts."
+  ]
+}
