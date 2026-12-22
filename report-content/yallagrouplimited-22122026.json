@@ -1,0 +1,723 @@
+{
+  "id": "yallagrouplimited-22122026",
+  "slug": "yalla-group-limited-equity-report",
+  "reportKind": "market-first",
+  "companyName": "Yalla Group Limited",
+  "ticker": "YALA",
+  "exchange": "New York Stock Exchange",
+  "country": "United Arab Emirates",
+  "sector": "Software application",
+  "currency": "USD",
+  "reportDate": "2026-12-22",
+  "profile": "Runs mobile applications for people in the Middle East and North Africa. Its Yalla voice-chat app monetises group conversations through virtual gifts and memberships, while Yalla Ludo and other titles provide casual online games with integrated chat; new game titles are also under development.",
+  "headline": {
+    "currentPrice": "5.89 USD",
+    "marketCap": "USD 881m",
+    "enterpriseValue": "USD 223m"
+  },
+  "otherClaims": {
+    "label": "Cash, less debt and other claims",
+    "value": "+4.40 USD per share"
+  },
+  "consensusTarget": {
+    "value": "7.72 USD",
+    "analysts": "8",
+    "range": "6.87-8.76 USD",
+    "source": "Chartmill"
+  },
+  "multiples": [
+    {
+      "label": "EV/EBIT 2026",
+      "value": "2.5x"
+    },
+    {
+      "label": "EV/EBIT 2028",
+      "value": "1.9x"
+    },
+    {
+      "label": "P/E 2026",
+      "value": "7.2x"
+    }
+  ],
+  "priceStats": {
+    "week52High": "7.40 USD",
+    "week52Low": "5.01 USD",
+    "oneYearChange": "-18%",
+    "threeYearChange": "-0.7%"
+  },
+  "summary": [
+    "Yalla Group Limited (YALA, New York Stock Exchange) runs mobile applications across the Middle East and North Africa, including the Yalla voice-chat app and Yalla Ludo and other casual games. The share price was 5.89 USD, market capitalisation was USD 881m and enterprise value was USD 223m on 22 December 2026, in this Valuatum market report dated 22 December 2026. The business generated USD 342m of 2025 sales and analysts forecast USD 436m in 2028, with operating profit forecast at USD 115m in 2028. Cash, less debt and other claims, is forecast at USD 658m at the end of 2026.",
+    "The 5.89 USD share price assigns 1.00 USD to Group chat and 0.49 USD to Games, while cash, less debt and other claims contributes 4.40 USD per share. Group chat is read at 2.2x its USD 69m 2028 operating profit, and Games at 1.6x its USD 46m 2028 operating profit. Together, the businesses account for USD 1.49 per share and USD 223m of enterprise value, against forecast 2028 operating profit of USD 115m. Group chat represents 67% of the businesses' USD 1.49 per-share total, while Games represents 33%.",
+    "The price sits below the listed comparison points because Group chat sales fell from USD 53.9m to USD 50.3m year on year in the third quarter of 2026, while Games sales rose 13.7% and company-wide selling and marketing costs rose 73.3% to USD 16.6m. Group chat's 2.2x reading is below a 6.3x peer median, and Games' 1.6x reading is below its industry's 2.4x lower quartile. The key evidence is whether chat sales stabilise through 2027 and whether new games support double-digit growth without marketing costs rising faster than sales."
+  ],
+  "thesis": [
+    {
+      "num": "01",
+      "title": "Cash dominates price",
+      "metric": "4.40 USD",
+      "text": "Cash, less debt and other claims, contributes 4.40 USD per share, leaving Group chat and Games together at only 1.49 USD per share. The share-price composition is therefore driven more by the forecast cash balance than by the operating businesses."
+    },
+    {
+      "num": "02",
+      "title": "Chat trades below peers",
+      "metric": "2.2x",
+      "text": "Group chat is assigned 2.2x 2028 operating profit, versus a 6.3x median for listed peers. Quarterly chat sales fell from USD 53.9m to USD 50.3m, giving the discount a direct operating test rather than a purely market-based explanation."
+    },
+    {
+      "num": "03",
+      "title": "Watch chat sales",
+      "metric": "USD 50.3m",
+      "text": "Third-quarter 2026 Group chat sales were USD 50.3m, down from USD 53.9m a year earlier. Continued year-on-year declines through 2027 would support the smaller outcome, while stabilisation would weaken the evidence behind the low multiple."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Group chat",
+      "share": "1.00 USD per share",
+      "economics": "2.2x 2028 operating profit · USD 69m 2028 operating profit · peers 6.3x median",
+      "text": "Group chat is the voice-based conversation business within the Yalla app, where users pay for virtual gifts and membership privileges. It generated USD 216m of sales from outside customers in 2025, or 63% of company sales. The split assigns USD 277m of 2028 sales and a 25% operating margin, producing USD 69m of operating profit. At 2.2x that forecast profit, the business contributes 1.00 USD per share. The multiple is below every listed peer cited, whose readings range from 3.2x to 24.4x, with a 6.3x median. The discount is linked to falling chat revenue after user acquisition spending on older products was reduced. Company-wide monthly users rose 8.8% and paying users rose 6.2%, but those figures cover all applications and do not establish the trajectory of chat alone. A 2027 sales figure around USD 250m would track the split, while sales below USD 216.4m would point to a lasting decline."
+    },
+    {
+      "name": "Games",
+      "share": "0.49 USD per share",
+      "economics": "1.6x 2028 operating profit · USD 46m 2028 operating profit · industry lower quartile 2.4x",
+      "text": "Games sells casual mobile titles, chiefly Yalla Ludo and other games under the Yalla Game brand, monetised through in-game items. Outside-customer sales were USD 124m in 2025, up from USD 113.6m in 2024 and USD 106.7m in 2023. The split assigns USD 159m of 2028 sales at a 29% margin, producing USD 46m of operating profit and 0.49 USD per share at 1.6x. That reading is below the industry's 2.4x lower quartile, 6.0x median and 9.4x upper quartile. Third-quarter 2026 Games sales rose 13.7% to USD 38.4m, but company-wide selling and marketing costs rose 73.3% to USD 16.6m as user acquisition and new-game support increased. The key question is whether new titles retain players while marketing intensity falls. Management expects new games to drive double-digit revenue growth in 2027, and an ocean-themed strategy game generated more than USD 2m of gross billings in October 2026."
+    }
+  ],
+  "coreAnalysis": [
+    {
+      "heading": "What the price pays for",
+      "text": "The share price is mostly a balance-sheet claim rather than a payment for operating profit. At 5.89 USD, the 150 million shares imply equity value of USD 881m. Net debt, defined as debt less cash, is negative USD 650m, and holdings in associated companies net of other owners' shares add a further negative USD 8m claim. The resulting cash, less debt and other claims, is forecast at USD 658m at the end of 2026, or 4.40 USD per share. Group chat contributes 1.00 USD per share from USD 69m of 2028 operating profit at 2.2x, while Games contributes 0.49 USD per share from USD 46m at 1.6x. Those operating pieces total USD 223m of enterprise value and 1.49 USD per share. The whole company therefore trades at 2.5x forecast 2026 operating profit and 1.9x forecast 2028 operating profit. This composition makes the share price sensitive to cash deployment and to whether forecast operating profit is delivered, but the immediate reading is clear: cash is the largest component, while the businesses are assigned multiples below their relevant comparison points."
+    },
+    {
+      "heading": "Why the price is below peers",
+      "text": "The main operating discount sits in Group chat, where 2.2x 2028 EV/EBIT is below the 6.3x listed-peer median and below the cheapest cited peer at 3.2x. Chat sales fell from USD 53.9m in the third quarter of 2025 to USD 50.3m in the third quarter of 2026 after spending on older products was reduced. The low reading is not readily explained by a weaker assigned margin: the split uses a 25% margin, above Hello Group's 13% reported 2025 margin, although the two figures are not identical measures of business quality. Games is assigned 1.6x 2028 operating profit, below its industry's 2.4x lower quartile. Its sales rose 13.7% to USD 38.4m in the third quarter of 2026, but selling and marketing costs across the company rose 73.3% to USD 16.6m. That cost growth raises doubt about how much of the sales increase converts into profit. DoubleU Games at 5.7x and Netmarble at 23x provide context, but they use 2025 profit rather than Games' 2028 forecast and are not like-for-like. The price therefore reflects falling chat sales and uncertain growth economics in Games."
+    },
+    {
+      "heading": "What to watch",
+      "text": "Quarterly Group chat sales are the earliest test. The third quarter of 2026 produced USD 50.3m, versus USD 53.9m a year earlier; continued year-on-year declines through 2027 would support the smaller outcome, while stabilisation would remove some of the evidence for caution. Annual chat sales provide a cleaner test because they smooth marketing timing: the split expects about USD 250m in 2027 against USD 216.4m in 2025, and a result below the 2025 level would imply a lasting loss of user spending. Chat-only paying-user data would clarify whether weaker sales reflect fewer payers or lower spending per payer, since current user counts cover all applications. Games requires two checks. Sales of at least the third-quarter growth rate of 13.7% through 2027 could put USD 182m of 2028 sales within reach, above the split's USD 159m. Marketing spending must then grow more slowly than sales; another sharp increase from USD 16.6m would reinforce the concern behind the 1.6x multiple. Management expects double-digit Games revenue growth in 2027 and fourth-quarter 2026 group revenue of USD 83.0m to USD 90.0m. These outcomes determine whether the price remains primarily cash-backed or increasingly reflects operating growth."
+    }
+  ],
+  "risks": [
+    "Persistent Group chat decline (Group chat): quarterly sales continue falling through 2027, with USD 50.3m in the third quarter of 2026 versus USD 53.9m a year earlier as the early warning.",
+    "User-acquisition inefficiency (Games): selling and marketing costs rise faster than Games sales and compress the assigned 29% margin, with the 73.3% increase to USD 16.6m as the early warning.",
+    "New-game execution (Games): new titles fail to sustain players or repeat the ocean-themed game's more than USD 2m of October 2026 gross billings, with Games growth below 13.7% as the early warning.",
+    "Cash deployment (Group-wide): forecast cash, less debt and other claims of USD 658m is reduced without corresponding operating growth, with negative USD 650m net debt and 4.40 USD per share as the balance-sheet reference."
+  ],
+  "catalysts": [
+    "Chat stabilisation (near-term, Group chat): quarterly sales stop falling from the USD 50.3m third-quarter 2026 level, weakening the operating evidence behind the 2.2x reading.",
+    "2027 Games growth (medium-term, Games): new titles deliver double-digit revenue growth and sales maintain at least the 13.7% third-quarter 2026 rate, supporting a path towards USD 182m of 2028 sales.",
+    "Lower marketing intensity (medium-term, Games): user-acquisition spending falls while new titles retain players, protecting the split's 29% operating margin.",
+    "Chat recovery (long-term, Group chat): annual sales reach about USD 250m in 2027 rather than remaining below USD 216.4m, showing that reduced spending on older products was temporary."
+  ],
+  "financials": {
+    "note": "All figures in USD millions unless noted; per-share data in USD.",
+    "incomeStatement": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Net Sales",
+          "values": [
+            "319",
+            "340",
+            "342",
+            "355",
+            "393",
+            "436"
+          ]
+        },
+        {
+          "label": "EBITDA",
+          "values": [
+            "100",
+            "123",
+            "124",
+            "80",
+            "112",
+            "117"
+          ]
+        },
+        {
+          "label": "EBITDA margin",
+          "values": [
+            "31.3%",
+            "36.1%",
+            "36.3%",
+            "22.6%",
+            "28.4%",
+            "26.9%"
+          ]
+        },
+        {
+          "label": "Depreciation",
+          "values": [
+            "-3",
+            "-1",
+            "-2",
+            "8",
+            "-2",
+            "-2"
+          ]
+        },
+        {
+          "label": "Operating Profit (EBIT)",
+          "values": [
+            "96",
+            "121",
+            "122",
+            "88",
+            "110",
+            "115"
+          ]
+        },
+        {
+          "label": "EBIT margin",
+          "values": [
+            "30.2%",
+            "35.7%",
+            "35.7%",
+            "24.7%",
+            "28.0%",
+            "26.5%"
+          ]
+        },
+        {
+          "label": "Net financial items",
+          "values": [
+            "19",
+            "27",
+            "30",
+            "38",
+            "27",
+            "29"
+          ]
+        },
+        {
+          "label": "Pre-tax Profit",
+          "values": [
+            "116",
+            "148",
+            "152",
+            "125",
+            "137",
+            "145"
+          ]
+        },
+        {
+          "label": "Net Earnings",
+          "values": [
+            "117",
+            "136",
+            "150",
+            "122",
+            "133",
+            "140"
+          ]
+        },
+        {
+          "label": "EPS",
+          "values": [
+            "0.7",
+            "0.9",
+            "1",
+            "0.8",
+            "0.9",
+            "0.9"
+          ]
+        },
+        {
+          "label": "DPS",
+          "values": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "Payout ratio",
+          "values": [
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        }
+      ]
+    },
+    "balanceSheet": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Tangible assets",
+          "values": [
+            "2",
+            "14",
+            "15",
+            "15",
+            "17",
+            "19"
+          ]
+        },
+        {
+          "label": "Intangibles",
+          "values": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "label": "Goodwill",
+          "values": [
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Non-current assets",
+          "values": [
+            "70",
+            "110",
+            "100",
+            "100",
+            "102",
+            "104"
+          ]
+        },
+        {
+          "label": "Inventories",
+          "values": [
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Receivables",
+          "values": [
+            "257",
+            "203",
+            "269",
+            "269",
+            "273",
+            "278"
+          ]
+        },
+        {
+          "label": "Cash & equivalents",
+          "values": [
+            "312",
+            "488",
+            "527",
+            "534",
+            "591",
+            "656"
+          ]
+        },
+        {
+          "label": "Current assets",
+          "values": [
+            "569",
+            "692",
+            "796",
+            "921",
+            "1,061",
+            "1,210"
+          ]
+        },
+        {
+          "label": "Total Assets",
+          "values": [
+            "639",
+            "802",
+            "896",
+            "1,021",
+            "1,163",
+            "1,315"
+          ]
+        },
+        {
+          "label": "Equity",
+          "values": [
+            "563",
+            "698",
+            "802",
+            "921",
+            "1,054",
+            "1,194"
+          ]
+        },
+        {
+          "label": "Long-term debt",
+          "values": [
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Short-term debt",
+          "values": [
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Long-term liabilities",
+          "values": [
+            "—",
+            "—",
+            "2",
+            "2",
+            "2",
+            "2"
+          ]
+        },
+        {
+          "label": "Current liabilities",
+          "values": [
+            "74",
+            "101",
+            "88",
+            "93",
+            "103",
+            "114"
+          ]
+        },
+        {
+          "label": "Liabilities outside the model's subtotals",
+          "values": [
+            "—",
+            "—",
+            "4",
+            "4",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "label": "Total liabilities & equity",
+          "values": [
+            "639",
+            "802",
+            "896",
+            "1,021",
+            "1,163",
+            "1,315"
+          ]
+        },
+        {
+          "label": "Net debt",
+          "values": [
+            "-310",
+            "-487",
+            "-526",
+            "-650",
+            "-787",
+            "-931"
+          ]
+        },
+        {
+          "label": "Capital invested",
+          "values": [
+            "251",
+            "209",
+            "275",
+            "270",
+            "266",
+            "262"
+          ]
+        },
+        {
+          "label": "Equity ratio",
+          "values": [
+            "88.1%",
+            "87.0%",
+            "89.5%",
+            "90.2%",
+            "90.6%",
+            "90.8%"
+          ]
+        },
+        {
+          "label": "Gearing",
+          "values": [
+            "-55.1%",
+            "-69.8%",
+            "-65.5%",
+            "-70.6%",
+            "-74.6%",
+            "-77.9%"
+          ]
+        },
+        {
+          "label": "Net debt / EBITDA",
+          "values": [
+            "-3.1x",
+            "-4.0x",
+            "-4.2x",
+            "-8.1x",
+            "-7.1x",
+            "-7.9x"
+          ]
+        },
+        {
+          "label": "Current ratio",
+          "values": [
+            "7.7",
+            "6.9",
+            "9.1",
+            "9.9",
+            "10.3",
+            "10.6"
+          ]
+        }
+      ]
+    },
+    "cashFlow": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Cash from operations (Valuatum model)",
+          "values": [
+            "-56",
+            "216",
+            "71",
+            "120",
+            "138",
+            "146"
+          ]
+        },
+        {
+          "label": "Operating cash flow (Valuatum calculation)",
+          "values": [
+            "-75",
+            "194",
+            "43",
+            "83",
+            "112",
+            "118"
+          ]
+        },
+        {
+          "label": "Change in working capital",
+          "values": [
+            "173",
+            "-80",
+            "79",
+            "-6",
+            "-5",
+            "-6"
+          ]
+        },
+        {
+          "label": "Gross capex",
+          "values": [
+            "48",
+            "42",
+            "-9",
+            "-7",
+            "3",
+            "4"
+          ]
+        },
+        {
+          "label": "Capex (ex. M&A)",
+          "values": [
+            "-48",
+            "-42",
+            "9",
+            "7",
+            "-3",
+            "-4"
+          ]
+        },
+        {
+          "label": "Cash after capex (CFO - gross capex)",
+          "values": [
+            "-104",
+            "173",
+            "63",
+            "113",
+            "134",
+            "142"
+          ]
+        },
+        {
+          "label": "Free operating cash flow (Valuatum def.)",
+          "values": [
+            "-124",
+            "151",
+            "53",
+            "91",
+            "108",
+            "114"
+          ]
+        },
+        {
+          "label": "Free cash flow to firm",
+          "values": [
+            "-124",
+            "151",
+            "53",
+            "91",
+            "108",
+            "114"
+          ]
+        },
+        {
+          "label": "CF from financing",
+          "values": [
+            "5",
+            "-2",
+            "-43",
+            "-2",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "Dividends paid",
+          "values": [
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Net change in cash",
+          "values": [
+            "-99",
+            "172",
+            "37",
+            "125",
+            "134",
+            "142"
+          ]
+        }
+      ]
+    },
+    "ratios": {
+      "columns": [
+        "2026E"
+      ],
+      "rows": [
+        {
+          "label": "P/E",
+          "values": [
+            "7.2x"
+          ]
+        },
+        {
+          "label": "EV/EBITDA",
+          "values": [
+            "2.8x"
+          ]
+        },
+        {
+          "label": "EV/EBIT",
+          "values": [
+            "2.5x"
+          ]
+        },
+        {
+          "label": "P/FCF",
+          "values": [
+            "—"
+          ]
+        },
+        {
+          "label": "P/BV",
+          "values": [
+            "0.9x"
+          ]
+        },
+        {
+          "label": "Dividend Yield",
+          "values": [
+            "n/a"
+          ]
+        },
+        {
+          "label": "Net Debt / EBITDA",
+          "values": [
+            "-8.1x"
+          ]
+        }
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "q": "What is Yalla Group Limited's share price made of?",
+      "a": "At 5.89 USD per share, Group chat contributes 1.00 USD, Games contributes 0.49 USD and cash, less debt and other claims, contributes 4.40 USD. The two businesses therefore account for 1.49 USD per share, with cash the largest component."
+    },
+    {
+      "q": "Why does Yalla Group Limited trade below its peers?",
+      "a": "Group chat is read at 2.2x 2028 operating profit against a 6.3x listed-peer median after sales fell from USD 53.9m to USD 50.3m year on year. Games is read at 1.6x, below its industry's 2.4x lower quartile, while selling and marketing costs rose 73.3% to USD 16.6m."
+    },
+    {
+      "q": "What do analysts forecast for Yalla Group Limited's sales and profit?",
+      "a": "Analysts forecast USD 436m of 2028 sales, USD 115m of operating profit and USD 140m of net earnings. The 2028 split assigns USD 277m of sales and USD 69m of operating profit to Group chat, and USD 159m of sales and USD 46m of operating profit to Games."
+    },
+    {
+      "q": "What should Yalla Group Limited investors watch?",
+      "a": "The main checks are whether quarterly Group chat sales stop falling from USD 50.3m, whether annual chat sales approach USD 250m in 2027 rather than remain below USD 216.4m, and whether Games growth of 13.7% is sustained without another sharp increase in selling and marketing costs."
+    },
+    {
+      "q": "How does Valuatum's market report work?",
+      "a": "The method keeps analysts' forecasts unchanged to 2028, splits forecast operating profit between Group chat and Games, compares each business with listed peers or industry quartiles using EV/EBIT, and reads today's 5.89 USD share price back into the businesses alongside cash, debt and other claims."
+    }
+  ],
+  "sources": [
+    "Primary data: Valuatum market report on Yalla Group Limited dated 22 December 2026 (5.89 USD share price, Group chat at 1.00 USD per share, Games at 0.49 USD per share and cash, less debt and other claims, at 4.40 USD per share).",
+    "Competitor context: Group chat peers Match Group, Inc., Bumble Inc., Hello Group Inc. and JOYY Inc. at 8.8x, 3.8x, 3.2x and 24.4x 2028 EV/EBIT respectively; Games industry quartiles at 2.4x, 6.0x and 9.4x, with Playtika Holding Corp. at 4.2x. DoubleU Games at 5.7x and Netmarble at 23x use 2025 profit and are reference points rather than like-for-like 2028 comparisons.",
+    "Market data: YALA, 5.89 USD on 22 December 2026; analysts forecast USD 436m sales and USD 115m operating profit in 2028; the consensus price target source is Chartmill, based on 8 analysts. Quarterly automatic forecasts were model allocations of annual forecasts rather than individual-quarter analyst forecasts, and the cash, less debt and other claims figure is a forecast rather than reported cash."
+  ]
+}
