@@ -1,0 +1,749 @@
+{
+  "id": "harvia-23122026",
+  "slug": "harvia-equity-report",
+  "reportKind": "market-first",
+  "companyName": "Harvia Oyj",
+  "ticker": "HARVIA.HE",
+  "exchange": "NASDAQ Helsinki",
+  "country": "Finland",
+  "sector": "Furnishings, Fixtures & Appliances",
+  "currency": "EUR",
+  "reportDate": "2026-12-23",
+  "profile": "Makes products for saunas and other heat-and-water wellness, including heaters, ready-made sauna rooms, steam units, hot tubs, controls, accessories and spare parts. It sells mainly through shops, wholesalers, distributors and sauna builders, and also provides installation, maintenance and repair.",
+  "headline": {
+    "currentPrice": "37.1 EUR",
+    "marketCap": "EUR 693m",
+    "enterpriseValue": "EUR 758m"
+  },
+  "otherClaims": {
+    "label": "Debt and other claims, less cash",
+    "value": "-3.4 EUR per share"
+  },
+  "consensusTarget": {
+    "value": "46.8 EUR",
+    "analysts": "4",
+    "range": "46.0-48.0 EUR",
+    "source": "Stock Analysis, citing S&P Global"
+  },
+  "multiples": [
+    {
+      "label": "EV/EBIT 2026",
+      "value": "18x"
+    },
+    {
+      "label": "EV/EBIT 2028",
+      "value": "13x"
+    },
+    {
+      "label": "P/E 2026",
+      "value": "23x"
+    }
+  ],
+  "priceStats": {
+    "week52High": "47.7 EUR",
+    "week52Low": "31.1 EUR",
+    "oneYearChange": "-12%",
+    "threeYearChange": "+35%"
+  },
+  "summary": [
+    "Harvia Oyj (HARVIA.HE, NASDAQ Helsinki) makes sauna heaters, rooms, steam systems, hot tubs, controls and accessories, selling through retailers, wholesalers, distributors and sauna builders. The share price was 37.1 EUR on 23 December 2026, giving a market capitalisation of EUR 693m and enterprise value of EUR 758m. In this Valuatum market report dated 23 December 2026, the whole company trades at 18x analysts' 2026 operating profit and 13x their 2028 forecast. The central question is therefore not a target price, but whether the operating recovery and capacity expansion embedded in the current price materialise."
+  ],
+  "thesis": [
+    {
+      "num": "01",
+      "title": "What You Pay For",
+      "metric": "12.5x",
+      "text": "The entire 37.1 EUR share price rests on Sauna and spa. It implies 12.5x the business's 2028 operating profit of EUR 61m, compared with a Construction Materials industry median of 6.5x and upper quartile of 9.7x."
+    },
+    {
+      "num": "02",
+      "title": "Why Above Peers",
+      "metric": "21%",
+      "text": "The premium rests on an expected margin recovery: the adjusted operating margin was 19.6% in 2025 and 18.7% through September 2026, while the 2028 forecast assumes a 21% margin on sales of EUR 287m."
+    },
+    {
+      "num": "03",
+      "title": "What To Watch",
+      "metric": "EUR 12m",
+      "text": "Fourth-quarter operating profit is the immediate test. EUR 12m would meet the implied 2026 forecast of EUR 43m, while the longer-term reading depends on the Lewisburg expansion, delivery reliability and whether the adjusted margin reaches 21% in 2028."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Sauna and spa",
+      "share": "40.5 EUR per share",
+      "economics": "12.5x 2028 operating profit · EUR 61m 2028 operating profit · peers about 6.5x median and 9.7x upper quartile",
+      "text": "Sauna and spa contains all of Harvia's operating business: heaters, complete sauna rooms, steam systems, hot tubs, controls and accessories. Sales were EUR 199m in 2025, while analysts forecast EUR 287m in 2028, a 44% increase. The split assigns all EUR 61m of 2028 operating profit to this business and reads today's price as 12.5x that profit, producing EUR 40.5 per share before debt and other claims. The comparison is demanding: the Construction Materials industry median is 6.5x operating profit and its upper quartile is 9.7x. The premium is consistent with Harvia's history of 21.9% and 20.3% reported margins in 2023 and 2024, its more than 5% estimated global sauna-market share, expected production growth and the near-complete Lewisburg expansion. It also leaves the price sensitive to the forecast 21% margin being achieved."
+    }
+  ],
+  "coreAnalysis": [
+    {
+      "heading": "What the price pays for",
+      "text": "All of the current share price is attributed to Sauna and spa because Harvia has one operating business in the split. The calculation assigns EUR 61m of analysts' 2028 operating profit to it and applies 12.5x, producing enterprise value of EUR 758m and EUR 40.5 per share before debt and other claims. The forecast assumes sales rising from EUR 199m in 2025 to EUR 287m in 2028, with operating margin reaching 21%. After EUR 64m of debt and other claims, less cash, the result is 37.1 EUR per share. This is a market-implied operating case rather than a new forecast: analysts' sales and profit estimates are held unchanged, and the multiple is what adjusts to the observed price. The implication is that the share price is principally a claim on one forecast profit stream, with no second business to diversify the operating outcome. A shortfall in sales, production or margin therefore affects the whole price composition rather than only one segment. The 12.5x multiple makes the expected margin recovery and capacity expansion central to understanding what the share price pays for."
+    },
+    {
+      "heading": "Why the price is above peers",
+      "text": "The share price implies a multiple above the industry's usual range. The Construction Materials industry median is 6.5x 2028 EV/EBIT and the upper quartile is 9.7x, while Harvia's split reads 12.5x. Fewer than three listed peers could be used, so industry quartiles replace a reliable peer set. Masco Corporation is the only specifically cited comparable at 12.1x, while Saunum and Tulikivi are too small or, in Tulikivi's case, too different to provide a clean comparison. The evidence supporting the premium is operational rather than purely numerical: reported margins were 21.9% in 2023, 20.3% in 2024 and 19.3% in 2025; production volumes grew in 2025; and the West Virginia expansion was expected to finish in the fourth quarter of 2026, with management saying it was completed in September. Harvia also estimates more than 5% of global sauna-market share. The premium therefore reflects expectations of renewed sales growth and a margin recovery, but it increases dependence on delivering the EUR 61m forecast profit on time."
+    },
+    {
+      "heading": "What to watch",
+      "text": "The immediate checks are fourth-quarter sales and operating profit. Sales of EUR 227m for 2026 would meet analysts' forecast after EUR 165.2m through September, while the forecast requires roughly EUR 61.9m in the fourth quarter. Operating profit of about EUR 12m would meet the implied full-year forecast of EUR 43m after adjusted third-quarter operating profit of EUR 9.5m. Neither result alone would prove that the business is converting higher sales into structurally higher margins. The longer test is the adjusted margin: keeping the 18.7% rate recorded through September 2026 would produce 2028 profit of EUR 54m rather than EUR 61m, whereas a 21% margin supports the current split and the 2023 21.9% margin would produce EUR 63m including one-off items. Lewisburg's completion date also needs confirmation, although the October report gave no capacity figure. Delivery reliability is a further operational signal: a Muurame systems upgrade postponed about EUR 4m of deliveries from the second quarter into the third, though capability returned to normal. These indicators determine whether the price remains anchored to the forecast profit or shifts towards a lower-profit operating case."
+    }
+  ],
+  "risks": [
+    "Margin recovery fails (Sauna and spa): an adjusted margin still at 18.7% in 2028 would imply operating profit of EUR 54m rather than EUR 61m, with the 2026 full-year report as the early warning.",
+    "Fourth-quarter profit misses (Sauna and spa): operating profit below about EUR 12m would leave 2026 below the EUR 43m forecast; the Q4 reported EBIT is the early warning.",
+    "Factory expansion under-delivers (Sauna and spa): Lewisburg may add less capacity than expected because no capacity figure was published; confirmation of completion and management commentary on utilisation are the early warnings.",
+    "Delivery disruption returns (Sauna and spa): a repeat of the Muurame systems issue could delay sales and weigh on the period margin; quarterly delivery capability is the early warning."
+  ],
+  "catalysts": [
+    "Fourth-quarter operating profit meets EUR 12m (near-term, Sauna and spa): this would bring 2026 operating profit to about EUR 43m and keep the current forecast case on track.",
+    "Fourth-quarter sales meet EUR 61.9m (near-term, Sauna and spa): this would deliver the EUR 227m 2026 sales forecast after EUR 165.2m through September.",
+    "Lewisburg expansion is confirmed complete and productive (near-term, Sauna and spa): confirmation of completion followed by utilisation evidence would clarify the capacity contribution.",
+    "Adjusted margin reaches 21% (medium-term, Sauna and spa): this would support the EUR 61m 2028 operating-profit forecast on EUR 287m sales.",
+    "Sales growth continues towards EUR 287m (long-term, Sauna and spa): sustained growth combined with the forecast margin would validate the operating profit on which the current price is split."
+  ],
+  "financials": {
+    "note": "All figures in EUR millions unless noted; per-share data in EUR.",
+    "incomeStatement": {
+      "columns": [
+        "2023 A",
+        "2024 A",
+        "2025 A",
+        "2026 E",
+        "2027 E",
+        "2028 E"
+      ],
+      "rows": [
+        {
+          "label": "Net Sales",
+          "values": [
+            "151",
+            "175",
+            "199",
+            "227",
+            "257",
+            "287"
+          ]
+        },
+        {
+          "label": "EBITDA",
+          "values": [
+            "39",
+            "42",
+            "46",
+            "51",
+            "61",
+            "70"
+          ]
+        },
+        {
+          "label": "EBITDA margin",
+          "values": [
+            "26.1%",
+            "24.2%",
+            "23.0%",
+            "22.7%",
+            "23.9%",
+            "24.5%"
+          ]
+        },
+        {
+          "label": "Depreciation",
+          "values": [
+            "-6",
+            "-7",
+            "-7",
+            "-8",
+            "-9",
+            "-10"
+          ]
+        },
+        {
+          "label": "Operating Profit (EBIT)",
+          "values": [
+            "33",
+            "35",
+            "38",
+            "43",
+            "52",
+            "61"
+          ]
+        },
+        {
+          "label": "EBIT margin",
+          "values": [
+            "21.9%",
+            "20.3%",
+            "19.3%",
+            "18.9%",
+            "20.3%",
+            "21.1%"
+          ]
+        },
+        {
+          "label": "Net financial items",
+          "values": [
+            "-3",
+            "-4",
+            "-5",
+            "-4",
+            "-3",
+            "-3"
+          ]
+        },
+        {
+          "label": "Pre-tax Profit",
+          "values": [
+            "30",
+            "32",
+            "33",
+            "39",
+            "49",
+            "58"
+          ]
+        },
+        {
+          "label": "Net Earnings",
+          "values": [
+            "23",
+            "24",
+            "26",
+            "31",
+            "38",
+            "44"
+          ]
+        },
+        {
+          "label": "EPS",
+          "values": [
+            "1.3",
+            "1.3",
+            "1.4",
+            "1.7",
+            "2",
+            "2.4"
+          ]
+        },
+        {
+          "label": "DPS",
+          "values": [
+            "0.7",
+            "0.8",
+            "0.8",
+            "0.9",
+            "1.1",
+            "1.3"
+          ]
+        },
+        {
+          "label": "Payout ratio",
+          "values": [
+            "54.6%",
+            "57.8%",
+            "54.4%",
+            "55.8%",
+            "55.8%",
+            "55.8%"
+          ]
+        }
+      ]
+    },
+    "balanceSheet": {
+      "columns": [
+        "2023 A",
+        "2024 A",
+        "2025 A",
+        "2026 E",
+        "2027 E",
+        "2028 E"
+      ],
+      "rows": [
+        {
+          "label": "Tangible assets",
+          "values": [
+            "27",
+            "28",
+            "32",
+            "36",
+            "41",
+            "46"
+          ]
+        },
+        {
+          "label": "Intangibles",
+          "values": [
+            "9",
+            "17",
+            "19",
+            "22",
+            "25",
+            "28"
+          ]
+        },
+        {
+          "label": "Goodwill",
+          "values": [
+            "73",
+            "91",
+            "89",
+            "89",
+            "89",
+            "89"
+          ]
+        },
+        {
+          "label": "Other non-current assets",
+          "values": [
+            "5",
+            "9",
+            "7",
+            "8",
+            "9",
+            "10"
+          ]
+        },
+        {
+          "label": "Non-current assets",
+          "values": [
+            "114",
+            "145",
+            "147",
+            "156",
+            "164",
+            "173"
+          ]
+        },
+        {
+          "label": "Inventories",
+          "values": [
+            "35",
+            "49",
+            "52",
+            "61",
+            "69",
+            "77"
+          ]
+        },
+        {
+          "label": "Receivables",
+          "values": [
+            "23",
+            "23",
+            "25",
+            "29",
+            "33",
+            "37"
+          ]
+        },
+        {
+          "label": "Cash & equivalents",
+          "values": [
+            "41",
+            "46",
+            "45",
+            "55",
+            "62",
+            "69"
+          ]
+        },
+        {
+          "label": "Current assets",
+          "values": [
+            "99",
+            "119",
+            "123",
+            "145",
+            "164",
+            "183"
+          ]
+        },
+        {
+          "label": "Assets outside the model's subtotals",
+          "values": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "label": "Total Assets",
+          "values": [
+            "214",
+            "265",
+            "271",
+            "302",
+            "330",
+            "357"
+          ]
+        },
+        {
+          "label": "Equity",
+          "values": [
+            "109",
+            "124",
+            "131",
+            "147",
+            "167",
+            "190"
+          ]
+        },
+        {
+          "label": "Long-term debt",
+          "values": [
+            "75",
+            "95",
+            "95",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Short-term debt",
+          "values": [
+            "0",
+            "0",
+            "0",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Long-term liabilities",
+          "values": [
+            "77",
+            "100",
+            "98",
+            "54",
+            "55",
+            "55"
+          ]
+        },
+        {
+          "label": "Current liabilities",
+          "values": [
+            "24",
+            "28",
+            "32",
+            "89",
+            "94",
+            "98"
+          ]
+        },
+        {
+          "label": "Liabilities outside the model's subtotals",
+          "values": [
+            "4",
+            "12",
+            "11",
+            "12",
+            "13",
+            "14"
+          ]
+        },
+        {
+          "label": "Total liabilities & equity",
+          "values": [
+            "214",
+            "265",
+            "271",
+            "302",
+            "330",
+            "357"
+          ]
+        },
+        {
+          "label": "Other interest-bearing items in net debt",
+          "values": [
+            "3",
+            "8",
+            "8",
+            "9",
+            "10",
+            "10"
+          ]
+        },
+        {
+          "label": "Net debt",
+          "values": [
+            "38",
+            "57",
+            "58",
+            "58",
+            "54",
+            "47"
+          ]
+        },
+        {
+          "label": "Capital invested",
+          "values": [
+            "143",
+            "173",
+            "181",
+            "196",
+            "212",
+            "227"
+          ]
+        },
+        {
+          "label": "Equity ratio",
+          "values": [
+            "50.7%",
+            "46.9%",
+            "48.1%",
+            "48.7%",
+            "50.7%",
+            "53.3%"
+          ]
+        },
+        {
+          "label": "Gearing",
+          "values": [
+            "34.6%",
+            "46.1%",
+            "44.2%",
+            "39.4%",
+            "32.2%",
+            "24.5%"
+          ]
+        },
+        {
+          "label": "Net debt / EBITDA",
+          "values": [
+            "1.0×",
+            "1.3×",
+            "1.3×",
+            "1.1×",
+            "0.9×",
+            "0.7×"
+          ]
+        },
+        {
+          "label": "Current ratio",
+          "values": [
+            "4.2",
+            "4.2",
+            "3.8",
+            "1.6",
+            "1.7",
+            "1.9"
+          ]
+        }
+      ]
+    },
+    "cashFlow": {
+      "columns": [
+        "2023 A",
+        "2024 A",
+        "2025 A",
+        "2026 E",
+        "2027 E",
+        "2028 E"
+      ],
+      "rows": [
+        {
+          "label": "Cash from operations (Valuatum model)",
+          "values": [
+            "37",
+            "22",
+            "32",
+            "31",
+            "39",
+            "47"
+          ]
+        },
+        {
+          "label": "Operating cash flow (Valuatum calculation)",
+          "values": [
+            "39",
+            "27",
+            "35",
+            "34",
+            "42",
+            "49"
+          ]
+        },
+        {
+          "label": "Change in working capital",
+          "values": [
+            "-7",
+            "9",
+            "1",
+            "8",
+            "7",
+            "7"
+          ]
+        },
+        {
+          "label": "Gross capex",
+          "values": [
+            "3",
+            "33",
+            "10",
+            "16",
+            "17",
+            "17"
+          ]
+        },
+        {
+          "label": "Capex (ex. M&A)",
+          "values": [
+            "-3",
+            "-33",
+            "-10",
+            "-16",
+            "-17",
+            "-17"
+          ]
+        },
+        {
+          "label": "Cash after capex (CFO - gross capex)",
+          "values": [
+            "34",
+            "-11",
+            "22",
+            "15",
+            "23",
+            "29"
+          ]
+        },
+        {
+          "label": "Free operating cash flow (Valuatum def.)",
+          "values": [
+            "33",
+            "-3",
+            "23",
+            "18",
+            "25",
+            "31"
+          ]
+        },
+        {
+          "label": "Free cash flow to firm",
+          "values": [
+            "33",
+            "-3",
+            "23",
+            "18",
+            "25",
+            "31"
+          ]
+        },
+        {
+          "label": "CF from financing",
+          "values": [
+            "-18",
+            "20",
+            "-23",
+            "-5",
+            "-14",
+            "-21"
+          ]
+        },
+        {
+          "label": "Dividends paid",
+          "values": [
+            "-12",
+            "-13",
+            "-14",
+            "-14",
+            "-17",
+            "-21"
+          ]
+        },
+        {
+          "label": "Net change in cash",
+          "values": [
+            "16",
+            "9",
+            "-1",
+            "10",
+            "8",
+            "8"
+          ]
+        }
+      ]
+    },
+    "ratios": {
+      "columns": [
+        "2026E"
+      ],
+      "rows": [
+        {
+          "label": "P/E",
+          "values": [
+            "22.5x"
+          ]
+        },
+        {
+          "label": "EV/EBITDA",
+          "values": [
+            "14.7x"
+          ]
+        },
+        {
+          "label": "P/BV",
+          "values": [
+            "4.8x"
+          ]
+        },
+        {
+          "label": "EBIT margin",
+          "values": [
+            "18.9%"
+          ]
+        },
+        {
+          "label": "ROE",
+          "values": [
+            "22.4%"
+          ]
+        },
+        {
+          "label": "Dividend Yield",
+          "values": [
+            "2.5%"
+          ]
+        },
+        {
+          "label": "Net Debt / EBITDA",
+          "values": [
+            "1.1x"
+          ]
+        }
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "q": "What is Harvia's share price made of?",
+      "a": "The 37.1 EUR share price is entirely attributed to Sauna and spa. The business contributes 40.5 EUR per share before debt and other claims, based on 12.5x its EUR 61m 2028 operating profit; debt and other claims, less cash, reduce this by 3.4 EUR per share."
+    },
+    {
+      "q": "Why does Harvia trade above its industry peers?",
+      "a": "Harvia's price implies 12.5x 2028 operating profit, compared with a Construction Materials industry median of 6.5x and upper quartile of 9.7x. The premium rests on expected sales growth, a margin recovery to 21%, Harvia's more than 5% estimated global sauna-market share and the Lewisburg expansion."
+    },
+    {
+      "q": "What do analysts forecast for Harvia's sales and profit?",
+      "a": "Analysts forecast sales of EUR 227m and operating profit of EUR 43m in 2026, rising to EUR 287m and EUR 61m respectively in 2028. The 2028 operating-profit forecast assumes a 21.1% reported EBIT margin, while the business split refers to a 21% margin."
+    },
+    {
+      "q": "What should Harvia investors watch?",
+      "a": "The immediate indicators are fourth-quarter sales of about EUR 61.9m and operating profit of about EUR 12m, which would meet the 2026 forecasts after EUR 165.2m of sales through September. Longer term, investors should monitor the Lewisburg expansion, delivery reliability and whether the adjusted margin reaches 21%."
+    },
+    {
+      "q": "How does Valuatum's market report work?",
+      "a": "The method holds analysts' forecasts to 2028, assigns operating profit between businesses, compares each business with peer EV/EBIT multiples and reads the current share price into the resulting multiples. Harvia has one business, so EUR 61m of 2028 operating profit receives the full 12.5x multiple."
+    }
+  ],
+  "sources": [
+    "Primary data: Valuatum market report on Harvia Oyj dated 23 December 2026 (37.1 EUR share price, Sauna and spa at 40.5 EUR per share before debt and other claims).",
+    "Competitor context: Construction Materials industry quartiles of 3.4x, 6.5x and 9.7x EV/EBIT 2028; Masco Corporation at 12.1x. Fewer than three listed peers were available, so industry quartiles were used; Saunum and Tulikivi were considered too small or different for a clean comparison.",
+    "Market data: HARVIA.HE, 37.1 EUR on 23 December 2026, analysts' forecasts of EUR 227m sales and EUR 43m operating profit in 2026 and EUR 287m sales and EUR 61m operating profit in 2028, with the consensus price target sourced from Stock Analysis citing S&P Global. Cash-flow figures are Valuatum model calculations and can differ materially from the company's reported cash-flow statement."
+  ]
+}
