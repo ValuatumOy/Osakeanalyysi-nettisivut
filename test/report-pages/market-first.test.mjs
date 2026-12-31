@@ -179,6 +179,7 @@ test('toReportContent tags the kind and drops a null consensus', () => {
 
 test('market-first detection and prompt', () => {
   assert.equal(isMarketFirstText('WHAT THE 10.1 IS MADE OF ... It gives no target price, no view'), true);
+  assert.equal(isMarketFirstText('WHAT THE SEK 127 IS MADE OF ... It gives no target price, no view'), true);
   assert.equal(isMarketFirstText('Recommendation HOLD Target price 10.10 EUR'), false);
   const mf = buildMessages({ reportText: 'x', marketFirst: true })[1].content[0].text;
   assert.match(mf, /consensusTarget/);

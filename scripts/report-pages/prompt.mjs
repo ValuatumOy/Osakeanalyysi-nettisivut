@@ -152,10 +152,11 @@ const MARKET_FIRST_HOUSE_STYLE = `${FORMATTING}\n\n${MARKET_FIRST_STYLE}\n\n${FI
 /**
  * True when the report text is a market-first report. Read from the text itself, not the
  * catalog: the catalog does not say which pipeline wrote a PDF.
+ * The price can be several words: "$75.4", but also "SEK 127".
  */
 export function isMarketFirstText(text) {
   const t = String(text || '');
-  return /gives no target price/i.test(t) && /\bwhat the\s+\S+\s+is made of\b/i.test(t);
+  return /gives no target price/i.test(t) && /\bwhat the\s+\S+(?:[^\S\n]+\S+){0,2}\s+is made of\b/i.test(t);
 }
 
 export function buildMessages({ reportText, pdfDataUrl, pdfFilename, example, schema, marketFirst = false }) {
