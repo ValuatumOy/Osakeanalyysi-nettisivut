@@ -27,6 +27,7 @@
 - [Aspo (ASPO.HE) AI equity report](https://www.aiequityreports.com/reports/aspo-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Auroora Yhtiöt (AUROORA.HE) AI equity report](https://www.aiequityreports.com/reports/auroora-yhtiot-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [AutoNation (AN) AI equity report](https://www.aiequityreports.com/reports/autonation-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
+- [BBB Foods (TBBB) AI equity report](https://www.aiequityreports.com/reports/bbb-foods-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Consti (CONSTI.HE) AI equity report](https://www.aiequityreports.com/reports/consti-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Elisa (ELISA.HE) AI equity report](https://www.aiequityreports.com/reports/elisa-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.
 - [Fortum (FORTUM.HE) AI equity report](https://www.aiequityreports.com/reports/fortum-equity-report.html): market report — what the share price is made of, business by business; no rating or target price.

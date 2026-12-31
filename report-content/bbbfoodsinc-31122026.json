@@ -1,0 +1,731 @@
+{
+  "id": "bbbfoodsinc-31122026",
+  "slug": "bbb-foods-equity-report",
+  "reportKind": "market-first",
+  "companyName": "BBB Foods Inc.",
+  "ticker": "TBBB",
+  "exchange": "New York Stock Exchange",
+  "country": "Mexico",
+  "sector": "Discount Stores",
+  "currency": "USD",
+  "reportDate": "2026-12-31",
+  "profile": "Runs Tiendas 3B, a chain of low-price grocery stores in Mexico. It sells national brands, private-label products and limited-quantity special items, while operating distribution centres and managing the buying and delivery that supply its stores.",
+  "headline": {
+    "currentPrice": "63.3 USD",
+    "marketCap": "MXN 159bn",
+    "enterpriseValue": "MXN 177bn"
+  },
+  "otherClaims": {
+    "label": "Debt and other claims, less cash",
+    "value": "-6.8 USD per share"
+  },
+  "consensusTarget": {
+    "value": "70.9 USD",
+    "analysts": "14",
+    "range": "46.7-92.1 USD",
+    "source": "StockAnalysis"
+  },
+  "multiples": [
+    {
+      "label": "EV/EBIT 2026",
+      "value": "100x"
+    },
+    {
+      "label": "EV/EBIT 2028",
+      "value": "32x"
+    }
+  ],
+  "priceStats": {
+    "week52High": "70.3 USD",
+    "week52Low": "30.1 USD",
+    "oneYearChange": "+90%",
+    "threeYearChange": "+232%"
+  },
+  "summary": [
+    "BBB Foods Inc. (TBBB, New York Stock Exchange) runs Tiendas 3B, a Mexican hard-discount grocery chain selling everyday food and household goods through a focused store format. The share price was 63.3 USD on 31 December 2026, against market capitalisation of MXN 159bn and enterprise value of MXN 177bn. In this Valuatum market report dated 31 December 2026, the business is assessed through its operating profit forecasts and listed-peer comparisons rather than a target price. Tiendas 3B also operates distribution centres and controls purchasing and logistics, giving store expansion and warehouse utilisation a direct bearing on reported margins and cash requirements.",
+    "The entire 63.3 USD share price is attributed to discount grocery before debt and other claims. That business contributes 70.0 USD per share, based on 2028 forecast operating profit of MXN 5.4bn and an implied 32.4x EV/EBIT multiple. Debt and other claims, less cash, reduce the amount by 6.8 USD per share, leaving the current 63.3 USD price. The split assigns 100% of the company’s 2028 operating profit to discount grocery. Its 2025 external sales were MXN 78.2bn, while analysts forecast MXN 181bn in 2028; the price therefore depends on a substantial increase in sales and a move from a reported -0.9% 2025 operating margin to a forecast 3.0% margin.",
+    "The price sits above the listed peer median of 13.3x 2028 EV/EBIT but below Grupo Comercial Chedraui’s 50.1x model multiple. Tiendas 3B’s Mexican discounter share rose from 5% in 2020 to 14% in 2025, and the chain had 3,765 stores and 25 distribution centres at September 2026. The reading depends on store openings, same-store sales, warehouse utilisation and margin delivery. Full-year 2026 sales of MXN 108bn would meet the forecast, while fewer than 590 net openings would miss guidance. A 2.3% 2028 margin would produce about MXN 4.2bn of operating profit, versus MXN 11.4bn at 6.3%."
+  ],
+  "thesis": [
+    {
+      "num": "01",
+      "title": "What you pay for",
+      "metric": "32.5x",
+      "text": "All business value rests on discount grocery stores. The 63.3 USD share price implies 32.5x 2028 forecast operating profit of MXN 5.4bn, with the business contributing 70.0 USD per share before debt and other claims reduce the amount by 6.8 USD per share."
+    },
+    {
+      "num": "02",
+      "title": "Above peer median",
+      "metric": "14%",
+      "text": "The price implies more than the typical listed peer because Tiendas 3B’s share of Mexican discount grocery sales rose from 5% in 2020 to 14% in 2025. The chain had 3,765 stores in September 2026 and expects margins to widen over time."
+    },
+    {
+      "num": "03",
+      "title": "Watch store openings",
+      "metric": "590",
+      "text": "The key tests are full-year 2026 sales, net openings and margin. Sales of MXN 108bn would meet the forecast, while fewer than 590 net openings would miss guidance. A 3% 2028 margin supports the split; 2.3% would reduce operating profit to about MXN 4.2bn."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Discount grocery",
+      "share": "70.0 USD per share",
+      "economics": "32.4x 2028 operating profit · MXN 5.4bn forecast operating profit · peers 12.1x to 50.1x, median 13.3x",
+      "text": "Discount grocery is Tiendas 3B, a hard-discount Mexican chain selling national brands, private-label products and limited-quantity spot items to value-conscious shoppers. It also runs distribution centres, purchasing and logistics. The business generated external sales of MXN 78.2bn in 2025 from 825 million transactions at an average ticket of Ps.94.9, and analysts forecast sales of MXN 181bn in 2028. The price assigns 70.0 USD per share to the business, equal to 100% of the company’s 2028 forecast operating profit of MXN 5.4bn at 32.4x EV/EBIT. Listed peers range from 12.1x to 50.1x, with a 13.3x median. Tiendas 3B’s 14% share of Mexican discounter sales, 3,765 stores and 25 distribution centres support the growth case, while its reported -0.9% 2025 operating margin leaves execution central."
+    }
+  ],
+  "coreAnalysis": [
+    {
+      "heading": "What the price pays for",
+      "text": "The share price is made up entirely of discount grocery before debt and other claims. The split assigns MXN 5.4bn of 2028 operating profit to Tiendas 3B and applies 32.4x EV/EBIT, producing enterprise value of MXN 176,516m and 1,395.5 MXN per share before the claim adjustment. Converted at 1 USD = 19.93 MXN, that business value is 70.0 USD per share. The end-2026 forecast for debt and other claims, less cash, subtracts 134.8 MXN per share, or 6.8 USD, to reconcile with the 1,260.7 MXN, or 63.3 USD, market price. The economics therefore rest on one operating engine rather than a portfolio of businesses. Analysts forecast sales rising from MXN 78.2bn in 2025 to MXN 181bn in 2028 and operating profit reaching MXN 5.4bn. The implied 3.0% operating margin is materially above the reported -0.9% 2025 margin, which included one-off items. The price composition is consequently most sensitive to whether expansion converts into durable operating profit, not merely higher revenue."
+    },
+    {
+      "heading": "Why the price is above peers",
+      "text": "The 32.4x 2028 EV/EBIT multiple is above the 13.3x peer median and below Grupo Comercial Chedraui’s 50.1x. Dollar General is at 12.1x and Dollar Tree at 13.3x in the peer models. Tiendas 3B has grown its share of Mexican discount grocery sales from 5% in 2020 to 14% in 2025, reached 3,765 stores by September 2026 and operates 25 distribution centres. Its 2022-vintage stores generated a 10.6% four-wall margin in 2025, supporting the possibility that newer stores and warehouses currently dilute the group margin. The comparison is not clean evidence of a completed margin transition: the reported 2025 operating loss includes one-off items, while the 2028 3.0% margin is an analyst forecast basis used in the split. Peer margins show the range of outcomes, from BİM’s 2.3% in 2025 to Dollar General’s 6.3% in 2024. Chedraui’s 50.1x figure is qualified because its market value, net debt, minority interests and 2028 consensus profit would produce a much lower multiple. The premium therefore reflects growth and potential maturation, with the peer range itself requiring caution."
+    },
+    {
+      "heading": "What to watch",
+      "text": "The first test is 2026 sales. Analysts forecast MXN 108bn against MXN 78.2bn in 2025, while management guides to revenue growth of 29% to 32%; the full-year outcome will show whether the expansion plan remains on course. Store openings are the next operating signal. Management guided to 590–630 net new stores for 2026, and 123, 155 and 141 opened in the first three quarters. Fewer than 590 for the year would leave fewer stores contributing to the MXN 181bn 2028 sales forecast. Same-store sales guidance of 13% to 16% separates existing-store momentum from new-store growth, although transaction counts matter because higher spending per visit can mask customer trends. Distribution-centre utilisation is a further margin test: four centres opened in the third quarter and one in the second, so rent, staff and trucks can precede the revenue needed to absorb them. At 2.3%, BİM’s 2025 margin, 2028 operating profit would be about MXN 4.2bn; at 6.3%, Dollar General’s 2024 margin, it would be about MXN 11.4bn. The former raises the implied multiple and the latter reduces it."
+    }
+  ],
+  "risks": [
+    "Margin shortfall (discount grocery): a 2028 operating margin of 2.3% would reduce operating profit to about MXN 4.2bn rather than MXN 5.4bn, with the implied multiple rising; the early warning is quarterly EBIT margin.",
+    "Opening shortfall (discount grocery): fewer than 590 net new stores in 2026 would miss guidance and leave fewer stores supporting the MXN 181bn 2028 sales forecast; the early warning is quarterly net openings.",
+    "Warehouse under-utilisation (discount grocery): distribution centres may carry rent, staff and truck costs before deliveries fill their capacity, keeping margins thin; the early warning is centre openings relative to store growth.",
+    "Existing-store slowdown (discount grocery): same-store sales below the guided 13% to 16% range would weaken growth from the current estate; the early warning is same-store sales and transaction counts.",
+    "Legacy payment-terminal dispute (discount grocery): an uncertain legal outcome could affect the company after the former provider’s Ps.230m receivable write-off; the early warning is a ruling or material case update."
+  ],
+  "catalysts": [
+    "Q4 store openings (near-term, discount grocery): reaching the 590-store low end of 2026 guidance would support the sales forecast and demonstrate continued rollout.",
+    "Full-year 2026 sales (near-term, discount grocery): sales of about MXN 108bn would meet the forecast and provide a base for the MXN 181bn 2028 sales path.",
+    "Distribution-centre utilisation (medium-term, discount grocery): filling the new centres with deliveries would reduce start-up costs per delivery and support margin expansion.",
+    "Maturing store estate (medium-term, discount grocery): younger stores approaching the 10.6% four-wall margin achieved by the 2022 vintage would lift company-wide profitability.",
+    "Margin expansion (long-term, discount grocery): reaching a 3.0% 2028 operating margin would support the MXN 5.4bn operating-profit split, while a 6.3% margin would produce about MXN 11.4bn."
+  ],
+  "financials": {
+    "note": "All figures in MXN millions unless noted; per-share data in MXN.",
+    "incomeStatement": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Net Sales",
+          "values": [
+            "44,078",
+            "57,439",
+            "78,153",
+            "108,481",
+            "140,851",
+            "180,644"
+          ]
+        },
+        {
+          "label": "EBITDA",
+          "values": [
+            "1,925",
+            "2,890",
+            "1,224",
+            "4,804",
+            "6,994",
+            "10,265"
+          ]
+        },
+        {
+          "label": "EBITDA margin",
+          "values": [
+            "4.4%",
+            "5.0%",
+            "1.6%",
+            "4.4%",
+            "5.0%",
+            "5.7%"
+          ]
+        },
+        {
+          "label": "Depreciation",
+          "values": [
+            "-1,132",
+            "-1,561",
+            "-1,899",
+            "-3,043",
+            "-4,232",
+            "-4,821"
+          ]
+        },
+        {
+          "label": "Operating Profit (EBIT)",
+          "values": [
+            "794",
+            "1,329",
+            "-675",
+            "1,761",
+            "2,762",
+            "5,444"
+          ]
+        },
+        {
+          "label": "EBIT margin",
+          "values": [
+            "1.8%",
+            "2.3%",
+            "-0.9%",
+            "1.6%",
+            "2.0%",
+            "3.0%"
+          ]
+        },
+        {
+          "label": "Net financial items",
+          "values": [
+            "-895",
+            "-611",
+            "-1,721",
+            "-1,405",
+            "-1,344",
+            "-2,396"
+          ]
+        },
+        {
+          "label": "Pre-tax Profit",
+          "values": [
+            "-101",
+            "718",
+            "-2,396",
+            "357",
+            "1,418",
+            "3,048"
+          ]
+        },
+        {
+          "label": "Net Earnings",
+          "values": [
+            "-306",
+            "334",
+            "-2,840",
+            "-43",
+            "1,049",
+            "2,256"
+          ]
+        },
+        {
+          "label": "EPS",
+          "values": [
+            "-25.5",
+            "3.1",
+            "-24.7",
+            "-0.4",
+            "9.1",
+            "19.6"
+          ]
+        },
+        {
+          "label": "DPS",
+          "values": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        {
+          "label": "Payout ratio",
+          "values": [
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        }
+      ]
+    },
+    "balanceSheet": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Tangible assets",
+          "values": [
+            "4,606",
+            "6,456",
+            "9,349",
+            "12,702",
+            "16,492",
+            "21,152"
+          ]
+        },
+        {
+          "label": "Intangibles",
+          "values": [
+            "7",
+            "7",
+            "28",
+            "39",
+            "50",
+            "64"
+          ]
+        },
+        {
+          "label": "Goodwill",
+          "values": [
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Non-current assets",
+          "values": [
+            "10,167",
+            "13,738",
+            "20,125",
+            "27,488",
+            "35,558",
+            "45,478"
+          ]
+        },
+        {
+          "label": "Inventories",
+          "values": [
+            "2,357",
+            "3,038",
+            "4,217",
+            "5,814",
+            "7,548",
+            "9,681"
+          ]
+        },
+        {
+          "label": "Receivables",
+          "values": [
+            "815",
+            "4,069",
+            "4,081",
+            "4,615",
+            "5,183",
+            "5,881"
+          ]
+        },
+        {
+          "label": "Cash & equivalents",
+          "values": [
+            "1,220",
+            "1,447",
+            "1,427",
+            "2,244",
+            "2,914",
+            "3,737"
+          ]
+        },
+        {
+          "label": "Current assets",
+          "values": [
+            "4,393",
+            "8,554",
+            "9,726",
+            "12,673",
+            "15,645",
+            "19,300"
+          ]
+        },
+        {
+          "label": "Assets outside the model's subtotals",
+          "values": [
+            "404",
+            "484",
+            "676",
+            "676",
+            "676",
+            "676"
+          ]
+        },
+        {
+          "label": "Total Assets",
+          "values": [
+            "14,964",
+            "22,777",
+            "30,526",
+            "40,836",
+            "51,879",
+            "65,453"
+          ]
+        },
+        {
+          "label": "Equity",
+          "values": [
+            "-4,635",
+            "4,035",
+            "4,125",
+            "4,083",
+            "5,132",
+            "7,387"
+          ]
+        },
+        {
+          "label": "Long-term debt",
+          "values": [
+            "4,918",
+            "107",
+            "142",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Short-term debt",
+          "values": [
+            "744",
+            "927",
+            "2,107",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Long-term liabilities",
+          "values": [
+            "4,940",
+            "139",
+            "186",
+            "1,885",
+            "2,331",
+            "3,384"
+          ]
+        },
+        {
+          "label": "Current liabilities",
+          "values": [
+            "8,414",
+            "10,437",
+            "14,484",
+            "19,249",
+            "24,877",
+            "32,301"
+          ]
+        },
+        {
+          "label": "Liabilities outside the model's subtotals",
+          "values": [
+            "6,244",
+            "8,165",
+            "11,730",
+            "15,620",
+            "19,538",
+            "22,381"
+          ]
+        },
+        {
+          "label": "Total liabilities & equity",
+          "values": [
+            "14,964",
+            "22,777",
+            "30,526",
+            "40,836",
+            "51,879",
+            "65,453"
+          ]
+        },
+        {
+          "label": "Other interest-bearing items in net debt",
+          "values": [
+            "6,244",
+            "8,165",
+            "11,730",
+            "15,620",
+            "19,538",
+            "22,381"
+          ]
+        },
+        {
+          "label": "Net debt",
+          "values": [
+            "10,686",
+            "7,752",
+            "12,552",
+            "17,057",
+            "21,198",
+            "25,323"
+          ]
+        },
+        {
+          "label": "Capital invested",
+          "values": [
+            "-193",
+            "3,621",
+            "4,947",
+            "5,519",
+            "6,791",
+            "10,330"
+          ]
+        },
+        {
+          "label": "Equity ratio",
+          "values": [
+            "-31.0%",
+            "17.7%",
+            "13.5%",
+            "10.0%",
+            "9.9%",
+            "11.3%"
+          ]
+        },
+        {
+          "label": "Gearing",
+          "values": [
+            "-230.6%",
+            "192.1%",
+            "304.3%",
+            "417.8%",
+            "413.1%",
+            "342.8%"
+          ]
+        },
+        {
+          "label": "Net debt / EBITDA",
+          "values": [
+            "5.5x",
+            "2.7x",
+            "10.3x",
+            "3.6x",
+            "3.0x",
+            "2.5x"
+          ]
+        },
+        {
+          "label": "Current ratio",
+          "values": [
+            "0.5",
+            "0.8",
+            "0.7",
+            "0.7",
+            "0.6",
+            "0.6"
+          ]
+        }
+      ]
+    },
+    "cashFlow": {
+      "columns": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "2026E",
+        "2027E",
+        "2028E"
+      ],
+      "rows": [
+        {
+          "label": "Cash from operations (Valuatum model)",
+          "values": [
+            "2,041",
+            "-199",
+            "734",
+            "5,902",
+            "8,161",
+            "10,616"
+          ]
+        },
+        {
+          "label": "Operating cash flow (Valuatum calculation)",
+          "values": [
+            "2,599",
+            "173",
+            "2,582",
+            "6,941",
+            "9,155",
+            "12,389"
+          ]
+        },
+        {
+          "label": "Change in working capital",
+          "values": [
+            "-1,216",
+            "2,094",
+            "-1,674",
+            "-2,902",
+            "-2,879",
+            "-3,540"
+          ]
+        },
+        {
+          "label": "Gross capex",
+          "values": [
+            "2,578",
+            "3,625",
+            "5,009",
+            "6,407",
+            "8,034",
+            "9,495"
+          ]
+        },
+        {
+          "label": "Capex (ex. M&A)",
+          "values": [
+            "-2,578",
+            "-3,625",
+            "-5,009",
+            "-6,407",
+            "-8,034",
+            "-9,495"
+          ]
+        },
+        {
+          "label": "Cash after capex (CFO - gross capex)",
+          "values": [
+            "-536",
+            "-3,823",
+            "-4,275",
+            "-505",
+            "127",
+            "1,122"
+          ]
+        },
+        {
+          "label": "Free operating cash flow (Valuatum def.)",
+          "values": [
+            "-15",
+            "-3,441",
+            "-2,415",
+            "534",
+            "1,121",
+            "2,895"
+          ]
+        },
+        {
+          "label": "Free cash flow to firm",
+          "values": [
+            "-15",
+            "-3,441",
+            "-2,415",
+            "534",
+            "1,121",
+            "2,895"
+          ]
+        },
+        {
+          "label": "CF from financing",
+          "values": [
+            "1,701",
+            "5,638",
+            "7,723",
+            "5,321",
+            "4,811",
+            "4,949"
+          ]
+        },
+        {
+          "label": "Dividends paid",
+          "values": [
+            "—",
+            "—",
+            "—",
+            "—",
+            "—",
+            "—"
+          ]
+        },
+        {
+          "label": "Net change in cash",
+          "values": [
+            "1,164",
+            "1,815",
+            "3,448",
+            "4,816",
+            "4,938",
+            "6,070"
+          ]
+        }
+      ]
+    },
+    "ratios": {
+      "columns": [
+        "2026E"
+      ],
+      "rows": [
+        {
+          "label": "P/E",
+          "values": [
+            "n.m."
+          ]
+        },
+        {
+          "label": "EV/EBITDA",
+          "values": [
+            "36.7x"
+          ]
+        },
+        {
+          "label": "P/BV",
+          "values": [
+            "39.1x"
+          ]
+        },
+        {
+          "label": "EBIT margin",
+          "values": [
+            "1.6%"
+          ]
+        },
+        {
+          "label": "ROE",
+          "values": [
+            "-1.0%"
+          ]
+        },
+        {
+          "label": "DIV YIELD",
+          "values": [
+            "n/a"
+          ]
+        }
+      ]
+    }
+  },
+  "faqs": [
+    {
+      "q": "What is BBB Foods Inc.'s share price made of?",
+      "a": "The entire business value is discount grocery. It contributes 70.0 USD per share before debt and other claims, based on MXN 5.4bn of 2028 operating profit at 32.4x EV/EBIT. Debt and other claims, less cash, reduce the amount by 6.8 USD per share."
+    },
+    {
+      "q": "Why does BBB Foods trade above its listed peers?",
+      "a": "The price implies 32.4x 2028 EV/EBIT versus a 13.3x peer median. Tiendas 3B’s share of Mexican discount grocery sales rose from 5% in 2020 to 14% in 2025, and the chain had 3,765 stores in September 2026. The premium also depends on the forecast 3.0% operating margin."
+    },
+    {
+      "q": "What do analysts forecast for BBB Foods' sales and profit?",
+      "a": "Analysts forecast sales of MXN 108,481m in 2026, MXN 140,851m in 2027 and MXN 180,644m in 2028. Operating profit is forecast at MXN 1,761m, MXN 2,762m and MXN 5,444m respectively, with the 2028 figure equal to a 3.0% margin."
+    },
+    {
+      "q": "What should BBB Foods investors watch?",
+      "a": "The main markers are 2026 sales of about MXN 108bn, at least 590 net new stores, same-store sales growth of 13% to 16% and the operating margin. Warehouse utilisation and the former payment-terminal provider dispute are additional developments to monitor."
+    },
+    {
+      "q": "How does Valuatum's market report work?",
+      "a": "It keeps analysts' forecasts through 2028, splits forecast operating profit between businesses using reported segment results, compares each business with listed peers using EV/EBIT and reads today's share price back into those businesses. It gives no target price, fair-value view or recommendation."
+    }
+  ],
+  "sources": [
+    "Primary data: Valuatum market report on BBB Foods Inc. dated 31 December 2026 (63.3 USD share price, 70.0 USD per share attributed to discount grocery and -6.8 USD per share for debt and other claims, less cash).",
+    "Competitor context: Dollar General Corporation at 12.1x 2028 EV/EBIT, Dollar Tree, Inc. at 13.3x, and Grupo Comercial Chedraui, S.A.B. de C.V. at 50.1x; the peer median is 13.3x. Chedraui’s 50.1x figure is qualified because its market value, net debt, minority interests and 2028 consensus profit would imply a much lower multiple.",
+    "Market data: TBBB, 63.3 USD on 31 December 2026; analysts forecast sales of MXN 108,481m in 2026 and MXN 180,644m in 2028, with operating profit of MXN 1,761m and MXN 5,444m respectively; the consensus price target source is StockAnalysis."
+  ]
+}
