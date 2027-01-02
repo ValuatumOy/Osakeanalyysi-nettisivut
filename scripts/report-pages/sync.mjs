@@ -24,6 +24,7 @@ import { extractReport, extractedSummary } from './extract.mjs';
 import { loadEnv } from './openrouter.mjs';
 import { loadContentDocs, resolveState, CONTENT_DIR, PAGES_DIR } from './owners.mjs';
 import { IS_TEST } from './stage.mjs';
+import { selectHomepage, refreshHomepageContents, readHomepageContents, renderHomepage } from './homepage.mjs';
 import {
   SITE,
   coverageDocFrom,
@@ -176,6 +177,16 @@ async function main() {
   const listingHtml = injectListing(fs.readFileSync(listingFile, 'utf8'), listing);
   const listingChanged = writeIfChanged(listingFile, listingHtml);
   console.log(`${listingChanged ? 'wrote ' : 'ok    '} reports.html  (${listing.count} cards)`);
+
+  // The homepage must use the exact same free page-owner versions, never stale sample prose.
+  const homepageFile = path.join(ROOT, 'index.html');
+  const homepageBefore = fs.readFileSync(homepageFile, 'utf8');
+  const selected = selectHomepage(companies);
+  let oldCache = null;
+  try { oldCache = readHomepageContents(homepageBefore); } catch { /* refresh missing/invalid cache */ }
+  const homepageContents = await refreshHomepageContents(selected.contents, oldCache);
+  const homepageChanged = writeIfChanged(homepageFile, renderHomepage(homepageBefore, selected, homepageContents));
+  console.log(`${homepageChanged ? 'wrote ' : 'ok    '} index.html`);
 
   // ── sitemap: stamp lastmod only for pages that actually changed ─────────────
   const sitemapFile = path.join(ROOT, 'sitemap.xml');
