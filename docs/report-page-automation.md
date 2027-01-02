@@ -312,6 +312,20 @@ surface, so the workflow must be loud on failure (Actions failure notifications 
 company-page and report-page generators both write to `reports/` and whichever ran last wins.
 `js/reportSlugs.js` is not taken over but deleted — see the client-deletion list above.
 
+**Homepage examples.** The same production sync owns the four marked `HOME_REPORT_*`
+regions in `index.html`. The sample cards, share-price split and model table use the
+same verified free market-first page owners as the catalog; Tesla, Stora Enso and UPM
+are preferred, with a deterministic fallback to other eligible free reports. If fewer
+reports are eligible, show fewer rather than linking to paid or hidden reports. The
+contents list is parsed from the selected free PDF's numbered contents page; its
+public display metadata is cached by report id, date and PDF URL in the generated homepage itself (not a report extraction). A missing or unreadable
+contents page shows a link to the current report, never the old contents. The same guard
+re-renders the regions and rejects stale identities or markup. The historical UPM
+revision example is deliberately labelled and stays outside the generated regions.
+The test-site sync does not modify the production homepage. Run
+`node --test test/report-pages/homepage.test.mjs` to exercise the selection, parsing,
+rotation, fallback and guard behavior.
+
 **Skipped reports.** Per `docs/report-lifecycle.md`, a report that is not public — e.g. a hidden
 customer-specific report — has no public catalog entry, so the sync never sees it and never builds
 a page. That property previously needed a check in the dispatch call sites; with the catalog as

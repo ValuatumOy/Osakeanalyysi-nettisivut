@@ -17,6 +17,8 @@ import { fileURLToPath } from 'node:url';
 import { fetchLiveCatalog } from '../live-catalog.mjs';
 import { catalogById, loadContentDocs, resolveState, EXCLUDE, PAGES_DIR } from './owners.mjs';
 import { parseListingCards } from './render.mjs';
+import { IS_TEST } from './stage.mjs';
+import { selectHomepage, readHomepageContents, renderHomepage } from './homepage.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 
@@ -118,6 +120,19 @@ async function main() {
     }
   }
   checkJsonLd('reports.html', listingHtml, violations);
+
+  if (!IS_TEST) {
+    try {
+      const homepage = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+      const cache = readHomepageContents(homepage);
+      if (renderHomepage(homepage, selectHomepage(companies), cache) !== homepage) {
+        violations.push('index.html: free examples do not match the live page owners; run report:sync');
+      }
+      checkJsonLd('index.html', homepage, violations);
+    } catch (e) {
+      violations.push('index.html: ' + e.message);
+    }
+  }
 
   for (const msg of allowed) console.log(`allowed  ${msg} (extraction failed this run)`);
   if (violations.length) {
